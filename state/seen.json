@@ -1,23 +1,5 @@
 {
  "seen": [
-  "News.am:https://news.am/hy/news/1081437",
-  "Factor.am:https://factor.am/?p=1090943",
-  "Aravot.am:https://www.aravot.am/?p=1600371",
-  "168.am:https://168.am/?p=2534994",
-  "1in.am:https://www.1in.am/?p=3790407",
-  "News.am:https://news.am/hy/news/1081435",
-  "tg:fastsport_am/2195",
-  "tg:twentyfournews/334737",
-  "News.am:https://news.am/hy/news/1081385",
-  "Hetq:https://hetq.am/hy/article/186175",
-  "Factor.am:https://factor.am/?p=1090889",
-  "168.am:https://168.am/?p=2535003",
-  "tg:fastsport_am/2194",
-  "News.am:https://news.am/hy/news/1081443",
-  "tg:fastsport_am/2193",
-  "News.am:https://news.am/hy/news/1081442",
-  "tg:shamshyan_com/58648",
-  "tg:fastsport_am/2196",
   "tg:twentyfournews/334738",
   "tg:mil_armenia/20011",
   "Armsport.am:https://armsport.am/?p=616348",
@@ -2999,10 +2981,27 @@
   "Armsport.am:https://armsport.am/?p=616529",
   "tg:twentyfournews/335253",
   "News.am:https://news.am/hy/news/1082026",
-  "tg:twentyfournews/335254"
+  "tg:twentyfournews/335254",
+  "tg:twentyfournews/335257",
+  "tg:RadarARM/83747",
+  "News.am:https://news.am/hy/news/1082031",
+  "Factor.am:https://factor.am/?p=1091933",
+  "Aravot.am:https://www.aravot.am/?p=1601072",
+  "168.am:https://168.am/?p=2536906",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261217/vagharshapatum-hrdeh-e-brnkvel-gazabalvonneri-teghadrman-kajanum-1-andz-ajrvatsqner-e-stacel-110564674.html",
+  "tg:twentyfournews/335256",
+  "168.am:https://168.am/?p=2536903",
+  "1in.am:https://www.1in.am/?p=3791343",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261217/bernhemy-chi-bacarel-britaniaji-veradardzy-em-110564436.html",
+  "tg:twentyfournews/335255",
+  "News.am:https://news.am/hy/news/1082029",
+  "168.am:https://168.am/?p=2536789",
+  "1in.am:https://www.1in.am/?p=3791340",
+  "Hetq:https://hetq.am/hy/article/186315",
+  "News.am:https://news.am/hy/news/1082028",
+  "1in.am:https://www.1in.am/?p=3791325"
  ],
  "titles": [
-  "Կիևը տարհանում է Խարկովի մոտ գտնվող Սլատինո գյուղի բնակիչներին. ՏԱՍՍ",
   "70.000 ոստիկան և հարյուր հազարավոր ցուցարարներ. Եվրոպայի սոցիալական ճգնաժամը խորանում է",
   "Հայտնի են Բուլղարիայի նախագահական ընտրությունների արդյունքները",
   "Արտառոց դեպք՝ Երևանում․ 37-ամյա կինը, ով ՍՊԸ տնօրեն է, հայտնել է, որ տարիներ շարունակ բռնության է ենթարկվել սկեսրայրի և սկեսուրի կողմից, իսկ վերջիններս իրենից նախ պահանջել են 3 հազար, ապա՝ 6 հազար դոլ",
@@ -3301,7 +3300,8 @@
   "ԱՄՆ Սենատը հավանություն է տվել մինչև 2042 թվականը չինական ավտոմեքենաների ներմուծման արգելքին",
   "Երկու պայման, որոնց չկատարման դեպքում Յամալը կարող է լքել Բարսելոնան",
   "Վաղարշապատ քաղաքի Տերյան փողոցի ավտոտնակներից մեկում ավտոմեքենա է այրվել․ վիրավոր կա",
-  "Էջմիածնում գազաբալոնների տեղադրման կայանում մեքենա է այրվել. մեկ քաղաքացի այրվածքներով հոսպիտալացվել է"
+  "Էջմիածնում գազաբալոնների տեղադրման կայանում մեքենա է այրվել. մեկ քաղաքացի այրվածքներով հոսպիտալացվել է",
+  "Ոստիկանները բազմադրվագ գողության դեպքեր են բացահայտել․ երկու անձ ձերբակալվել է"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1797518691.393909,
+ "last_post": 1797519213.062912,
  "digest_last": {
   "ՀԷՑ": 1797513768.933104,
   "Վեոլիա Ջուր": 1795366029.3648093
