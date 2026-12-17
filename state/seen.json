@@ -1,18 +1,5 @@
 {
  "seen": [
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261214/putiny-vorvoshum-e-kajacrel-tvoneri-yntacqum-razmakan-gvotum-hradadar-khastatvi-110427548.html",
-  "tg:twentyfournews/334580",
-  "tg:RadarARM/83613",
-  "Hetq:https://hetq.am/hy/article/186150",
-  "Aravot.am:https://www.aravot.am/?p=1600241",
-  "168.am:https://168.am/?p=2534494",
-  "Aravot.am:https://www.aravot.am/?p=1600239",
-  "168.am:https://168.am/?p=2534490",
-  "168.am:https://168.am/?p=2534487",
-  "168.am:https://168.am/?p=2534482",
-  "tg:twentyfournews/334582",
-  "Armsport.am:https://armsport.am/?p=616258",
-  "News.am:https://news.am/hy/news/1081249",
   "Hetq:https://hetq.am/hy/article/186153",
   "Factor.am:https://factor.am/?p=1090690",
   "Aravot.am:https://www.aravot.am/?p=1600245",
@@ -2999,10 +2986,22 @@
   "1in.am:https://www.1in.am/?p=3791080",
   "tg:twentyfournews/335121",
   "News.am:https://news.am/hy/news/1081875",
-  "News.am:https://news.am/hy/news/1081856"
+  "News.am:https://news.am/hy/news/1081856",
+  "tg:shamshyan_com/58735",
+  "tg:twentyfournews/335124",
+  "News.am:https://news.am/hy/news/1081878",
+  "Factor.am:https://factor.am/?p=1091639",
+  "168.am:https://168.am/?p=2536356",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261217/hajtni-e-vov-knshanakvi-vajvoc-dzvori-marzpet-zhvoghvovurd-110530990.html",
+  "tg:shamshyan_com/58734",
+  "tg:twentyfournews/335123",
+  "News.am:https://news.am/hy/news/1081877",
+  "168.am:https://168.am/?p=2536354",
+  "tg:shamshyan_com/58733",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261217/khvoshvor-hrdeh-e-brnkvel-tekhasi-navtaqimiakan-gvortsaranum-110530758.html",
+  "tg:RadarARM/83726"
  ],
  "titles": [
-  "Եվրահանձնաժողովը Լեհաստանից պահանջել է ապահովել Սահմանադրական տրիբունալի աշխատանքը",
   "Ուկրաինայում պատերազմը տեղափոխվել է նաև ստորգետնյա գազատարներ․ զինվորականները մարտեր են վարում խողովակաշարերում․ ԼՈՒՍԱՆԿԱՐՆԵՐ",
   "Արենի խաղողը չի վաճառվում․ Կառավարությունը 140 մլն դրամ կտրամադրի մթերման համար",
   "Բուլղարիայում անցկացվում է նախագահական ընտրությունների երկրորդ փուլը",
@@ -3301,7 +3300,8 @@
   "Կորուստ Ռեալում․ մադրիդյան ակումբը հայտարարել է հիմնական կազմի ֆուտբոլիստի վնասվածքի մասին",
   "«Ժողովուրդ». Ջհանգիրյանը 2 անգամ հրաժարվել է ցուցմունք տալ «Հոկտեմբերի 27»-ի գործով. դատախազության մանրամասները",
   "Այվազովսկու «Յալթայի ծովածոցը» կտավը Sotheby’s-ի աճուրդում վաճառվել է $1,9 մլն-ով",
-  "Թրամփը մեկնաբանել է Ուկրաինայի և Ռուսաստանի միջև ռազմագերիների խոշորագույն փոխանակումը"
+  "Թրամփը մեկնաբանել է Ուկրաինայի և Ռուսաստանի միջև ռազմագերիների խոշորագույն փոխանակումը",
+  "🟨 Հյուսիսային Եվրոպայի մի խումբ երկրներ ստեղծել են կիբերպատերազմի ստորաբաժանում՝ ՌԴ-ի դեմ հարձակումներ իրականացնելու նպատակով։"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1797485584.1638417,
+ "last_post": 1797486503.16602,
  "digest_last": {
   "ՀԷՑ": 1797427362.4817283,
   "Վեոլիա Ջուր": 1795366029.3648093
