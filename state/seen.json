@@ -1,20 +1,5 @@
 {
  "seen": [
-  "tg:twentyfournews/334678",
-  "News.am:https://news.am/hy/news/1081341",
-  "News.am:https://news.am/hy/news/1081340",
-  "News.am:https://news.am/hy/news/1081337",
-  "News.am:https://news.am/hy/news/1081348",
-  "News.am:https://news.am/hy/news/1081342",
-  "tg:twentyfournews/334682",
-  "tg:RadarARM/83634",
-  "News.am:https://news.am/hy/news/1081351",
-  "tg:twentyfournews/334681",
-  "News.am:https://news.am/hy/news/1081343",
-  "tg:twentyfournews/334680",
-  "News.am:https://news.am/hy/news/1081344",
-  "News.am:https://news.am/hy/news/1081360",
-  "News.am:https://news.am/hy/news/1081346",
   "News.am:https://news.am/hy/news/1081349",
   "tg:twentyfournews/334685",
   "tg:RadarARM/83636",
@@ -2999,12 +2984,24 @@
   "tg:twentyfournews/335211",
   "tg:fastsportstv/27295",
   "168.am:https://168.am/?p=2536636",
-  "168.am:https://168.am/?p=2536631"
+  "168.am:https://168.am/?p=2536631",
+  "News.am:https://news.am/hy/news/1081863",
+  "Hetq:https://hetq.am/hy/article/186373",
+  "Factor.am:https://factor.am/?p=1091764",
+  "Aravot.am:https://www.aravot.am/?p=1600949",
+  "168.am:https://168.am/?p=2536440",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261217/mariam-mkrtchjany-vrastanum-anckacvats-mrcashari-miandznja-haghtvogh-e-dardzel-110553838.html",
+  "tg:shamshyan_com/58752",
+  "tg:twentyfournews/335214",
+  "Hetq:https://hetq.am/hy/article/186306",
+  "Factor.am:https://factor.am/?p=1091772",
+  "Aravot.am:https://www.aravot.am/?p=1600775",
+  "Aravot.am:https://www.aravot.am/?p=1600944",
+  "tg:shamshyan_com/58754",
+  "News.am:https://news.am/hy/news/1081962",
+  "tg:twentyfournews/335215"
  ],
  "titles": [
-  "🟨 Ըստ ադրբեջանական ԶԼՄ-ների՝ Դոնալդ Թրամփն Իլհամ Ալիևին հրավիրել է Մայամիում կայանալիք G20-ի գագաթնաժողովին։",
-  "Հայաստանի ըմբիշները ընդամենը մեկ մեդալ նվաճեցին աշխարհի առաջնությունում",
-  "Նոր Նորքի 9 զանգվածներում և Կոտայքի մի քանի բնակավայրերում ջուր չի լինի",
   "Ավանի պատանեկան շախմատի դպրոցում անցկացվեց Արցախյան պատերազմում զոհված Հայկազ Մկրտչյանի հիշատակին նվիրված շախմատի վեցերորդ ամենամյա հուշամրցաշարը",
   "⚽ Getafe CF 3–1 Sevilla FC",
   "Հայտնի են դարձել Կալինինգրադի մարզում ռուսական Су-30 կործանիչի կործանման մանրամասները։",
@@ -3301,7 +3298,10 @@
   "Արշակ սրբազանն ինձ առաջարկել է մասնակցել Գարեգին Բ-ի գահընկեցությանը. Սարոյան",
   "Զապորոժիեին ռուսական հարվածի հետևանքով վիրավորվել է 23 մարդ, այդ թվում՝ երկու երեխա",
   "❗️Գլխավոր դատախազություն են հրավիրել ԳՇ պետի նախկին տեղակալ, գեներալ-մայոր Վալերի Գրիգորյանին և նրա որդուն ",
-  "🟢⏳ Կոնֆերենցիաների լիգայի Լիգայի փուլը մոտեցել է ավարտին."
+  "🟢⏳ Կոնֆերենցիաների լիգայի Լիգայի փուլը մոտեցել է ավարտին.",
+  "Ընդունե՞լ, թե՞ չընդունել նոր Սահմանադրությունը",
+  "«Հիմա հնարավորինս արագ Սյունիքի հատվածում պետք է սահմանազատումն անենք»․ Փաշինյան",
+  "Հայաստանի կառավարությունը կփոխհատուցի սահմանամերձ բնակավայրերի բնակիչների կոմունալ ծախսերը"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1797505104.226422,
+ "last_post": 1797505916.9884546,
  "digest_last": {
   "ՀԷՑ": 1797427362.4817283,
   "Վեոլիա Ջուր": 1795366029.3648093
