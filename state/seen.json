@@ -1,22 +1,5 @@
 {
  "seen": [
-  "tg:shamshyan_com/58646",
-  "tg:twentyfournews/334728",
-  "tg:RadarARM/83645",
-  "tg:factoram/76216",
-  "News.am:https://news.am/hy/news/1081368",
-  "Factor.am:https://factor.am/?p=1090881",
-  "Aravot.am:https://www.aravot.am/?p=1600357",
-  "168.am:https://168.am/?p=2534919",
-  "1in.am:https://www.1in.am/?p=3790401",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261215/vstrechi-kamrji-tak-20-tarekan-tgha-e-hajtnabervel-bzhishknery-prkel-en-nra-kjanqy-110450533.html",
-  "tg:twentyfournews/334727",
-  "News.am:https://news.am/hy/news/1081426",
-  "Hetq:https://hetq.am/hy/article/186174",
-  "Factor.am:https://factor.am/?p=1090931",
-  "168.am:https://168.am/?p=2534838",
-  "1in.am:https://www.1in.am/?p=3790451",
-  "News.am:https://news.am/hy/news/1081428",
   "Hetq:https://hetq.am/hy/article/186070",
   "168.am:https://168.am/?p=2534914",
   "News.am:https://news.am/hy/news/1081427",
@@ -2999,11 +2982,26 @@
   "tg:shamshyan_com/58767",
   "News.am:https://news.am/hy/news/1082011",
   "tg:twentyfournews/335247",
-  "Factor.am:https://factor.am/?p=1091827"
+  "Factor.am:https://factor.am/?p=1091827",
+  "tg:twentyfournews/335249",
+  "News.am:https://news.am/hy/news/1082016",
+  "Factor.am:https://factor.am/?p=1091899",
+  "Aravot.am:https://www.aravot.am/?p=1601056",
+  "168.am:https://168.am/?p=2536862",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261217/arcakhy-khangarum-er-hhn-rdic-heracnelun-spitak-tan-nakhkin-pashtvonja-110560658.html",
+  "tg:twentyfournews/335248",
+  "News.am:https://news.am/hy/news/1082013",
+  "Aravot.am:https://www.aravot.am/?p=1601046",
+  "168.am:https://168.am/?p=2536837",
+  "1in.am:https://www.1in.am/?p=3791299",
+  "Aravot.am:https://www.aravot.am/?p=1601044",
+  "168.am:https://168.am/?p=2536800",
+  "Aravot.am:https://www.aravot.am/?p=1601045",
+  "168.am:https://168.am/?p=2536842",
+  "1in.am:https://www.1in.am/?p=3791313",
+  "168.am:https://168.am/?p=2536757"
  ],
  "titles": [
-  "Թուրքիայում մինչև 15 տարեկաններին կարգելվի օգտվել սոցցանցերից",
-  "Թրամփը հայտարարել է, որ կա՛մ Իրանը գործարք կկնքի, կա՛մ ԱՄՆ-ն վերջ կտա նրան",
   "Գրիլիշը ժամանակավորապես հեռացվել է իր թիմի հիմնական կազմից",
   "Բրիտանական անօդաչու թռչող սարքն առաջին անգամ օգտագործվել է Լա Մանշում ռուսաստանյան նավերին հետևելու համար",
   "Արարատ–Արմենիան հանդես է եկել հայտարարությամբ",
@@ -3301,7 +3299,9 @@
   "Նոր ագրեսիայի պատասխանը դուրս կգա տարածաշրջանի սահմաններից․ Իրանի զգուշացումն ԱՄՆ-ին",
   "Երևանում հերթական անգամ «Ամիօ» բանկի հաճախորդը, ով Հայաստանում հայտնի բարձրագույն ուսումնական հաստատություններից մեկի դասախոս է, դարձել է համակարգային հափշտակության զոհ. «Ամիօ» բանկի իր հաշվից հափշտակ",
   "Վթարի պատճառով 11 ժամ ջուր չի լինելու Կոտայքի մարզում",
-  "Մադուրոն և կինն անձեռնմխելիության հիմքով կպահանջեն կարճել իրենց դեմ ԱՄՆ-ում առաջադրված մեղադրանքները"
+  "Մադուրոն և կինն անձեռնմխելիության հիմքով կպահանջեն կարճել իրենց դեմ ԱՄՆ-ում առաջադրված մեղադրանքները",
+  "Իսրայելի վարչապետն ԱՄՆ-ում կհանդիպի Թրամփի հետ",
+  "Ֆիլիպինների փոխնախագահ Սառա Դուտերտեն պաշտոնանկ է արվել. նրան արգելվել է պետական պաշտոն զբաղեցնել"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1797515059.0229516,
+ "last_post": 1797515734.3340313,
  "digest_last": {
   "ՀԷՑ": 1797513768.933104,
   "Վեոլիա Ջուր": 1795366029.3648093
