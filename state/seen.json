@@ -1,22 +1,5 @@
 {
  "seen": [
-  "News.am:https://news.am/hy/news/1081371",
-  "Hetq:https://hetq.am/hy/article/186315",
-  "Factor.am:https://factor.am/?p=1090937",
-  "Aravot.am:https://www.aravot.am/?p=1600369",
-  "168.am:https://168.am/?p=2534978",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261215/ahazang-avereluc-hetvo-baqun-mvokhrenesi-ekeghecin-verakarucum-e-vorpes-aghvanakan-110453771.html",
-  "tg:twentyfournews/334734",
-  "tg:factoram/76218",
-  "168.am:https://168.am/?p=2534991",
-  "168.am:https://168.am/?p=2534981",
-  "168.am:https://168.am/?p=2534859",
-  "tg:twentyfournews/334736",
-  "News.am:https://news.am/hy/news/1081372",
-  "Factor.am:https://factor.am/?p=1090946",
-  "Aravot.am:https://www.aravot.am/?p=1600373",
-  "168.am:https://168.am/?p=2534862",
-  "1in.am:https://www.1in.am/?p=3790454",
   "News.am:https://news.am/hy/news/1081437",
   "Factor.am:https://factor.am/?p=1090943",
   "Aravot.am:https://www.aravot.am/?p=1600371",
@@ -2999,12 +2982,26 @@
   "168.am:https://168.am/?p=2536857",
   "1in.am:https://www.1in.am/?p=3791316",
   "News.am:https://news.am/hy/news/1082005",
-  "News.am:https://news.am/hy/news/1082015"
+  "News.am:https://news.am/hy/news/1082015",
+  "tg:shamshyan_com/58769",
+  "tg:factoram/76306",
+  "News.am:https://news.am/hy/news/1082027",
+  "Hetq:https://hetq.am/hy/article/186381",
+  "Factor.am:https://factor.am/?p=1091917",
+  "Aravot.am:https://www.aravot.am/?p=1601069",
+  "168.am:https://168.am/?p=2536897",
+  "1in.am:https://www.1in.am/?p=3791322",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261217/sarvojany-pvordzum-e-krvacnel-majr-atvori-himnakan-pashtpannerin-hvovhannisjan-110563865.html",
+  "Factor.am:https://factor.am/?p=1091920",
+  "Aravot.am:https://www.aravot.am/?p=1601061",
+  "168.am:https://168.am/?p=2536760",
+  "News.am:https://news.am/hy/news/1082025",
+  "Armsport.am:https://armsport.am/?p=616529",
+  "tg:twentyfournews/335253",
+  "News.am:https://news.am/hy/news/1082026",
+  "tg:twentyfournews/335254"
  ],
  "titles": [
-  "Հարավային Կորեան հայտնել է ԿԺԴՀ-ի հետ սահմանի մոտ զինծառայողի մահվան մասին",
-  "Թրամփը հնարավոր է համարել Կանադայի հետ նավթամուղի կառուցման շուրջ գործարքի կնքումը",
-  "Տուգանքները կխստացվեն․ Տիգրան Ավինյանը՝ աղբամաններում շինարարական աղբ լցնողների մասին",
   "Կիևը տարհանում է Խարկովի մոտ գտնվող Սլատինո գյուղի բնակիչներին. ՏԱՍՍ",
   "70.000 ոստիկան և հարյուր հազարավոր ցուցարարներ. Եվրոպայի սոցիալական ճգնաժամը խորանում է",
   "Հայտնի են Բուլղարիայի նախագահական ընտրությունների արդյունքները",
@@ -3301,7 +3298,10 @@
   "🟨 Այվազովսկու «Յալթայի ծոցը» կտավը Նյու Յորքի աճուրդում վաճառվել է գրեթե 2 միլիոն դոլարով՝ ավելի քան երկու անգամ գերազանցելով նախնական գնահատված արժեքը։",
   "«Կայզեր»-ի երեք աղցանների արտադրությունը կասեցվել է",
   "Չինաստանը և ԱՄՆ-ն կերկարաձգեն առևտրային «հրադադարի» գործողությունը",
-  "ԱՄՆ Սենատը հավանություն է տվել մինչև 2042 թվականը չինական ավտոմեքենաների ներմուծման արգելքին"
+  "ԱՄՆ Սենատը հավանություն է տվել մինչև 2042 թվականը չինական ավտոմեքենաների ներմուծման արգելքին",
+  "Երկու պայման, որոնց չկատարման դեպքում Յամալը կարող է լքել Բարսելոնան",
+  "Վաղարշապատ քաղաքի Տերյան փողոցի ավտոտնակներից մեկում ավտոմեքենա է այրվել․ վիրավոր կա",
+  "Էջմիածնում գազաբալոնների տեղադրման կայանում մեքենա է այրվել. մեկ քաղաքացի այրվածքներով հոսպիտալացվել է"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1797517791.9716952,
+ "last_post": 1797518691.393909,
  "digest_last": {
   "ՀԷՑ": 1797513768.933104,
   "Վեոլիա Ջուր": 1795366029.3648093
@@ -3328,5 +3328,5 @@
  "top_used": {
   "2026-12-17": 15
  },
- "last_sport": 1797513923.5629635
+ "last_sport": 1797518305.8292654
 }
