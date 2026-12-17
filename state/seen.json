@@ -1,22 +1,5 @@
 {
  "seen": [
-  "168.am:https://168.am/?p=2534782",
-  "1in.am:https://www.1in.am/?p=3790290",
-  "tg:twentyfournews/334667",
-  "Armsport.am:https://armsport.am/?p=616295",
-  "News.am:https://news.am/hy/news/1081251",
-  "Aravot.am:https://www.aravot.am/?p=1600301",
-  "168.am:https://168.am/?p=2534780",
-  "1in.am:https://www.1in.am/?p=3790249",
-  "tg:twentyfournews/334666",
-  "News.am:https://news.am/hy/news/1081252",
-  "Aravot.am:https://www.aravot.am/?p=1600298",
-  "168.am:https://168.am/?p=2534777",
-  "1in.am:https://www.1in.am/?p=3790286",
-  "tg:twentyfournews/334665",
-  "News.am:https://news.am/hy/news/1081254",
-  "Aravot.am:https://www.aravot.am/?p=1600297",
-  "168.am:https://168.am/?p=2534465",
   "tg:twentyfournews/334664",
   "News.am:https://news.am/hy/news/1081255",
   "Aravot.am:https://www.aravot.am/?p=1600292",
@@ -2999,13 +2982,26 @@
   "Hetq:https://hetq.am/hy/article/186305",
   "News.am:https://news.am/hy/news/1081963",
   "168.am:https://168.am/?p=2536638",
-  "Armsport.am:https://armsport.am/?p=616522"
+  "Armsport.am:https://armsport.am/?p=616522",
+  "tg:RadarARM/83738",
+  "News.am:https://news.am/hy/news/1081864",
+  "168.am:https://168.am/?p=2536659",
+  "News.am:https://news.am/hy/news/1081966",
+  "Factor.am:https://factor.am/?p=1091820",
+  "Aravot.am:https://www.aravot.am/?p=1600782",
+  "Aravot.am:https://www.aravot.am/?p=1600931",
+  "168.am:https://168.am/?p=2536652",
+  "168.am:https://168.am/?p=2536648",
+  "News.am:https://news.am/hy/news/1081954",
+  "168.am:https://168.am/?p=2536641",
+  "News.am:https://news.am/hy/news/1081953",
+  "Aravot.am:https://www.aravot.am/?p=1600935",
+  "1in.am:https://www.1in.am/?p=3791250",
+  "tg:twentyfournews/335209",
+  "Factor.am:https://factor.am/?p=1091787",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261217/arshak-srbazann-indz-arajarkel-e-masnakcel-garegin-b-i-gahynkecutjany-sarvojan-110551063.html"
  ],
  "titles": [
-  "Ֆրանսիայում բախումների հետևանքով տուժել է 159 ոստիկան և 60 ցուցարար, նրանցից չորսի վիճակը ծանր է։",
-  "Գաղտնի հյուսիսային ճակատ. «Իսրայելն» օգտագործում է Ադրբեջանին Իրանի դեմ պատերազմում",
-  "🇦🇲 Սարգիս Ստեփանյանը՝ հինգերորդ անգամ Աշխարհի չեմպիոն 🏆",
-  "ԱՄՆ փոխնախագահը կապ է հաստատել Իրանի ղեկավարության հետ",
   "Չորս տարվա աշխատանքից հետո՝ նախարարության հեղինակած Սահմանադրություն",
   "Էլեկտրաէներգիայի պլանային անջատումներ",
   "Ուսումն ավարտելուց հետո 3 տարի ՀՀ-ում աշխատելը՝ պարտադիր զինվորական ծառայությունից ազատվելու պայման",
@@ -3301,7 +3297,11 @@
   "Պուտին-Զելենսկի հանդիպումը կարող է տեղի ունենալ Թուրքիայում",
   "Հոսանքազրկումներ՝ Երևանում և մարզերում",
   "Ողբերգпւթյուն Գլենդելում․ ինքնшսպшն է եղել հայազգի Արա Թահմասյանը՝ 5-ամյա որդու հետ",
-  "Պաշտոնական․ հայտնի է ԱԱ-2030-ի որակավորման ձևաչափը․ Եվրոպային մեծ փոփոխություններ են սպասվում"
+  "Պաշտոնական․ հայտնի է ԱԱ-2030-ի որակավորման ձևաչափը․ Եվրոպային մեծ փոփոխություններ են սպասվում",
+  "Ժաննա Անդրեասյանն ընդգծել է շինարարության ընթացքում Հայոց ցեղասպանության զոհերի հուշահամալիրի այցելուների անվտանգությունն ապահովելու կարևորությունը,",
+  "«Հրաշալի օր». Թրամփը՝ Ռուսաստանի և Ուկրաինայի միջև ռազմագերիների փոխանակման մասին",
+  "Լաշա Տալախաձեն վերադարձը նշել է մեդալով, Գոռ Մինասյանը չորրորդն է",
+  "Արշակ սրբազանն ինձ առաջարկել է մասնակցել Գարեգին Բ-ի գահընկեցությանը. Սարոյան"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,12 +3320,24 @@
   "Sputnik Արմենիա"
  ],
  "pending": {
-  "168.am:https://168.am/?p=2536641": {
+  "tg:twentyfournews/335208": {
    "score": 5,
-   "since": 1797502845.5964458
+   "since": 1797503763.154028
+  },
+  "168.am:https://168.am/?p=2536631": {
+   "score": 5,
+   "since": 1797503763.154028
+  },
+  "News.am:https://news.am/hy/news/1081957": {
+   "score": 5,
+   "since": 1797503763.154028
+  },
+  "News.am:https://news.am/hy/news/1081955": {
+   "score": 5,
+   "since": 1797503763.154028
   }
  },
- "last_post": 1797503363.7451532,
+ "last_post": 1797504312.4111726,
  "digest_last": {
   "ՀԷՑ": 1797427362.4817283,
   "Վեոլիա Ջուր": 1795366029.3648093
