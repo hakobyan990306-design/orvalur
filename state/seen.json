@@ -1,24 +1,5 @@
 {
  "seen": [
-  "1in.am:https://www.1in.am/?p=3790368",
-  "tg:twentyfournews/334711",
-  "tg:RadarARM/83639",
-  "tg:factoram/76211",
-  "News.am:https://news.am/hy/news/1081400",
-  "168.am:https://168.am/?p=2534817",
-  "tg:twentyfournews/334710",
-  "News.am:https://news.am/hy/news/1081399",
-  "tg:twentyfournews/334709",
-  "News.am:https://news.am/hy/news/1081398",
-  "tg:twentyfournews/334708",
-  "News.am:https://news.am/hy/news/1081397",
-  "tg:shamshyan_com/58642",
-  "tg:twentyfournews/334713",
-  "tg:RadarARM/83641",
-  "tg:factoram/76213",
-  "News.am:https://news.am/hy/news/1081362",
-  "Factor.am:https://factor.am/?p=1090885",
-  "Aravot.am:https://www.aravot.am/?p=1600338",
   "168.am:https://168.am/?p=2534822",
   "1in.am:https://www.1in.am/?p=3790389",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261215/kbn-shrjanarutjan-mej-e-drel-parizi-astvatsamvor-tatshar-artsate-hushadramy-110445822.html",
@@ -2999,10 +2980,28 @@
   "News.am:https://news.am/hy/news/1081993",
   "tg:factoram/76302",
   "Armsport.am:https://armsport.am/?p=616513",
-  "168.am:https://168.am/?p=2536613"
+  "168.am:https://168.am/?p=2536613",
+  "tg:twentyfournews/335237",
+  "tg:RadarARM/83744",
+  "News.am:https://news.am/hy/news/1081999",
+  "Factor.am:https://factor.am/?p=1091873",
+  "Aravot.am:https://www.aravot.am/?p=1601002",
+  "168.am:https://168.am/?p=2536775",
+  "1in.am:https://www.1in.am/?p=3791296",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261217/gagik-tsarukjani-gvortsvov-datakan-nisty-hetadzgvec-110557601.html",
+  "tg:twentyfournews/335236",
+  "tg:RadarARM/83743",
+  "News.am:https://news.am/hy/news/1081998",
+  "Aravot.am:https://www.aravot.am/?p=1600909",
+  "168.am:https://168.am/?p=2536570",
+  "1in.am:https://www.1in.am/?p=3791311",
+  "tg:twentyfournews/335235",
+  "News.am:https://news.am/hy/news/1081996",
+  "168.am:https://168.am/?p=2536771",
+  "tg:twentyfournews/335234",
+  "News.am:https://news.am/hy/news/1081995"
  ],
  "titles": [
-  "Օջալանին տեղափոխել են բանտի ներսում գտնվող՝ 250 քմ մակերեսով նոր շինություն․ առանձնատան և տնային կալանքի մասին տեղեկությունները հերքվել են",
   "Տվենտեն գերխոշոր հաշվով հաղթանակ է տոնել․ այս արդյունքը ռեկորդային է ակումբի պատմության մեջ",
   "ՀՊԼ․ 12–րդ տուրի արդյունքներն ու մրցաշարային աղյուսակը",
   "Լույսի անջատումներ՝ Երևանի Կենտրոն վարչական շրջան, նոյեմբերի 2-ին; Երևանի Էրեբունի վարչական շրջան, նոյեմբերի 2-ին; Երևանի Նոր Նորք վարչական շրջան, նոյեմբերի 2-ին",
@@ -3301,7 +3300,8 @@
   "Քոչարյանը խցում մենակ է, խցի պայմաններ չեն համապատասխանում սահմանված չափորոշիչներին. Խուդոյան",
   "Թուրքիայի հետ սահմանները բացելու սխեման համաձայնեցված է. Փաշինյան․ ՏԵՍԱՆՅՈՒԹ",
   "Բարսելոնայի նախագահը հանդիպել է Հալանդի գործակալի հետ",
-  "Ալժիրը Ֆրանսիայից փոխհատուցում է պահանջում Սահարայում իրականացված միջուկային փորձարկումների համար"
+  "Ալժիրը Ֆրանսիայից փոխհատուցում է պահանջում Սահարայում իրականացված միջուկային փորձարկումների համար",
+  "Ադրբեջանն ու Վրաստանը գազի մատակարարման նոր 20-ամյա պայմանագիր են ստորագրել"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1797510609.6601512,
+ "last_post": 1797511049.1712005,
  "digest_last": {
   "ՀԷՑ": 1797427362.4817283,
   "Վեոլիա Ջուր": 1795366029.3648093
