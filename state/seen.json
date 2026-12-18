@@ -1,14 +1,5 @@
 {
  "seen": [
-  "tg:twentyfournews/334963",
-  "tg:RadarARM/83699",
-  "tg:fastsportstv/27289",
-  "News.am:https://news.am/hy/news/1081690",
-  "Factor.am:https://factor.am/?p=1091367",
-  "Aravot.am:https://www.aravot.am/?p=1600612",
-  "168.am:https://168.am/?p=2535709",
-  "1in.am:https://www.1in.am/?p=3790859",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261216/hajastanum-plastiki-artadrutjunn-ambvoghjutjamb-chi-sahmanapakvi-shmn-110497213.html",
   "tg:twentyfournews/334962",
   "News.am:https://news.am/hy/news/1081691",
   "Aravot.am:https://www.aravot.am/?p=1600615",
@@ -2999,10 +2990,18 @@
   "Factor.am:https://factor.am/?p=1092313",
   "Aravot.am:https://www.aravot.am/?p=1601317",
   "Armsport.am:https://armsport.am/?p=616606",
-  "News.am:https://news.am/hy/news/1082262"
+  "News.am:https://news.am/hy/news/1082262",
+  "tg:twentyfournews/335454",
+  "Factor.am:https://factor.am/?p=1092306",
+  "Aravot.am:https://www.aravot.am/?p=1601316",
+  "168.am:https://168.am/?p=2537777",
+  "1in.am:https://www.1in.am/?p=3791815",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261218/erevanum-gvortsarkvel-e-frankvofvoniaji-10-rd-khagheri-hethashvarki-zhamacujcy-110605340.html",
+  "1in.am:https://www.1in.am/?p=3791733",
+  "News.am:https://news.am/hy/news/1082258",
+  "News.am:https://news.am/hy/news/1082263"
  ],
  "titles": [
-  "Համայնքային ոստիկաններն ու Գվարդիայի ծառայողները ձերբակալել են դրիֆթ կատարած երիտասարդներին",
   "«Ժողովուրդ». Վանաձորը կրկին գնում է ընտրությունների․ ՔՊ-ն քաղաքապետի պաշտոնում Արեն Մկրտչյանին է տեսնում",
   "«Ժողովուրդ». Աջափնյակի մանկապարտեզում երեխաների նկատմամբ բռնության դեպքը փորձել են կոծկել․ թաղապետը զեկուցել է Ավինյանին",
   "Մակրոնը պատասխանել է Թրամփին․ Ուկրաինան չի հանձնվի և չի հրաժարվի իր ինքնիշխանությունից",
@@ -3301,7 +3300,8 @@
   "Ռուսաստանը հայտնել է ՀՀ արտգործնախարարի՝ Մոսկվա առաջիկա այցի մասին",
   "Փաշինյանը Մոսկվա կմեկնի // 8 տարվա ազատազրկում՝ ԱԱԾ-ի շենքի վրա հրավառ շիշ նետելու համար․ ԼՈՒՐԵՐ",
   "Ֆլիկը գնահատել է Բարսելոնայի 2026 թվականը և խոսել Յամալի ու Պեդրիի մասին",
-  "Ռուսաստանը հայտարարել է, որ Ուկրաինայի հարձակումներից հետո Ղրիմի կամրջով գնացքների երթևեկությունը վերականգնվել է"
+  "Ռուսաստանը հայտարարել է, որ Ուկրաինայի հարձակումներից հետո Ղրիմի կամրջով գնացքների երթևեկությունը վերականգնվել է",
+  "Թուրքիան հայտարարել է, որ այսպես կոչված «Զանգեզուրի միջանցքի» կառուցման համար այլևս որևէ խոչընդոտ չկա"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1797604649.1220298,
+ "last_post": 1797605120.0673816,
  "digest_last": {
   "ՀԷՑ": 1797599629.6636195,
   "Վեոլիա Ջուր": 1795366029.3648093
