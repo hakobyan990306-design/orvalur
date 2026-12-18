@@ -1,19 +1,5 @@
 {
  "seen": [
-  "168.am:https://168.am/?p=2535764",
-  "168.am:https://168.am/?p=2535793",
-  "tg:twentyfournews/334992",
-  "tg:RadarARM/83705",
-  "tg:factoram/76256",
-  "tg:mil_armenia/20022",
-  "News.am:https://news.am/hy/news/1081712",
-  "Factor.am:https://factor.am/?p=1091400",
-  "Aravot.am:https://www.aravot.am/?p=1600654",
-  "168.am:https://168.am/?p=2535806",
-  "1in.am:https://www.1in.am/?p=3790853",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261216/ete-gazi-nerkrman-khndir-lini-elektraenergian-ktankana-rvomanvos-petrvosjani-pataskhany-110502374.html",
-  "tg:twentyfournews/334991",
-  "tg:RadarARM/83704",
   "168.am:https://168.am/?p=2535823",
   "tg:shamshyan_com/58698",
   "tg:twentyfournews/334994",
@@ -2999,10 +2985,23 @@
   "Hetq:https://hetq.am/hy/article/186408",
   "168.am:https://168.am/?p=2537819",
   "News.am:https://news.am/hy/news/1082247",
-  "Factor.am:https://factor.am/?p=1092263"
+  "Factor.am:https://factor.am/?p=1092263",
+  "tg:shamshyan_com/58827",
+  "tg:twentyfournews/335483",
+  "tg:factoram/76338",
+  "Factor.am:https://factor.am/?p=1092332",
+  "Aravot.am:https://www.aravot.am/?p=1601342",
+  "168.am:https://168.am/?p=2537824",
+  "1in.am:https://www.1in.am/?p=3791837",
+  "tg:twentyfournews/335482",
+  "168.am:https://168.am/?p=2537746",
+  "1in.am:https://www.1in.am/?p=3791782",
+  "tg:twentyfournews/335479",
+  "Armsport.am:https://armsport.am/?p=616615",
+  "tg:factoram/76336",
+  "168.am:https://168.am/?p=2537821"
  ],
  "titles": [
-  "Ռեալն ու ԱՊԼ-ի ակումբները պատրաստվում են պայքարել Ինտերի խաղացողի համար",
   "Զապորոժիեի մարզից կտարհանվի 1500 մարդ",
   "ՄԱԿ-ի Գլխավոր ասամբլեան բանաձև է ընդունել Պաղեստինի ժողովրդի ինքնորոշման և անկախության անքակտելիության մասին",
   "Հորմուզի նեղուցում լցանավ է գնդակnծվել. անձնակազմի անդամները չեն տnւժել",
@@ -3301,7 +3300,8 @@
   "Իսպանիայի գավաթ․ հայտնի են Ռեալի և Բարսելոնայի մրցակիցները 1/8 եզրափակիչում",
   "Դեկտեմբերի 21-ին ԱԺ արտահերթ նստաշրջան կգումարվի",
   "Ֆրանսիայում պատրաստվում են բողոքի նոր ակցիաների",
-  "ՔՆՆԱՐԿՈւՄ․ «Թուրանական միջա՞նցք», թե՞ պատմական ճեղքում․ ինչ կտա ԹՐԻՓՓ-ի ընդլայնումը"
+  "ՔՆՆԱՐԿՈւՄ․ «Թուրանական միջա՞նցք», թե՞ պատմական ճեղքում․ ինչ կտա ԹՐԻՓՓ-ի ընդլայնումը",
+  "Ֆլիկը հայտնել է, թե երբ Յամալը կարող է վերադառնալ խաղադաշտ"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3323,17 +3323,9 @@
   "Armsport.am:https://armsport.am/?p=616608": {
    "score": 5,
    "since": 1797606009.7297115
-  },
-  "tg:factoram/76336": {
-   "score": 5,
-   "since": 1797613333.4833276
-  },
-  "tg:twentyfournews/335479": {
-   "score": 5,
-   "since": 1797613333.4833276
   }
  },
- "last_post": 1797613854.0740082,
+ "last_post": 1797614274.1013417,
  "digest_last": {
   "ՀԷՑ": 1797599629.6636195,
   "Վեոլիա Ջուր": 1795366029.3648093
@@ -3341,5 +3333,5 @@
  "top_used": {
   "2026-12-18": 15
  },
- "last_sport": 1797613350.652734
+ "last_sport": 1797614274.101346
 }
