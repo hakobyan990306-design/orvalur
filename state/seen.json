@@ -1,22 +1,5 @@
 {
  "seen": [
-  "168.am:https://168.am/?p=2535589",
-  "1in.am:https://www.1in.am/?p=3790826",
-  "tg:shamshyan_com/58694",
-  "tg:twentyfournews/334957",
-  "News.am:https://news.am/hy/news/1081684",
-  "Factor.am:https://factor.am/?p=1091368",
-  "168.am:https://168.am/?p=2535691",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261216/google-i-himnadirnery-mek-orum-kvorcrel-en-grete-30-mlrd-dvolar-masky-shahel-e-645-mlrd--110496976.html",
-  "tg:twentyfournews/334961",
-  "News.am:https://news.am/hy/news/1081689",
-  "Aravot.am:https://www.aravot.am/?p=1600616",
-  "tg:twentyfournews/334960",
-  "News.am:https://news.am/hy/news/1081688",
-  "tg:twentyfournews/334959",
-  "News.am:https://news.am/hy/news/1081686",
-  "News.am:https://news.am/hy/news/1081685",
-  "News.am:https://news.am/hy/news/1081679",
   "tg:twentyfournews/334963",
   "tg:RadarARM/83699",
   "tg:fastsportstv/27289",
@@ -2999,12 +2982,26 @@
   "Hetq:https://hetq.am/hy/article/186341",
   "tg:twentyfournews/335443",
   "1in.am:https://www.1in.am/?p=3791721",
-  "News.am:https://news.am/hy/news/1082253"
+  "News.am:https://news.am/hy/news/1082253",
+  "tg:twentyfournews/335453",
+  "tg:factoram/76331",
+  "Hetq:https://hetq.am/hy/article/186400",
+  "Factor.am:https://factor.am/?p=1092291",
+  "168.am:https://168.am/?p=2537703",
+  "1in.am:https://www.1in.am/?p=3791819",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261218/hrchakagrervov-chenq-zbaghvum-zakharvovan-tripp-i-veraberjal-rusastani-dirqvorvoshman-masin-110603504.html",
+  "tg:twentyfournews/335452",
+  "tg:factoram/76330",
+  "Hetq:https://hetq.am/hy/article/186342",
+  "168.am:https://168.am/?p=2537771",
+  "tg:twentyfournews/335451",
+  "tg:factoram/76329",
+  "Factor.am:https://factor.am/?p=1092313",
+  "Aravot.am:https://www.aravot.am/?p=1601317",
+  "Armsport.am:https://armsport.am/?p=616606",
+  "News.am:https://news.am/hy/news/1082262"
  ],
  "titles": [
-  "Սա արդեն անձնական է. ինչո՞ւ են մարդիկ անհամաձայնությունն ընկալում որպես վիրավորանք",
-  "Սպիտակ տունը ներկայացրել է Հայաստանի և Ադրբեջանի հետ ամերիկյան ընկերությունների կնքած գործարքների ծավալները",
-  "Ուկրաինայի զինուժը գիշերը հարձակվել է Ռյազանի վրա. տուժածների թվում երեխաներ կան",
   "Համայնքային ոստիկաններն ու Գվարդիայի ծառայողները ձերբակալել են դրիֆթ կատարած երիտասարդներին",
   "«Ժողովուրդ». Վանաձորը կրկին գնում է ընտրությունների․ ՔՊ-ն քաղաքապետի պաշտոնում Արեն Մկրտչյանին է տեսնում",
   "«Ժողովուրդ». Աջափնյակի մանկապարտեզում երեխաների նկատմամբ բռնության դեպքը փորձել են կոծկել․ թաղապետը զեկուցել է Ավինյանին",
@@ -3301,7 +3298,10 @@
   "Խանջյան փողոցում ձերբակալվել է 34-ամյա օտարերկրացի․ հայտնաբերվել է շուրջ 300 գրամ մարիխուանա",
   "Դատախազությունը պահանջում է Կարեն Վանեցյանից և նրան փոխկապակցված անձանցից հօգուտ պետության բռնագանձել 6 անշարժ գույք և շուրջ 183 միլիարդ 24 միլիոն դրամ",
   "Հարցվածների 48%-ը դեմ է սահմանադրության նոր նախագծին, 34%-ը՝ կողմ, մյուսները դեռ չեն կողմնորոշվել",
-  "Ռուսաստանը հայտնել է ՀՀ արտգործնախարարի՝ Մոսկվա առաջիկա այցի մասին"
+  "Ռուսաստանը հայտնել է ՀՀ արտգործնախարարի՝ Մոսկվա առաջիկա այցի մասին",
+  "Փաշինյանը Մոսկվա կմեկնի // 8 տարվա ազատազրկում՝ ԱԱԾ-ի շենքի վրա հրավառ շիշ նետելու համար․ ԼՈՒՐԵՐ",
+  "Ֆլիկը գնահատել է Բարսելոնայի 2026 թվականը և խոսել Յամալի ու Պեդրիի մասին",
+  "Ռուսաստանը հայտարարել է, որ Ուկրաինայի հարձակումներից հետո Ղրիմի կամրջով գնացքների երթևեկությունը վերականգնվել է"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1797603875.3800097,
+ "last_post": 1797604649.1220298,
  "digest_last": {
   "ՀԷՑ": 1797599629.6636195,
   "Վեոլիա Ջուր": 1795366029.3648093
@@ -3328,5 +3328,5 @@
  "top_used": {
   "2026-12-18": 15
  },
- "last_sport": 1797601480.106143
+ "last_sport": 1797604431.6900346
 }
