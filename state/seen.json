@@ -1,20 +1,5 @@
 {
  "seen": [
-  "News.am:https://news.am/hy/news/1081720",
-  "News.am:https://news.am/hy/news/1081718",
-  "News.am:https://news.am/hy/news/1081715",
-  "News.am:https://news.am/hy/news/1081717",
-  "tg:shamshyan_com/58701",
-  "tg:factoram/76259",
-  "News.am:https://news.am/hy/news/1081640",
-  "Hetq:https://hetq.am/hy/article/186347",
-  "Factor.am:https://factor.am/?p=1091410",
-  "Aravot.am:https://www.aravot.am/?p=1600659",
-  "168.am:https://168.am/?p=2535703",
-  "1in.am:https://www.1in.am/?p=3790911",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261216/tvovmas-araqeljani-tun-nerkhuzhats-andzancic-meky-kalanavvorvel-e-1-mln-dramy-hajtnabervel-e-110503035.html",
-  "tg:factoram/76258",
-  "News.am:https://news.am/hy/news/1081716",
   "Hetq:https://hetq.am/hy/article/186287",
   "Factor.am:https://factor.am/?p=1091457",
   "Aravot.am:https://www.aravot.am/?p=1600662",
@@ -2999,10 +2984,24 @@
   "Factor.am:https://factor.am/?p=1092365",
   "168.am:https://168.am/?p=2537697",
   "168.am:https://168.am/?p=2537830",
-  "News.am:https://news.am/hy/news/1082283"
+  "News.am:https://news.am/hy/news/1082283",
+  "tg:twentyfournews/335491",
+  "tg:factoram/76340",
+  "Hetq:https://hetq.am/hy/article/186346",
+  "Aravot.am:https://www.aravot.am/?p=1601363",
+  "168.am:https://168.am/?p=2537839",
+  "1in.am:https://www.1in.am/?p=3791823",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261218/hajastanum-ishkhanapvokhutjunn-anhrazhesht-e-bajc-bavarar-che-hh-nakhkin-varchapet-110610142.html",
+  "tg:twentyfournews/335490",
+  "News.am:https://news.am/hy/news/1082282",
+  "168.am:https://168.am/?p=2537833",
+  "News.am:https://news.am/hy/news/1082285",
+  "News.am:https://news.am/hy/news/1082284",
+  "1in.am:https://www.1in.am/?p=3791794",
+  "News.am:https://news.am/hy/news/1082245",
+  "Factor.am:https://factor.am/?p=1092374"
  ],
  "titles": [
-  "TRIPP-ի զարգացման հայ-ամերիկյան ընկերություն կստեղծվի․ Հայաստանը կհատկացնի 2.6 մլն դրամ",
   "190 անձ 2020 թվականից և 770 անձ 90-ականներից անհայտ կորած են համարվում. Նիկոլ Փաշինյան",
   "Դա սարսափելի էր, ես վախեցած էի․ Կուկուրելյան բացահայտել է, թե ինչ է խոսել Մեսսիի հետ ԱԱ-2026-ի եզրափակիչի վիճելի դրվագում",
   "Ուկրաինական հարվածներից Ռյազանում արդյունաբերական օբյեկտում հրդեհ է բռնկվել, վնասվել է բազմահարկ շենք",
@@ -3301,7 +3300,8 @@
   "Երևանի և 9 մարզի մի շարք հասցեներում էլեկտրաէներգիայի անջատումներ կլինեն",
   "Դորալից՝ Սանկտ Պետերբուրգ․ Նիկոլ Փաշինյանի տարեվերջյան ռուսաստանյան այցը",
   "Դեկտեմբերի 22-ին կքննարկվեն ԵԱՏՄ-ին Հայաստանի մասնակցության հեռանկարները. ՌԴ ԱԳՆ",
-  "Զալուժնին Մեծ Բրիտանիայում դեսպանի պաշտոնից ազատվելու դիմում է ներկայացրել"
+  "Զալուժնին Մեծ Բրիտանիայում դեսպանի պաշտոնից ազատվելու դիմում է ներկայացրել",
+  "Հայաստանը երրորդ անգամ կհյուրընկալի «Մանկական Եվրատեսիլը»"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,13 +3319,8 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {
-  "Armsport.am:https://armsport.am/?p=616608": {
-   "score": 5,
-   "since": 1797606009.7297115
-  }
- },
- "last_post": 1797616768.0813375,
+ "pending": {},
+ "last_post": 1797617028.9001448,
  "digest_last": {
   "ՀԷՑ": 1797599629.6636195,
   "Վեոլիա Ջուր": 1795366029.3648093
