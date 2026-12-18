@@ -1,13 +1,5 @@
 {
  "seen": [
-  "Factor.am:https://factor.am/?p=1091018",
-  "Aravot.am:https://www.aravot.am/?p=1600481",
-  "168.am:https://168.am/?p=2535109",
-  "1in.am:https://www.1in.am/?p=3790600",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261215/erevanum-verelaky-pvokvel-u-ynkel-e-hvorany-2-tuzhats-ka-110470000.html",
-  "tg:twentyfournews/334800",
-  "tg:factoram/76224",
-  "News.am:https://news.am/hy/news/1081521",
   "Factor.am:https://factor.am/?p=1091061",
   "News.am:https://news.am/hy/news/1081510",
   "Aravot.am:https://www.aravot.am/?p=1600484",
@@ -2999,10 +2991,17 @@
   "168.am:https://168.am/?p=2537097",
   "1in.am:https://www.1in.am/?p=3791409",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261217/tvjalnery-khist-nvazecvats-en-iranum-cucadrel-en-hvormuzum-kirarvvogh-akannery-110571269.html",
-  "Armsport.am:https://armsport.am/?p=616563"
+  "Armsport.am:https://armsport.am/?p=616563",
+  "tg:twentyfournews/335315",
+  "News.am:https://news.am/hy/news/1082097",
+  "1in.am:https://www.1in.am/?p=3791485",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261218/hh-taratsqum-pak-ev-dzhvarancaneli-avtvotshanaparhner-kan-ngn-prkarar-tsarajutjun-110572162.html",
+  "News.am:https://news.am/hy/news/1082090",
+  "Armsport.am:https://armsport.am/?p=616553",
+  "tg:twentyfournews/335314",
+  "tg:twentyfournews/335304"
  ],
  "titles": [
-  "Ջրանջատումներ՝ Վթարային ջրանջատում Երևանի Էրեբունի վարչական շրջանում նոյեմբերի 11-ին; Վթարային ջրանջատում Կոտայքի մարզի Հրազդան քաղաքում նոյեմբերի 11-ին",
   "Ջրանջատումներ՝ Վթարային ջրանջատում Երևանի Քանաքեռ-Զեյթուն վարչական շրջանում նոյեմբերի 11-ին; Վթարային ջրանջատում Երևանի Աջափնյակ վարչական շրջանում նոյեմբերի 11-ին",
   "Ջրանջատումներ՝ Վթարային ջրանջատում Լոռու մարզի Վանաձոր քաղաքում նոյեմբերի 11-ին",
   "Ջրանջատումներ՝ Վթարային ջրանջատում Տավուշի մարզի Բերդ քաղաքում նոյեմբերի 12-ին",
@@ -3301,7 +3300,8 @@
   "Հարոյանը, Կամո Հովհաննիսյանը, Օսեյանն ու մյուսները միանում են երթին. Ղազարյանը կգլխավորի շարժումը և հանդիպել է Նոայի ղեկավարությանը",
   "Ռուսաստանը պատրաստ է հրադադար պահպանել նաև Սև ծովում. Պեսկով",
   "«Տվյալները խիստ նվազեցված են». Իրանում ցուցադրել են Հորմուզում կիրառվող ականները",
-  "Անպատասխան զանգեր և պահանջ Լոզանից. Կարեն Գիլոյանը հրապարակել է ՄՕԿ-ի՝ ՀԱՕԿ-ին ուղղված նամակները"
+  "Անպատասխան զանգեր և պահանջ Լոզանից. Կարեն Գիլոյանը հրապարակել է ՄՕԿ-ի՝ ՀԱՕԿ-ին ուղղված նամակները",
+  "Դժվար է պատկերացնել, որ որդիս նույն ճանապարհը կանցնի. Մեսսիի անկեղծ խոստովանությունը"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,27 +3319,14 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {
-  "tg:twentyfournews/335304": {
-   "score": 5,
-   "since": 1797566644.8720753
-  },
-  "Armsport.am:https://armsport.am/?p=616553": {
-   "score": 5,
-   "since": 1797566644.8720753
-  },
-  "1in.am:https://www.1in.am/?p=3791485": {
-   "score": 5,
-   "since": 1797566644.8720753
-  }
- },
- "last_post": 1797569128.40178,
+ "pending": {},
+ "last_post": 1797569419.3955503,
  "digest_last": {
   "ՀԷՑ": 1797513768.933104,
   "Վեոլիա Ջուր": 1795366029.3648093
  },
  "top_used": {
-  "2026-12-18": 3
+  "2026-12-18": 4
  },
- "last_sport": 1797569128.4017866
+ "last_sport": 1797569419.3955543
 }
