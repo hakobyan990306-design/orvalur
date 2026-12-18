@@ -1,27 +1,5 @@
 {
  "seen": [
-  "tg:twentyfournews/334903",
-  "Armsport.am:https://armsport.am/?p=616413",
-  "News.am:https://news.am/hy/news/1081615",
-  "Hetq:https://hetq.am/hy/article/186334",
-  "Factor.am:https://factor.am/?p=1091103",
-  "Aravot.am:https://www.aravot.am/?p=1600564",
-  "168.am:https://168.am/?p=2535536",
-  "1in.am:https://www.1in.am/?p=3790430",
-  "tg:twentyfournews/334902",
-  "Armsport.am:https://armsport.am/?p=616396",
-  "News.am:https://news.am/hy/news/1081440",
-  "Hetq:https://hetq.am/hy/article/186333",
-  "Factor.am:https://factor.am/?p=1091116",
-  "Aravot.am:https://www.aravot.am/?p=1600577",
-  "168.am:https://168.am/?p=2535528",
-  "1in.am:https://www.1in.am/?p=3790625",
-  "tg:twentyfournews/334901",
-  "Armsport.am:https://armsport.am/?p=616388",
-  "News.am:https://news.am/hy/news/1081439",
-  "Aravot.am:https://www.aravot.am/?p=1600575",
-  "168.am:https://168.am/?p=2535533",
-  "1in.am:https://www.1in.am/?p=3790439",
   "tg:twentyfournews/334900",
   "News.am:https://news.am/hy/news/1081438",
   "Aravot.am:https://www.aravot.am/?p=1600574",
@@ -2999,13 +2977,31 @@
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261218/rus-sahmanapahneri-pvokharinman-gvortsyntacy-karvogh-e-2-3-tari-tevel-gabrieljan-110590092.html",
   "News.am:https://news.am/hy/news/1082177",
   "Hetq:https://hetq.am/hy/article/186395",
-  "Factor.am:https://factor.am/?p=1092131"
+  "Factor.am:https://factor.am/?p=1092131",
+  "tg:RadarARM/83768",
+  "tg:mil_armenia/20030",
+  "News.am:https://news.am/hy/news/1082182",
+  "168.am:https://168.am/?p=2537491",
+  "1in.am:https://www.1in.am/?p=3791432",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261218/hh-2-rd-nakhagahy-chi-masnakcum-datin-levvon-qvocharjany-hvor-arvoghjakan-vitshaki-masin-110590556.html",
+  "tg:twentyfournews/335402",
+  "Factor.am:https://factor.am/?p=1092199",
+  "Aravot.am:https://www.aravot.am/?p=1601242",
+  "168.am:https://168.am/?p=2537488",
+  "Factor.am:https://factor.am/?p=1092037",
+  "168.am:https://168.am/?p=2537480",
+  "tg:twentyfournews/335400",
+  "168.am:https://168.am/?p=2537417",
+  "tg:twentyfournews/335399",
+  "168.am:https://168.am/?p=2537133",
+  "168.am:https://168.am/?p=2537407",
+  "tg:factoram/76324",
+  "Factor.am:https://factor.am/?p=1092072",
+  "Aravot.am:https://www.aravot.am/?p=1601215",
+  "tg:twentyfournews/335403",
+  "Hetq:https://hetq.am/hy/article/186335"
  ],
  "titles": [
-  "Լույսի անջատումներ՝ Երևանի Արաբկիր վարչական շրջան, նոյեմբերի 26-ին; Երևանի Քանաոեռ Զեյթուն վարչական շրջան, նոյեմբերի 26-ին; Երևանի Աջափնյակ վարչական շրջան, նոյեմբերի 27-ին",
-  "Լույսի անջատումներ՝ Գեղարքունիքի մարզ`, նոյեմբերի 26-ին",
-  "Լույսի անջատումներ՝ Երևանի Կենտրոն վարչական շրջան, նոյեմբերի 27-ին; Երևանի Արաբկիր վարչական շրջան, նոյեմբերի 27-ին; Երևանի Քանաքեռ Զեյթուն վարչական շրջան, նոյեմբերի 27-ին",
-  "Լույսի անջատումներ՝ Երևանի Արաբկիր վարչական շրջան, նոյեմբերի 30-ին; Երևանի Նոր Նորք վարչական շրջան, նոյեմբերի 30-ին; Երևանի Էրեբունի վարչական շրջան, նոյեմբերի 30-ին",
   "Լույսի անջատումներ՝ Արագածոտնի մարզ, նոյեմբերի 30-ին",
   "Լույսի անջատումներ՝ Վայոց ձորի մարզ, նոյեմբերի 30-ին; Տավուշի մարզ, նոյեմբերի 30-ին",
   "Լույսի անջատումներ՝ Երևանի Արաբկիր վարչական շրջան, դեկտեմբերի 1-ին; Երևանի Նուբարաշեն վարչական շրջան, դեկտեմբերի 1-ին; Երևանի Կենտրոն վարչական շրջան, դեկտեմբերի 2-ին",
@@ -3301,7 +3297,11 @@
   "Ռուս սահմանապահների փոխարինման գործընթացը կարող է 2-3 տարի տևել. Գաբրիելյան",
   "Reuters. Եգիպտոսը Թրամփի «Խաղաղության խորհրդի» հետ համաձայնագրով Գազայի հատվածի համար 3 հազար պաղեստինցի ոստիկան կպատրաստի",
   "ՄԻԵԴ-ը խոսքի ազատության խախտում է արձանագրել «Ասպարեզ»-ի գործով",
-  "Ռուսաստանը հարվածել է Դնեպրին․ վնասվել են Սուրբ Երրորդության մայր տաճարն ու լիցեյը"
+  "Ռուսաստանը հարվածել է Դնեպրին․ վնասվել են Սուրբ Երրորդության մայր տաճարն ու լիցեյը",
+  "Ռոբերտ Քոչարյանն առողջական խնդիրներ ունենալու հիմնավորմամբ չի ներկայացվել դատարան. սկսվեց նրա և ավագ որդու գործի քննությունը",
+  "Դպրոցների ֆինանսավորումը տարեկան կավելանա շուրջ 738 մլն դրամով․ նոր կարգավորումները կգործեն 2027-ից",
+  "Հայազգի տղամարդը կարտաքսվի ԱՄՆ-ից․ նա բազմիցս ձերբակալվել է ընտանեկան բռնության համար",
+  "Մայամիում հանդիպել են Նիկոլ Փաշինյանը և Էմանուել Մակրոնը"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3324,24 +3324,16 @@
    "score": 5,
    "since": 1797590418.3410301
   },
-  "Factor.am:https://factor.am/?p=1092037": {
+  "Aravot.am:https://www.aravot.am/?p=1601227": {
    "score": 5,
-   "since": 1797590418.3410301
+   "since": 1797592272.947359
   },
-  "168.am:https://168.am/?p=2537133": {
+  "tg:twentyfournews/335401": {
    "score": 5,
-   "since": 1797591352.3662891
-  },
-  "News.am:https://news.am/hy/news/1082182": {
-   "score": 5,
-   "since": 1797591352.3662891
-  },
-  "168.am:https://168.am/?p=2537407": {
-   "score": 5,
-   "since": 1797591352.3662891
+   "since": 1797592272.947359
   }
  },
- "last_post": 1797591994.226184,
+ "last_post": 1797592810.0453157,
  "digest_last": {
   "ՀԷՑ": 1797513768.933104,
   "Վեոլիա Ջուր": 1795366029.3648093
