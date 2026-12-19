@@ -1,16 +1,5 @@
 {
  "seen": [
-  "tg:twentyfournews/335025",
-  "News.am:https://news.am/hy/news/1081766",
-  "Aravot.am:https://www.aravot.am/?p=1600716",
-  "Factor.am:https://factor.am/?p=1091514",
-  "Aravot.am:https://www.aravot.am/?p=1600722",
-  "168.am:https://168.am/?p=2535977",
-  "1in.am:https://www.1in.am/?p=3790969",
-  "News.am:https://news.am/hy/news/1081770",
-  "Aravot.am:https://www.aravot.am/?p=1600719",
-  "168.am:https://168.am/?p=2536068",
-  "News.am:https://news.am/hy/news/1081769",
   "168.am:https://168.am/?p=2536065",
   "168.am:https://168.am/?p=2536059",
   "tg:shamshyan_com/58711",
@@ -2999,10 +2988,20 @@
   "tg:shamshyan_com/58835",
   "News.am:https://news.am/hy/news/1082319",
   "Armsport.am:https://armsport.am/?p=616639",
-  "News.am:https://news.am/hy/news/1082336"
+  "News.am:https://news.am/hy/news/1082336",
+  "tg:twentyfournews/335537",
+  "tg:RadarARM/83788",
+  "News.am:https://news.am/hy/news/1082337",
+  "Aravot.am:https://www.aravot.am/?p=1601399",
+  "1in.am:https://www.1in.am/?p=3791921",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261219/hunvari-1ic-elektrvomvobilneri-hamar-ajlevs-artvonutjunner-chen-lini-erevani-avaganu-andam-110614519.html",
+  "News.am:https://news.am/hy/news/1082320",
+  "168.am:https://168.am/?p=2538017",
+  "News.am:https://news.am/hy/news/1082318",
+  "168.am:https://168.am/?p=2537991",
+  "168.am:https://168.am/?p=2538026"
  ],
  "titles": [
-  "Պուտին-Զելենսկի հանդիպումը կարող է տեղի ունենալ Թուրքիայում",
   "Հոսանքազրկումներ՝ Երևանում և մարզերում",
   "Ողբերգпւթյուն Գլենդելում․ ինքնшսպшն է եղել հայազգի Արա Թահմասյանը՝ 5-ամյա որդու հետ",
   "Պաշտոնական․ հայտնի է ԱԱ-2030-ի որակավորման ձևաչափը․ Եվրոպային մեծ փոփոխություններ են սպասվում",
@@ -3301,7 +3300,8 @@
   "Ավտովթար՝ Կոտայքի մարզում․ Երևան-Սևան ավտոճանապարհին 25-ամյա վարորդը «BMW»-ով դուրս է եկել ճանապարհի երթևեկելի գոտուց և հայտնվել ծառերի մեջ․ կա վիրավոր․ ՖՈՏՈՌԵՊՈՐՏԱԺ",
   "Չեռնոգորիայի պատմության մեջ առաջին անգամ գործող նախարար է ձերբակալվել",
   "Անչելոտին մտածում է Բրազիլիայի հավաքականից հեռանալու մասին․ հայտնի են պատճառները",
-  "Հունվարի 1-ից էլեկտրական մեքենաների սեփականատերերը ևս պարտավոր կլինեն կարմիր գծերի համար․ Գևորգ Ստեփանյան"
+  "Հունվարի 1-ից էլեկտրական մեքենաների սեփականատերերը ևս պարտավոր կլինեն կարմիր գծերի համար․ Գևորգ Ստեփանյան",
+  "Թրամփն առաջ է մղում Իսրայելին շուրջ 7 մլրդ դոլարի զենքի մատակարարման ծրագիրը․ NYT"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,13 +3319,8 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {
-  "News.am:https://news.am/hy/news/1082318": {
-   "score": 5,
-   "since": 1797662774.8922567
-  }
- },
- "last_post": 1797663360.69056,
+ "pending": {},
+ "last_post": 1797663734.0430224,
  "digest_last": {
   "ՀԷՑ": 1797599629.6636195,
   "Վեոլիա Ջուր": 1795366029.3648093
