@@ -1,14 +1,5 @@
 {
  "seen": [
-  "168.am:https://168.am/?p=2536065",
-  "168.am:https://168.am/?p=2536059",
-  "tg:shamshyan_com/58711",
-  "tg:twentyfournews/335029",
-  "tg:fastsportstv/27293",
-  "News.am:https://news.am/hy/news/1081639",
-  "Factor.am:https://factor.am/?p=1091540",
-  "Aravot.am:https://www.aravot.am/?p=1600724",
-  "168.am:https://168.am/?p=2536079",
   "1in.am:https://www.1in.am/?p=3790977",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261216/natalja-rvotenbergin-vtarelu-vorvoshum-kam-vtshir-varchakan-dataranum-chka-pastaban-110507568.html",
   "tg:shamshyan_com/58697",
@@ -2999,10 +2990,18 @@
   "168.am:https://168.am/?p=2538017",
   "News.am:https://news.am/hy/news/1082318",
   "168.am:https://168.am/?p=2537991",
-  "168.am:https://168.am/?p=2538026"
+  "168.am:https://168.am/?p=2538026",
+  "tg:shamshyan_com/58836",
+  "tg:twentyfournews/335538",
+  "Factor.am:https://factor.am/?p=1092397",
+  "Aravot.am:https://www.aravot.am/?p=1601418",
+  "168.am:https://168.am/?p=2537967",
+  "1in.am:https://www.1in.am/?p=3791924",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261219/hajastann-u-vrastany-kkhvoracnen-hamagvortsakcutjuny-kiberhancavvorutjan-dem-pajqarum-110615905.html",
+  "1in.am:https://www.1in.am/?p=3791915",
+  "News.am:https://news.am/hy/news/1082321"
  ],
  "titles": [
-  "Հոսանքազրկումներ՝ Երևանում և մարզերում",
   "Ողբերգпւթյուն Գլենդելում․ ինքնшսպшն է եղել հայազգի Արա Թահմասյանը՝ 5-ամյա որդու հետ",
   "Պաշտոնական․ հայտնի է ԱԱ-2030-ի որակավորման ձևաչափը․ Եվրոպային մեծ փոփոխություններ են սպասվում",
   "Ժաննա Անդրեասյանն ընդգծել է շինարարության ընթացքում Հայոց ցեղասպանության զոհերի հուշահամալիրի այցելուների անվտանգությունն ապահովելու կարևորությունը,",
@@ -3301,7 +3300,8 @@
   "Չեռնոգորիայի պատմության մեջ առաջին անգամ գործող նախարար է ձերբակալվել",
   "Անչելոտին մտածում է Բրազիլիայի հավաքականից հեռանալու մասին․ հայտնի են պատճառները",
   "Հունվարի 1-ից էլեկտրական մեքենաների սեփականատերերը ևս պարտավոր կլինեն կարմիր գծերի համար․ Գևորգ Ստեփանյան",
-  "Թրամփն առաջ է մղում Իսրայելին շուրջ 7 մլրդ դոլարի զենքի մատակարարման ծրագիրը․ NYT"
+  "Թրամփն առաջ է մղում Իսրայելին շուրջ 7 մլրդ դոլարի զենքի մատակարարման ծրագիրը․ NYT",
+  "ԱՄՆ-ն ահաբեկչական է ճանաչել Maniac Murder Cult խմբավորումը, որը ծրագրել էր երեխաներին թունավորված կոնֆետներ բաժանել"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1797663734.0430224,
+ "last_post": 1797664643.2628474,
  "digest_last": {
   "ՀԷՑ": 1797599629.6636195,
   "Վեոլիա Ջուր": 1795366029.3648093
