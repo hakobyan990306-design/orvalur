@@ -1,18 +1,5 @@
 {
  "seen": [
-  "tg:shamshyan_com/58726",
-  "tg:twentyfournews/335071",
-  "Aravot.am:https://www.aravot.am/?p=1600806",
-  "168.am:https://168.am/?p=2536275",
-  "Aravot.am:https://www.aravot.am/?p=1600804",
-  "168.am:https://168.am/?p=2536255",
-  "Aravot.am:https://www.aravot.am/?p=1600799",
-  "168.am:https://168.am/?p=2536252",
-  "168.am:https://168.am/?p=2535767",
-  "tg:shamshyan_com/58729",
-  "tg:twentyfournews/335074",
-  "tg:mil_armenia/20025",
-  "News.am:https://news.am/hy/news/1081789",
   "Factor.am:https://factor.am/?p=1091511",
   "Aravot.am:https://www.aravot.am/?p=1600808",
   "168.am:https://168.am/?p=2536281",
@@ -2999,10 +2986,22 @@
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261219/vorvoshel-en-elektramvobilneric-el-pvogh-qamel-patgamavvory-karmir-gtseri-nakhagtsi-masin-110622441.html",
   "tg:twentyfournews/335569",
   "Hetq:https://hetq.am/hy/article/186418",
-  "News.am:https://news.am/hy/news/1082360"
+  "News.am:https://news.am/hy/news/1082360",
+  "tg:RadarARM/83793",
+  "News.am:https://news.am/hy/news/1082384",
+  "Factor.am:https://factor.am/?p=1092443",
+  "Aravot.am:https://www.aravot.am/?p=1601456",
+  "168.am:https://168.am/?p=2538305",
+  "1in.am:https://www.1in.am/?p=3792048",
+  "tg:shamshyan_com/58857",
+  "tg:twentyfournews/335571",
+  "Aravot.am:https://www.aravot.am/?p=1601454",
+  "168.am:https://168.am/?p=2538216",
+  "1in.am:https://www.1in.am/?p=3791896",
+  "tg:shamshyan_com/58858",
+  "tg:twentyfournews/335572"
  ],
  "titles": [
-  "Ոստիկանները բազմադրվագ գողության դեպքեր են բացահայտել․ երկու անձ ձերբակալվել է",
   "Ալեսիա Ռուսոյի հեթ-տրիկը «Արսենալին» հաղթանակ պարգևեց «Ինտերի» նկատմամբ (1-6)",
   "Իրանի դեմ պատերազմի հետևանքով գնաճի արագացման պայմաններում ԵԿԲ-ն ավանդների հիմնական տոկոսադրույքը բարձրացրել է մինչև 2,75%",
   "Հայաստանի տնտեսությունը 2026 թվականի արդյունքներով կունենա 5,5% աճ․ ԱՄՀ",
@@ -3301,7 +3300,8 @@
   "Իսրայելը լայնածավալ ռազմական գործողություն է սկսել Հորդանան գետի Արևմտյան ափին և փակել ավելի քան 50 անցակետ",
   "Բացառիկ տեսանյութ Նաիրի Հունանյանից` Հոկտեմբերի 27-ի ոճրագործությունից ավելի քան 20 տարի անց․ Makaryan News ",
   "«Թեմա համար 1». IMEI կոդերի բազան սև շուկայի վերացո՞ւմ, թե՞ վերահսկողության նոր գործիք",
-  "Իրանը գազային ճգնաժամի պատճառով կարող է փակել դպրոցներն ու պետական հիմնարկները"
+  "Իրանը գազային ճգնաժամի պատճառով կարող է փակել դպրոցներն ու պետական հիմնարկները",
+  "Արտակարգ դեպք՝ Երևանում. ԱՄՆ դեսպանատան հարևանությամբ հրդեհ է բռնկվել «Mercedes»-ում. ավտոմեքենան վերածվել է մետաղի ջարդոնի. ՖՈՏՈՌԵՊՈՐՏԱԺ"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1797684057.1584857,
+ "last_post": 1797684786.962361,
  "digest_last": {
   "ՀԷՑ": 1797599629.6636195,
   "Վեոլիա Ջուր": 1795366029.3648093
