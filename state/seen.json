@@ -1,18 +1,5 @@
 {
  "seen": [
-  "tg:twentyfournews/335067",
-  "tg:RadarARM/83715",
-  "News.am:https://news.am/hy/news/1081799",
-  "Hetq:https://hetq.am/hy/article/186292",
-  "Factor.am:https://factor.am/?p=1091600",
-  "Aravot.am:https://www.aravot.am/?p=1600783",
-  "168.am:https://168.am/?p=2536217",
-  "1in.am:https://www.1in.am/?p=3791018",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261216/ynddimutjan-dzajnery-duq-cheq-stanalu-aram-vardevanjany-ishkhanutjunnerin-110514790.html",
-  "tg:twentyfournews/335066",
-  "News.am:https://news.am/hy/news/1081784",
-  "tg:factoram/76274",
-  "News.am:https://news.am/hy/news/1081800",
   "Aravot.am:https://www.aravot.am/?p=1600793",
   "168.am:https://168.am/?p=2536235",
   "1in.am:https://www.1in.am/?p=3791015",
@@ -2999,12 +2986,22 @@
   "tg:RadarARM/83792",
   "Armsport.am:https://armsport.am/?p=616660",
   "168.am:https://168.am/?p=2538221",
-  "1in.am:https://www.1in.am/?p=3791961"
+  "1in.am:https://www.1in.am/?p=3791961",
+  "tg:shamshyan_com/58853",
+  "tg:twentyfournews/335564",
+  "Hetq:https://hetq.am/hy/article/186416",
+  "168.am:https://168.am/?p=2538249",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261219/lragrvogh-hripsime-jebejjany-dati-e-tvel-nikvol-pashinjanin-eghkeli-bari-hamar-110621195.html",
+  "tg:shamshyan_com/58852",
+  "tg:twentyfournews/335563",
+  "168.am:https://168.am/?p=2538246",
+  "168.am:https://168.am/?p=2538237",
+  "168.am:https://168.am/?p=2538224",
+  "News.am:https://news.am/hy/news/1082366",
+  "168.am:https://168.am/?p=2538240",
+  "168.am:https://168.am/?p=2538153"
  ],
  "titles": [
-  "Լարսը փակ է բոլոր տեսակի տրանսպորտային միջոցների համար",
-  "Իսրայելի դատախազությունը Թուրքիայում բնակվող մաֆիայի պարագլխին մեղադրել է սպանության երկու փորձի համար",
-  "🟨 Այվազովսկու «Յալթայի ծոցը» կտավը Նյու Յորքի աճուրդում վաճառվել է գրեթե 2 միլիոն դոլարով՝ ավելի քան երկու անգամ գերազանցելով նախնական գնահատված արժեքը։",
   "«Կայզեր»-ի երեք աղցանների արտադրությունը կասեցվել է",
   "Չինաստանը և ԱՄՆ-ն կերկարաձգեն առևտրային «հրադադարի» գործողությունը",
   "ԱՄՆ Սենատը հավանություն է տվել մինչև 2042 թվականը չինական ավտոմեքենաների ներմուծման արգելքին",
@@ -3301,7 +3298,10 @@
   "🟨 Խոշոր հրդեհ՝ Մոսկվայի ռեստորաններից մեկում, որտեղ մանկանան միջոցառում էր անցկացվում։ ",
   "Բարսելոնան ընտրություն է կատարել Ալվարեսի և Հալանդի միջև",
   "Իսլամաբադը, Էր Ռիադը, Կահիրեն և Անկարան կոչ են արել երկխոսություն սկսել Մերձավոր Արևելքում",
-  "Ասֆալտի միլիոնները․ Մոսկվան որոշել է Ջլավյաններին թողնել առանց կարողության"
+  "Ասֆալտի միլիոնները․ Մոսկվան որոշել է Ջլավյաններին թողնել առանց կարողության",
+  "Ֆրանսիայում խոշոր հրդեհ է բռնկվել Safran-ի ավիացիոն գործարանում",
+  "Ճապոնիան Ուկրաինային կտրամադրի լրացուցիչ 3.5 միլիարդ դոլար",
+  "Հնդկաստանում վայրի փղի hարձակման հետևանքով չորս մարդ է զnhվել. India Today"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3323,13 +3323,9 @@
   "tg:fastsport_am/2205": {
    "score": 5,
    "since": 1797671020.0395386
-  },
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261219/lragrvogh-hripsime-jebejjany-dati-e-tvel-nikvol-pashinjanin-eghkeli-bari-hamar-110621195.html": {
-   "score": 5,
-   "since": 1797679301.1811604
   }
  },
- "last_post": 1797679838.055517,
+ "last_post": 1797680595.6576788,
  "digest_last": {
   "ՀԷՑ": 1797599629.6636195,
   "Վեոլիա Ջուր": 1795366029.3648093
