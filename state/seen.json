@@ -1,14 +1,5 @@
 {
  "seen": [
-  "tg:twentyfournews/335072",
-  "tg:factoram/76278",
-  "Armsport.am:https://armsport.am/?p=616464",
-  "News.am:https://news.am/hy/news/1081805",
-  "Factor.am:https://factor.am/?p=1091518",
-  "Aravot.am:https://www.aravot.am/?p=1600801",
-  "168.am:https://168.am/?p=2536249",
-  "1in.am:https://www.1in.am/?p=3791030",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261216/ynddimadir-uzherin-miavvorel-e-hhi-glkhin-kakhvats-gvojutenakan-sparnaliqy-zurabjan-110519543.html",
   "tg:shamshyan_com/58726",
   "tg:twentyfournews/335071",
   "Aravot.am:https://www.aravot.am/?p=1600806",
@@ -2999,11 +2990,18 @@
   "1in.am:https://www.1in.am/?p=3791906",
   "News.am:https://news.am/hy/news/1082364",
   "1in.am:https://www.1in.am/?p=3792042",
-  "tg:twentyfournews/335568"
+  "tg:twentyfournews/335568",
+  "tg:twentyfournews/335570",
+  "Armsport.am:https://armsport.am/?p=616646",
+  "News.am:https://news.am/hy/video/1082382",
+  "168.am:https://168.am/?p=2538203",
+  "1in.am:https://www.1in.am/?p=3792045",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261219/vorvoshel-en-elektramvobilneric-el-pvogh-qamel-patgamavvory-karmir-gtseri-nakhagtsi-masin-110622441.html",
+  "tg:twentyfournews/335569",
+  "Hetq:https://hetq.am/hy/article/186418",
+  "News.am:https://news.am/hy/news/1082360"
  ],
  "titles": [
-  "Վաղարշապատ քաղաքի Տերյան փողոցի ավտոտնակներից մեկում ավտոմեքենա է այրվել․ վիրավոր կա",
-  "Էջմիածնում գազաբալոնների տեղադրման կայանում մեքենա է այրվել. մեկ քաղաքացի այրվածքներով հոսպիտալացվել է",
   "Ոստիկանները բազմադրվագ գողության դեպքեր են բացահայտել․ երկու անձ ձերբակալվել է",
   "Ալեսիա Ռուսոյի հեթ-տրիկը «Արսենալին» հաղթանակ պարգևեց «Ինտերի» նկատմամբ (1-6)",
   "Իրանի դեմ պատերազմի հետևանքով գնաճի արագացման պայմաններում ԵԿԲ-ն ավանդների հիմնական տոկոսադրույքը բարձրացրել է մինչև 2,75%",
@@ -3301,7 +3299,9 @@
   "Մոսկվայի կենտրոնում ռեստորան է այրվել․ կա զոհ, տուժածների թվում՝ երկու երեխա",
   "Թրամփը, անտեսելով դեմոկրատների առարկությունները, Իսրայելին շուրջ 7 մլրդ դոլարի սպառազինություն կմատակարարի",
   "Իսրայելը լայնածավալ ռազմական գործողություն է սկսել Հորդանան գետի Արևմտյան ափին և փակել ավելի քան 50 անցակետ",
-  "Բացառիկ տեսանյութ Նաիրի Հունանյանից` Հոկտեմբերի 27-ի ոճրագործությունից ավելի քան 20 տարի անց․ Makaryan News "
+  "Բացառիկ տեսանյութ Նաիրի Հունանյանից` Հոկտեմբերի 27-ի ոճրագործությունից ավելի քան 20 տարի անց․ Makaryan News ",
+  "«Թեմա համար 1». IMEI կոդերի բազան սև շուկայի վերացո՞ւմ, թե՞ վերահսկողության նոր գործիք",
+  "Իրանը գազային ճգնաժամի պատճառով կարող է փակել դպրոցներն ու պետական հիմնարկները"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1797682983.1983147,
+ "last_post": 1797684057.1584857,
  "digest_last": {
   "ՀԷՑ": 1797599629.6636195,
   "Վեոլիա Ջուր": 1795366029.3648093
