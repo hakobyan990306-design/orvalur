@@ -1,13 +1,5 @@
 {
  "seen": [
-  "tg:RadarARM/83724",
-  "Hetq:https://hetq.am/hy/article/186358",
-  "Aravot.am:https://www.aravot.am/?p=1600860",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261217/ajvazvovsku-ktavn-atshurdum-vatsharvel-e-grete-2-mln-dvolarvov-110529779.html",
-  "tg:RadarARM/83723",
-  "News.am:https://news.am/hy/news/1081850",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261217/erevani-lusavvorutjuny-chi-krtshatvel-sakajn-pvopvokhutjunner-en-eghel-qaghaqapetaran-110419431.html",
-  "News.am:https://news.am/hy/news/1081851",
   "tg:twentyfournews/335100",
   "News.am:https://news.am/hy/news/1081854",
   "Armsport.am:https://armsport.am/?p=616485",
@@ -2999,10 +2991,17 @@
   "News.am:https://news.am/hy/news/1082421",
   "News.am:https://news.am/hy/news/1082409",
   "1in.am:https://www.1in.am/?p=3791829",
-  "Armsport.am:https://armsport.am/?p=616698"
+  "Armsport.am:https://armsport.am/?p=616698",
+  "tg:twentyfournews/335614",
+  "News.am:https://news.am/hy/news/1082411",
+  "Aravot.am:https://www.aravot.am/?p=1601487",
+  "1in.am:https://www.1in.am/?p=3791852",
+  "168.am:https://168.am/?p=2538441",
+  "1in.am:https://www.1in.am/?p=3792138",
+  "168.am:https://168.am/?p=2538054",
+  "tg:twentyfournews/335613"
  ],
  "titles": [
-  "«Ժողովուրդ». Ինչպե՞ս է անձը հասել Փաշինյանի առանձնատուն․ Աննա Հակոբյանի դեմ մահափորձի հետքերով",
   "Իրանը հայտարարել է, որ Քեշմ կղզուց հարավ խոցել է ամերիկյան «MQM-170» անօդաչու թռչող սարքը։",
   "Թուրքական ցեմենտը հայկական շուկայում․ աշխարհատնտեսական հետևանքները",
   "«Հրապարակ»․ Պալաչի ձերբակալության պատճառը. ուշագրավ փաստեր են բացահայտվել",
@@ -3301,7 +3300,8 @@
   "Հնդկաստանում ածխահանքում պայթյունի հետևանքով զոհվել է 50 մարդ",
   "Վրաստանը Թուրքիա է արտաքսել նրա քաղաքացուն, որը հետախուզվում էր դիտավորյալ սպանության մեղադրանքով",
   "Կալանավորված անձի անվամբ բերված հյութը պարունակել է խիտ մեթադոնային լուծույթ",
-  "Միլանի ֆուտբոլիստը խաղադաշտը լքել է պատգարակով․ Սիները ներկա է հանդիպմանը՝ առանց հենակների"
+  "Միլանի ֆուտբոլիստը խաղադաշտը լքել է պատգարակով․ Սիները ներկա է հանդիպմանը՝ առանց հենակների",
+  "Տաքսիներում քարսիթների թիվը զգալիորեն կավելանա. ՆԳՆ խոսնակ"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1797705558.79631,
+ "last_post": 1797705828.219381,
  "digest_last": {
   "ՀԷՑ": 1797599629.6636195,
   "Վեոլիա Ջուր": 1795366029.3648093
