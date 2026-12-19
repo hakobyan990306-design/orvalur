@@ -1,16 +1,5 @@
 {
  "seen": [
-  "Aravot.am:https://www.aravot.am/?p=1600819",
-  "168.am:https://168.am/?p=2536299",
-  "tg:twentyfournews/335085",
-  "News.am:https://news.am/hy/news/1081815",
-  "tg:twentyfournews/335084",
-  "tg:twentyfournews/335083",
-  "tg:twentyfournews/335087",
-  "tg:RadarARM/83716",
-  "tg:factoram/76281",
-  "tg:mil_armenia/20026",
-  "Armsport.am:https://armsport.am/?p=616455",
   "News.am:https://news.am/hy/news/1081798",
   "Factor.am:https://factor.am/?p=1091613",
   "Aravot.am:https://www.aravot.am/?p=1600820",
@@ -2999,10 +2988,20 @@
   "tg:fastsportstv/27294",
   "168.am:https://168.am/?p=2538348",
   "168.am:https://168.am/?p=2538344",
-  "1in.am:https://www.1in.am/?p=3791982"
+  "1in.am:https://www.1in.am/?p=3791982",
+  "tg:shamshyan_com/58863",
+  "tg:twentyfournews/335583",
+  "tg:RadarARM/83795",
+  "News.am:https://news.am/hy/news/1082377",
+  "168.am:https://168.am/?p=2538186",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261219/ararati-marzi-avtvotnakneric-mekum-hajtnabervel-e-365-shish-keghts-oghi-ev-kvonjak-ngn-110624219.html",
+  "tg:twentyfournews/335582",
+  "News.am:https://news.am/hy/news/1082392",
+  "tg:twentyfournews/335581",
+  "News.am:https://news.am/hy/news/1082375",
+  "1in.am:https://www.1in.am/?p=3791964"
  ],
  "titles": [
-  "Քիվուն Լեչեի դեմ խաղից առաջ Ինտերից չեմպիոնական արձագանք է պահանջում",
   "Լեհական Orlen էներգետիկ կոնցեռնի դեմ կիբերհարձակման հետևանքով Լիտվայում դադարեցվել է 30 բենզալցակայանի աշխատանքը",
   "Ֆինլանդիան Ռուսաստանին մեղադրել է պաշտոնյաների օգտահաշիվները Signal-ի միջոցով կոտրելու փորձերի մեջ",
   "Մահացել է Վահրամ Աթանեսյանը",
@@ -3301,7 +3300,8 @@
   "Վոլգոգրադի զինվորական հոսպիտալում բռնկված հրդեհի հետևանքով յոթ զինծառայող է զոհվել",
   "Վթարային ջրանջատում Երևանի Դավթաշեն վարչական շրջանում",
   "Մոուրինյուն նշել է 2026 թվականի վատագույն և լավագույն իրադարձությունները",
-  "Սևան-Մարտունի ավտոճանապարհին մեքենան բախվել հողաթմբերին և կողաշրջվել․ կան վիրավորներ"
+  "Սևան-Մարտունի ավտոճանապարհին մեքենան բախվել հողաթմբերին և կողաշրջվել․ կան վիրավորներ",
+  "ԹՐԻՓՓ-ի հայկական շահաբաժինը հաշվում են Տաշքենդում ու Աստանայում"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1797688434.8065526,
+ "last_post": 1797689350.1846032,
  "digest_last": {
   "ՀԷՑ": 1797599629.6636195,
   "Վեոլիա Ջուր": 1795366029.3648093
