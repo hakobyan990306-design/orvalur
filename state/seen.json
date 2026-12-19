@@ -1,17 +1,5 @@
 {
  "seen": [
-  "News.am:https://news.am/hy/news/1081794",
-  "Factor.am:https://factor.am/?p=1091616",
-  "Aravot.am:https://www.aravot.am/?p=1600815",
-  "168.am:https://168.am/?p=2536296",
-  "1in.am:https://www.1in.am/?p=3791044",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261216/iraqi-ishkhanutjunnern-anvorvosh-zhamketvov-argelapakel-en-telegram-y-110523696.html",
-  "tg:twentyfournews/335081",
-  "News.am:https://news.am/hy/news/1081813",
-  "Aravot.am:https://www.aravot.am/?p=1600817",
-  "168.am:https://168.am/?p=2536051",
-  "Armsport.am:https://armsport.am/?p=616470",
-  "News.am:https://news.am/hy/news/1081816",
   "Aravot.am:https://www.aravot.am/?p=1600819",
   "168.am:https://168.am/?p=2536299",
   "tg:twentyfournews/335085",
@@ -2999,10 +2987,21 @@
   "168.am:https://168.am/?p=2538323",
   "Armsport.am:https://armsport.am/?p=616669",
   "tg:twentyfournews/335577",
-  "tg:shamshyan_com/58862"
+  "tg:shamshyan_com/58862",
+  "tg:twentyfournews/335580",
+  "tg:fastsportstv/27304",
+  "News.am:https://news.am/hy/news/1082372",
+  "Factor.am:https://factor.am/?p=1091630",
+  "Aravot.am:https://www.aravot.am/?p=1601459",
+  "168.am:https://168.am/?p=2538350",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261219/mvoskvajum-hrdehvats-restvorani-ajcelunern-u-ashkhatakicnery-voghj-en-mankakan-ombudsmen-110623667.html",
+  "tg:twentyfournews/335579",
+  "tg:fastsportstv/27294",
+  "168.am:https://168.am/?p=2538348",
+  "168.am:https://168.am/?p=2538344",
+  "1in.am:https://www.1in.am/?p=3791982"
  ],
  "titles": [
-  "Դատավորները հրաժարվել են քննել «Շերիֆի» գործը․ ինչ է կատարվել դատարանում",
   "Քիվուն Լեչեի դեմ խաղից առաջ Ինտերից չեմպիոնական արձագանք է պահանջում",
   "Լեհական Orlen էներգետիկ կոնցեռնի դեմ կիբերհարձակման հետևանքով Լիտվայում դադարեցվել է 30 բենզալցակայանի աշխատանքը",
   "Ֆինլանդիան Ռուսաստանին մեղադրել է պաշտոնյաների օգտահաշիվները Signal-ի միջոցով կոտրելու փորձերի մեջ",
@@ -3301,7 +3300,8 @@
   "Արտակարգ դեպք՝ Երևանում. ԱՄՆ դեսպանատան հարևանությամբ հրդեհ է բռնկվել «Mercedes»-ում. ավտոմեքենան վերածվել է մետաղի ջարդոնի. ՖՈՏՈՌԵՊՈՐՏԱԺ",
   "Վոլգոգրադի զինվորական հոսպիտալում բռնկված հրդեհի հետևանքով յոթ զինծառայող է զոհվել",
   "Վթարային ջրանջատում Երևանի Դավթաշեն վարչական շրջանում",
-  "Մոուրինյուն նշել է 2026 թվականի վատագույն և լավագույն իրադարձությունները"
+  "Մոուրինյուն նշել է 2026 թվականի վատագույն և լավագույն իրադարձությունները",
+  "Սևան-Մարտունի ավտոճանապարհին մեքենան բախվել հողաթմբերին և կողաշրջվել․ կան վիրավորներ"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1797687530.0368078,
+ "last_post": 1797688434.8065526,
  "digest_last": {
   "ՀԷՑ": 1797599629.6636195,
   "Վեոլիա Ջուր": 1795366029.3648093
