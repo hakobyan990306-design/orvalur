@@ -1,18 +1,5 @@
 {
  "seen": [
-  "Aravot.am:https://www.aravot.am/?p=1600733",
-  "168.am:https://168.am/?p=2535908",
-  "1in.am:https://www.1in.am/?p=3790985",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261216/inchu-dvolari-nvazman-fvonin-apranqnery-chen-ezhananum-kbi-ev-ishkhanutjan-qajleri-hetqervov-110504843.html",
-  "News.am:https://news.am/hy/news/1081740",
-  "News.am:https://news.am/hy/news/1081730",
-  "Hetq:https://hetq.am/hy/article/186354",
-  "Aravot.am:https://www.aravot.am/?p=1600740",
-  "168.am:https://168.am/?p=2536141",
-  "tg:fastsport_am/2206",
-  "tg:twentyfournews/335040",
-  "168.am:https://168.am/?p=2536121",
-  "tg:fastsport_am/2205",
   "tg:twentyfournews/335039",
   "168.am:https://168.am/?p=2536100",
   "tg:twentyfournews/335038",
@@ -2999,10 +2986,22 @@
   "tg:shamshyan_com/58843",
   "tg:twentyfournews/335547",
   "News.am:https://news.am/hy/news/1082334",
-  "1in.am:https://www.1in.am/?p=3791948"
+  "1in.am:https://www.1in.am/?p=3791948",
+  "tg:shamshyan_com/58845",
+  "tg:twentyfournews/335548",
+  "Hetq:https://hetq.am/hy/article/186332",
+  "Factor.am:https://factor.am/?p=1092412",
+  "Aravot.am:https://www.aravot.am/?p=1601430",
+  "168.am:https://168.am/?p=2538073",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261219/erevanum-mi-qani-pvoghvocner-kanvanapvokhven--110618448.html",
+  "tg:shamshyan_com/58844",
+  "News.am:https://news.am/hy/news/1082351",
+  "Hetq:https://hetq.am/hy/article/186353",
+  "Aravot.am:https://www.aravot.am/?p=1601428",
+  "168.am:https://168.am/?p=2538066",
+  "News.am:https://news.am/hy/news/1082338"
  ],
  "titles": [
-  "8 մլն 589 հազար եվրոյին համարժեք դրամ` Բարգուշատի թունելի ծրագրի մեկնարկի համար",
   "Կասեցվել է «Քարավան» սառեցված մսային կիսապատրաստվածքի արտադրությունը",
   "Թրամփը վետո է դրել Էփշթեյնի գործով նոր նյութերի հրապարակման օրենքի վրա",
   "Կասեցվել է «Սևանի հացի գործարան»-ի Գյումրիի Մայակովսկի փողոցում գործող լավաշի արտադրամասի գործունեությունը",
@@ -3301,7 +3300,8 @@
   "Հերթական ողբերգական դեպքը՝ Երևանում կառուցվող էլիտար թաղամասում․ «Էլիտ Ռեզիդենս» ՓԲԸ կողմից կառուցվող բարձրահարկ շենքի վերելակի հորանում հայտնաբերվել է 20-ամյա տղայի մարմին․ ՖՈՏՈՌԵՊՈՐՏԱԺ, ՏԵՍԱՆՅՈՒԹ",
   "Վթարային ջրանջատում Երևանում․ հասցեներ",
   "Գերմանիայում արագընթաց գնացքի և ավտոմեքենայի բախման հետևանքով երկու մարդ է զոհվել",
-  "Նա մեր իմացած Սամվել Կարապետյանը չէ․ միլիոնների խարդախություն հիվանդանոցի հիմնանորոգման ընթացքում"
+  "Նա մեր իմացած Սամվել Կարապետյանը չէ․ միլիոնների խարդախություն հիվանդանոցի հիմնանորոգման ընթացքում",
+  "ԱՄՆ-ը Կուբայի հետ լարվածության ֆոնին ծովային հետևակայիններ կուղարկի Գուանտանամո․ WSJ"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1797669764.9833157,
+ "last_post": 1797670116.5771906,
  "digest_last": {
   "ՀԷՑ": 1797599629.6636195,
   "Վեոլիա Ջուր": 1795366029.3648093
