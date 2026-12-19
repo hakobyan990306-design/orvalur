@@ -1,15 +1,5 @@
 {
  "seen": [
-  "News.am:https://news.am/hy/news/1081802",
-  "Hetq:https://hetq.am/hy/article/186356",
-  "Factor.am:https://factor.am/?p=1091604",
-  "Aravot.am:https://www.aravot.am/?p=1600796",
-  "168.am:https://168.am/?p=2536239",
-  "1in.am:https://www.1in.am/?p=3791012",
-  "tg:shamshyan_com/58724",
-  "tg:twentyfournews/335068",
-  "tg:factoram/76277",
-  "News.am:https://news.am/hy/news/1081636",
   "Aravot.am:https://www.aravot.am/?p=1600794",
   "168.am:https://168.am/?p=2536246",
   "1in.am:https://www.1in.am/?p=3790935",
@@ -2999,10 +2989,19 @@
   "News.am:https://news.am/hy/news/1082373",
   "tg:shamshyan_com/58854",
   "tg:twentyfournews/335566",
-  "Factor.am:https://factor.am/?p=1092440"
+  "Factor.am:https://factor.am/?p=1092440",
+  "tg:shamshyan_com/58855",
+  "tg:twentyfournews/335567",
+  "Aravot.am:https://www.aravot.am/?p=1601450",
+  "168.am:https://168.am/?p=2538195",
+  "1in.am:https://www.1in.am/?p=3792051",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261219/fransiajum-khvoshvor-hrdeh-e-brnkvel-pashtpanakan-nshanakutjan-aviacivon-gvortsaranum-110622181.html",
+  "168.am:https://168.am/?p=2538257",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261219/hrdeh-mvoskvaji-kentrvonum-nakhnakan-tvjalnervov-ka-mek-zvoh--110621914.html",
+  "168.am:https://168.am/?p=2538191",
+  "News.am:https://news.am/hy/news/1082363"
  ],
  "titles": [
-  "ԱՄՆ Սենատը հավանություն է տվել մինչև 2042 թվականը չինական ավտոմեքենաների ներմուծման արգելքին",
   "Երկու պայման, որոնց չկատարման դեպքում Յամալը կարող է լքել Բարսելոնան",
   "Վաղարշապատ քաղաքի Տերյան փողոցի ավտոտնակներից մեկում ավտոմեքենա է այրվել․ վիրավոր կա",
   "Էջմիածնում գազաբալոնների տեղադրման կայանում մեքենա է այրվել. մեկ քաղաքացի այրվածքներով հոսպիտալացվել է",
@@ -3301,7 +3300,8 @@
   "Ճապոնիան Ուկրաինային կտրամադրի լրացուցիչ 3.5 միլիարդ դոլար",
   "Հնդկաստանում վայրի փղի hարձակման հետևանքով չորս մարդ է զnhվել. India Today",
   "Մոսկվայի կենտրոնում ռեստորան է այրվել․ կա զոհ, տուժածների թվում՝ երկու երեխա",
-  "Թրամփը, անտեսելով դեմոկրատների առարկությունները, Իսրայելին շուրջ 7 մլրդ դոլարի սպառազինություն կմատակարարի"
+  "Թրամփը, անտեսելով դեմոկրատների առարկությունները, Իսրայելին շուրջ 7 մլրդ դոլարի սպառազինություն կմատակարարի",
+  "Իսրայելը լայնածավալ ռազմական գործողություն է սկսել Հորդանան գետի Արևմտյան ափին և փակել ավելի քան 50 անցակետ"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,13 +3319,8 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {
-  "tg:fastsport_am/2205": {
-   "score": 5,
-   "since": 1797671020.0395386
-  }
- },
- "last_post": 1797681340.371659,
+ "pending": {},
+ "last_post": 1797682033.1209016,
  "digest_last": {
   "ՀԷՑ": 1797599629.6636195,
   "Վեոլիա Ջուր": 1795366029.3648093
