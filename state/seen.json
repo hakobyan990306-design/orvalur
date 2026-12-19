@@ -1,19 +1,5 @@
 {
  "seen": [
-  "Aravot.am:https://www.aravot.am/?p=1600730",
-  "168.am:https://168.am/?p=2536097",
-  "1in.am:https://www.1in.am/?p=3790932",
-  "tg:shamshyan_com/58712",
-  "tg:twentyfournews/335030",
-  "News.am:https://news.am/hy/news/1081773",
-  "Aravot.am:https://www.aravot.am/?p=1600728",
-  "1in.am:https://www.1in.am/?p=3790983",
-  "Factor.am:https://factor.am/?p=1091521",
-  "tg:shamshyan_com/58715",
-  "tg:twentyfournews/335033",
-  "News.am:https://news.am/hy/news/1081756",
-  "Factor.am:https://factor.am/?p=1091528",
-  "Aravot.am:https://www.aravot.am/?p=1600729",
   "168.am:https://168.am/?p=2536085",
   "1in.am:https://www.1in.am/?p=3790923",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261216/hh-um-arajin-angam-usumnasirvel-en-kvojughajrery-tmramijvocneri-makardaky-parzelu-hamar-110508186.html",
@@ -2999,11 +2985,23 @@
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261219/germaniajum-aprvogh-aghjka-patvervov-partq-veradardznvogh-qreakanner-en-dzerbakalvel-erevanum-110617313.html",
   "Armsport.am:https://armsport.am/?p=616641",
   "News.am:https://news.am/hy/news/1082323",
-  "Aravot.am:https://www.aravot.am/?p=1601419"
+  "Aravot.am:https://www.aravot.am/?p=1601419",
+  "tg:shamshyan_com/58839",
+  "tg:twentyfournews/335542",
+  "Factor.am:https://factor.am/?p=1092406",
+  "Aravot.am:https://www.aravot.am/?p=1601422",
+  "168.am:https://168.am/?p=2538014",
+  "1in.am:https://www.1in.am/?p=3791803",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261219/bundestagi-pastatghter-en-hajtnabervel-ukrainaji-nevofashistneri-masin-rt-110617582.html",
+  "tg:shamshyan_com/58838",
+  "tg:twentyfournews/335541",
+  "168.am:https://168.am/?p=2538032",
+  "168.am:https://168.am/?p=2538039",
+  "168.am:https://168.am/?p=2538037",
+  "News.am:https://news.am/hy/news/1082327",
+  "tg:shamshyan_com/58837"
  ],
  "titles": [
-  "Լաշա Տալախաձեն վերադարձը նշել է մեդալով, Գոռ Մինասյանը չորրորդն է",
-  "Արշակ սրբազանն ինձ առաջարկել է մասնակցել Գարեգին Բ-ի գահընկեցությանը. Սարոյան",
   "Զապորոժիեին ռուսական հարվածի հետևանքով վիրավորվել է 23 մարդ, այդ թվում՝ երկու երեխա",
   "❗️Գլխավոր դատախազություն են հրավիրել ԳՇ պետի նախկին տեղակալ, գեներալ-մայոր Վալերի Գրիգորյանին և նրա որդուն ",
   "🟢⏳ Կոնֆերենցիաների լիգայի Լիգայի փուլը մոտեցել է ավարտին.",
@@ -3301,7 +3299,9 @@
   "Գերմանիայում ապրող աղջկա պատվերով «պարտք վերադարձնող» քրեականներ են ձերբակալվել Երևանում",
   "Ռեալում որոշում են կայացրել Էնդրիկի հարցում՝ աղմկահարույց հայտարարությունից հետո",
   "Թրամփի վարչակազմը թույլատրել է սկսել հազարավոր սոմալիցիների արտաքսումը",
-  "Հայ երիտասարդը ԱԲ-ի միջոցով վերականգնել է Ջեֆրի Էփշտեյնի գործին առնչվող մանրացված փաստաթղթերը"
+  "Հայ երիտասարդը ԱԲ-ի միջոցով վերականգնել է Ջեֆրի Էփշտեյնի գործին առնչվող մանրացված փաստաթղթերը",
+  "Լոս Անջելեսի օդանավակայանում ռադարի խափանման պատճառով ժամանակավորապես սահմանափակվել են թռիչքները",
+  "Հերթական խարդախության դեպքը՝ Երևանում․ թիրախում Հայաստանում հայտնի հիմնադրամներից մեկի հաղորդակցության ղեկավարն է եղել, ով խոշոր չափի գումար է փոխանցել «Արարատ» և «Ամիօ» բանկերի հաշվեհամարներին"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1797666108.304561,
+ "last_post": 1797666644.0069048,
  "digest_last": {
   "ՀԷՑ": 1797599629.6636195,
   "Վեոլիա Ջուր": 1795366029.3648093
