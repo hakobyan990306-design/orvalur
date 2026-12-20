@@ -1,15 +1,5 @@
 {
  "seen": [
-  "tg:shamshyan_com/58741",
-  "168.am:https://168.am/?p=2536365",
-  "tg:twentyfournews/335127",
-  "tg:twentyfournews/335138",
-  "tg:RadarARM/83729",
-  "tg:factoram/76285",
-  "Factor.am:https://factor.am/?p=1091664",
-  "Aravot.am:https://www.aravot.am/?p=1600868",
-  "168.am:https://168.am/?p=2536367",
-  "1in.am:https://www.1in.am/?p=3791126",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261217/fly-arystan-aviaynkerutjuny-versksel-e-aktauerevan-chvertery-110535813.html",
   "tg:twentyfournews/335137",
   "tg:RadarARM/83728",
@@ -2999,10 +2989,19 @@
   "168.am:https://168.am/?p=2538482",
   "Armsport.am:https://armsport.am/?p=616702",
   "News.am:https://news.am/hy/news/1082341",
-  "Hetq:https://hetq.am/hy/article/186362"
+  "Hetq:https://hetq.am/hy/article/186362",
+  "tg:shamshyan_com/58884",
+  "tg:twentyfournews/335627",
+  "168.am:https://168.am/?p=2538487",
+  "1in.am:https://www.1in.am/?p=3792183",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261220/turqiajum-grancvats-erkrasharzhi-hetevanqvov-tuzhatsner-kan-nakharar-110629152.html",
+  "tg:shamshyan_com/58883",
+  "1in.am:https://www.1in.am/?p=3792168",
+  "tg:twentyfournews/335625",
+  "1in.am:https://www.1in.am/?p=3792177",
+  "tg:twentyfournews/335626"
  ],
  "titles": [
-  "Լեհական Orlen էներգետիկ կոնցեռնը ենթարկվել է լայնածավալ կիբերհարձակման",
   "Երևանի քաղաքապետարանին պատրաստ է օգնել միայն Հակակոռուպցիոն կոմիտեն",
   "🟨 Ըստ ուկրաինական ԶԼՄ-ների՝ Ուկրաինան կրկին հարվածել է Ղրիմի կամրջին։",
   "⚡ Պրիմերայում այսօր հանդիպելու են հետնապահ «Մալագան» և առաջատար «Բարսելոնան»: Իսպանիայի գործող չեմպիոնը նորեկին գերազանցում է 40 միավորով:",
@@ -3301,7 +3300,8 @@
   "Գիշերը Վանում գրանցված երկրաշարժի հետևանքով կան վիրավորներ և վնասված շինություններ․ ինչ է հայտնի",
   "🎥 Միլանը չկարողացավ հաղթել Կոմոյին",
   "Հաթշեփսութի տաճարի մոտ հայտնաբերել են տեղական կառավարչի 3 500 տարվա դամբարանը՝ հազվագյուտ կահույքով",
-  "Աբովյանի նախկին համայնքապետ Վահագն Գևորգյանի և նրա տեղակալի գործն ուղարկվել է դատարան"
+  "Աբովյանի նախկին համայնքապետ Վահագն Գևորգյանի և նրա տեղակալի գործն ուղարկվել է դատարան",
+  "Ռուսաստանի զինված ուժերը պետական ​​սահմանի մոտակայքում խոցել են 300 կգ պայթուցիկ նյութ տեղափոխող ուկրաինական երկու «Enterprise» տիպի անօդաչու թռչող սարք։ Այս մասին ՏԱՍՍ-ին հայտնել է «Հյուսիս» խմբավորմ"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,13 +3319,8 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {
-  "1in.am:https://www.1in.am/?p=3792177": {
-   "score": 5,
-   "since": 1797744212.9003203
-  }
- },
- "last_post": 1797745619.017343,
+ "pending": {},
+ "last_post": 1797746052.9417233,
  "digest_last": {
   "ՀԷՑ": 1797599629.6636195,
   "Վեոլիա Ջուր": 1795366029.3648093
