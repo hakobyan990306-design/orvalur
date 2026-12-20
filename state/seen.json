@@ -1,22 +1,5 @@
 {
  "seen": [
-  "Factor.am:https://factor.am/?p=1091727",
-  "Aravot.am:https://www.aravot.am/?p=1600895",
-  "168.am:https://168.am/?p=2536452",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261217/tavushum-aragatsvotnum-ev-araratum-mi-sharq-dprvocner-kmiavvorven-110539847.html",
-  "tg:twentyfournews/335161",
-  "Aravot.am:https://www.aravot.am/?p=1600889",
-  "168.am:https://168.am/?p=2536446",
-  "tg:twentyfournews/335159",
-  "168.am:https://168.am/?p=2536410",
-  "tg:twentyfournews/335158",
-  "168.am:https://168.am/?p=2536443",
-  "tg:twentyfournews/335157",
-  "168.am:https://168.am/?p=2536437",
-  "News.am:https://news.am/hy/news/1081918",
-  "Factor.am:https://factor.am/?p=1091723",
-  "168.am:https://168.am/?p=2536449",
-  "Armsport.am:https://armsport.am/?p=616488",
   "tg:shamshyan_com/58747",
   "tg:RadarARM/83733",
   "News.am:https://news.am/hy/news/1081869",
@@ -2999,12 +2982,26 @@
   "168.am:https://168.am/?p=2538532",
   "tg:shamshyan_com/58899",
   "News.am:https://news.am/hy/news/1082447",
-  "News.am:https://news.am/hy/news/1082462"
+  "News.am:https://news.am/hy/news/1082462",
+  "tg:fastsport_am/2238",
+  "Hetq:https://hetq.am/hy/article/186425",
+  "168.am:https://168.am/?p=2538540",
+  "1in.am:https://www.1in.am/?p=3792237",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261220/rusakan-zvorqy-verahskvoghutjan-tak-e-vercrel-berezhnvoje-bnakavajry-rd-pn-110632994.html",
+  "tg:fastsport_am/2237",
+  "tg:twentyfournews/335663",
+  "Hetq:https://hetq.am/hy/article/186424",
+  "168.am:https://168.am/?p=2538535",
+  "1in.am:https://www.1in.am/?p=3792243",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261220/danakaharutjun-erevani-kentrvonum-3-eritasardi-teghapvokhel-en-hivandanvoc-110632844.html",
+  "tg:twentyfournews/335662",
+  "Hetq:https://hetq.am/hy/article/186368",
+  "tg:fastsport_am/2235",
+  "tg:twentyfournews/335665",
+  "News.am:https://news.am/hy/news/1082448",
+  "tg:fastsport_am/2236"
  ],
  "titles": [
-  "Յուվենտուսը չի կարողանում հաղթել հետնապահներին. հերթական ճգնաժամը",
-  "ԱՄՆ-ն հանձնառու է համագործակցել Ադրբեջանի հետ՝ Հարավային Կովկասում խաղաղություն կառուցելու համար",
-  "🟨 Նոր Սահմանադրությունն ընդունվում է հանուն պետության հարատևության։",
   "WP․ ԱՄՆ բանակի փոխգնդապետը Մեծ Բրիտանիայում ձերբակալվել է Ռուսաստանի օգտին լրտեսելու փորձի համար",
   "Կուբայի կառավարության անդամները երկրից հեռանալու համար ԱՄՆ-ից օգնություն են խնդրել․ աղբյուր",
   "Պատեհ պահի մանրամասները կներկայացնենք. ՆԳ նախարարը` Աննա Հակոբյանի վրա մահափորձի մասին",
@@ -3301,7 +3298,10 @@
   "Փեզեշքիան․ Իրանը կշարունակի նավթ արտահանել այլընտրանքային երթուղիներով",
   "Միջադեպ Երևանի կենտրոնում. «Մարկո գրուպ»-ի մոտից 3 երիտասարդ տղաներ մարմնական վնասվածքներով տեղափոխվել են հիվանդանոց. Երևանի շտապբուժօգնության և Հերացու անվան թիվ 1 համալսարանական հիվանդանոցի բժիշկներ",
   "CBS News․ ԱՄՆ-ում պատրաստվում են ձերբակալել օրինական հիմքով երկիր մուտք գործած հազարավոր սոմալիացի փախստականների",
-  "Խաղաղության մասին հայտարարող Ադրբեջանը հերթական հակահայկական միջոցառումն է անցկացնում"
+  "Խաղաղության մասին հայտարարող Ադրբեջանը հերթական հակահայկական միջոցառումն է անցկացնում",
+  "Ռուսական զորքը վերահսկողության տակ է վերցրել Խարկովի մարզի Բերեժնոյե բնակավայրը. ՌԴ ՊՆ",
+  "Սերբիան միջազգային փորձագետների կներգրավի Prva Iskra գործարանում տեղի ունեցած պայթյունների քննության մեջ",
+  "Մարիո Հիլայի վնասվածքը ստիպել է «Միլանին» փոխել տրանսֆերային ծրագրերը"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,13 +3320,13 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1797757432.3925495,
+ "last_post": 1797758339.610621,
  "digest_last": {
   "ՀԷՑ": 1797599629.6636195,
   "Վեոլիա Ջուր": 1795366029.3648093
  },
  "top_used": {
-  "2026-12-20": 11
+  "2026-12-20": 12
  },
- "last_sport": 1797755434.83995
+ "last_sport": 1797758339.6106255
 }
