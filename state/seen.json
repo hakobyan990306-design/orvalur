@@ -1,19 +1,5 @@
 {
  "seen": [
-  "168.am:https://168.am/?p=2536387",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261217/hajastann-u-amen-pashtpanakan-hamagvortsakcutjan-pajmanagir-kstvoragren-110538482.html",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261217/hhum-tarecnerin-khnamatar-yntaniqnerum-khnamelu-hamar-amsakan-203-hazar-dram-kvtsharen-110538038.html",
-  "tg:fastsport_am/2191",
-  "News.am:https://news.am/hy/news/1081867",
-  "tg:twentyfournews/335148",
-  "tg:twentyfournews/335152",
-  "tg:factoram/76293",
-  "News.am:https://news.am/hy/news/1081908",
-  "Factor.am:https://factor.am/?p=1091685",
-  "Aravot.am:https://www.aravot.am/?p=1600888",
-  "168.am:https://168.am/?p=2536431",
-  "1in.am:https://www.1in.am/?p=3791183",
-  "News.am:https://news.am/hy/news/1081907",
   "Factor.am:https://factor.am/?p=1091671",
   "168.am:https://168.am/?p=2536377",
   "News.am:https://news.am/hy/news/1081904",
@@ -2999,12 +2985,23 @@
   "tg:twentyfournews/335645",
   "Armsport.am:https://armsport.am/?p=616740",
   "Hetq:https://hetq.am/hy/article/186366",
-  "tg:twentyfournews/335649"
+  "tg:twentyfournews/335649",
+  "tg:twentyfournews/335652",
+  "tg:RadarARM/83807",
+  "News.am:https://news.am/hy/video/1082455",
+  "Hetq:https://hetq.am/hy/article/186423",
+  "168.am:https://168.am/?p=2538520",
+  "1in.am:https://www.1in.am/?p=3792216",
+  "tg:shamshyan_com/58894",
+  "tg:twentyfournews/335651",
+  "News.am:https://news.am/hy/news/1082442",
+  "168.am:https://168.am/?p=2538518",
+  "1in.am:https://www.1in.am/?p=3792222",
+  "tg:shamshyan_com/58895",
+  "Armsport.am:https://armsport.am/?p=616744",
+  "News.am:https://news.am/hy/news/1082453"
  ],
  "titles": [
-  "Չինական ընկերությունը ՀՀ–ում բարձր լարման հաստատուն հոսանքի փոխակերպիչ կայան կկառուցի",
-  "ՀՀ ԱԱԾ-ի հետ կապերի մեջ մեղադրվող թալիշ պատմաբանն Ադրբեջանում 5 տարվա ազատազրկման է դատապարտվել",
-  "Լիբանանի վարչապետը «Հեզբոլլահի» բողոքի ցույցերի ֆոնին հայտարարել է բարեփոխումներին աջակցության մասին",
   "Տեղի է ունենում «Թրամփի ուղի՝ հանուն միջազգային խաղաղության և բարգավաճման» հռչակագրի ստորագրումը",
   "Գեղարքունիքի մարզի մի շարք բնակավայրերում գազանջատում է",
   "Politico. Մարկո Ռուբիոն դադարել է պատասխանել Զելենսկու զանգերին",
@@ -3301,7 +3298,10 @@
   "ՊՆ-ում բնակարանների հատկացման գործով Սեյրան Օհանյանի և ևս չորս անձի վերաբերյալ վարույթն ուղարկվել է դատարան",
   "Բախում թիմակցի հետ և կոտրված քիթ․ Բարսելոնայի դարպասապահը կարող է բաց թողնել կատալոնական դերբին",
   "Գոռ Վարդանյանից հօգուտ Հայաստանի կբռնագանձվի 128 մլն դրամ և շարժական գույք",
-  "ԱՄՆ նոր Սենատը կքննի Իրանի հետ հակամարտության պատճառները"
+  "ԱՄՆ նոր Սենատը կքննի Իրանի հետ հակամարտության պատճառները",
+  "Արտակարգ դեպք՝ Կոտայքի մարզում․ Արզնի համայնքում վագոն-տնակում բռնկված կրակն ու ծուխը տեսանելի էին մի քանի հարյուր մետրից. այն վերածվել է մոխրակույտի․ ՖՈՏՈՌԵՊՈՐՏԱԺ, ՏԵՍԱՆՅՈՒԹ https://shamshyan.com/hy/",
+  "Ռիվեր Փլեյթը ջախջախել է Սելարայանի Բելգրանոյին և նվաճել Չեմպիոնների գավաթը",
+  "Ռումինիան Ռուսաստանին մեղադրել է երեք առևտրային նավերի վրա հարձակման մեջ և խոցել անօդաչու թռչող սարք"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,13 +3320,13 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1797752858.641631,
+ "last_post": 1797753783.9371173,
  "digest_last": {
   "ՀԷՑ": 1797599629.6636195,
   "Վեոլիա Ջուր": 1795366029.3648093
  },
  "top_used": {
-  "2026-12-20": 9
+  "2026-12-20": 10
  },
- "last_sport": 1797752450.3716946
+ "last_sport": 1797753578.6626332
 }
