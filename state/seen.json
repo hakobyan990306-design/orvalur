@@ -1,15 +1,5 @@
 {
  "seen": [
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261217/lukashenkvon-sparnacel-e-agresiaji-depqum-andzamb-seghmel-oreshniki-kvotshaky-110559473.html",
-  "tg:twentyfournews/335243",
-  "News.am:https://news.am/hy/news/1081860",
-  "Aravot.am:https://www.aravot.am/?p=1601013",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261217/kanvonnery-pvokhvum-en-inch-spasel-hajastani-ansharzh-gujqi-shukajic-110554132.html",
-  "tg:twentyfournews/335242",
-  "Aravot.am:https://www.aravot.am/?p=1601011",
-  "168.am:https://168.am/?p=2536754",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261217/multi-grupi-mi-sharq-ynkerutjunneri-kaparaknqumnery-hanvats-en-iveta-tvonvojan--110557962.html",
-  "168.am:https://168.am/?p=2536805",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261217/araratcementi-petakanacmamb-pvordzum-en-turqakan-cementi-hamar-tegh-bacel-tvonvojan-110558944.html",
   "168.am:https://168.am/?p=2536751",
   "tg:twentyfournews/335246",
@@ -2999,11 +2989,19 @@
   "News.am:https://news.am/hy/news/1082517",
   "168.am:https://168.am/?p=2538731",
   "Hetq:https://hetq.am/hy/article/186430",
-  "tg:twentyfournews/335742"
+  "tg:twentyfournews/335742",
+  "168.am:https://168.am/?p=2538745",
+  "News.am:https://news.am/hy/news/1082539",
+  "168.am:https://168.am/?p=2538425",
+  "News.am:https://news.am/hy/video/1082538",
+  "168.am:https://168.am/?p=2538743",
+  "168.am:https://168.am/?p=2538751",
+  "168.am:https://168.am/?p=2538748",
+  "168.am:https://168.am/?p=2538734",
+  "News.am:https://news.am/hy/news/1082519",
+  "Armsport.am:https://armsport.am/?p=616802"
  ],
  "titles": [
-  "Ֆրանսիայում մահացած են գտել բռնցքամարտի աշխարհի նախկին չեմպիոնին",
-  "Առաջարկվում է մինչև 2028 թվականի վերջը պահպանել բանկերի շահաբաժինների պետական տուրքը",
   "Ատալանտա 4-0 Մյալբյու. «Ատալանտան»՝ Կոնֆերենցիաների լիգայի 1/8 եզրափակիչում",
   "«Հանգստացե՛ք և մի՛ սադրեք». Պուտինը դիմել է արևմտյան քաղաքական գործիչներին",
   "Ուկրաինան կողմ է, որ մարտական գործողությունները նաև հունվարի 8-ից հետո չվերսկսվեն. Զելենսկի",
@@ -3301,7 +3299,9 @@
   "❗️Այս օրերին նախագահ Քոչարյանը երկու անգամ կորցրել է գիտակցությունն ԱԱԾ մեկուսարանում բարձր ճնշման հետևանքով, հայտնել է նրա փաստաբաններից Հովհաննես Խուդոյանը։",
   "ԱՊԼ–ում պատմական հակառեկորդ է գրանցվել",
   "Հոսանքազրկումներ՝ Երևանում և մարզերում",
-  "❗️❗️❗️24News-ի բացառիկ տեղեկությունների համաձայն, 28 տարի առաջ Երևանում իր բնակարանի շքամուտքում պաշտպանության նախկին փոխնախարար Վահրամ Խորխոռունու սպանության գործով մեղադրյալ Հրայր Նարիմանյանին ՌԴ իր"
+  "❗️❗️❗️24News-ի բացառիկ տեղեկությունների համաձայն, 28 տարի առաջ Երևանում իր բնակարանի շքամուտքում պաշտպանության նախկին փոխնախարար Վահրամ Խորխոռունու սպանության գործով մեղադրյալ Հրայր Նարիմանյանին ՌԴ իր",
+  "Իտալիայում ավելի քան 17 տարի անց վերականգնվել է 309 մարդու կյանք խլած երկրաշարժից ավերված տաճարը",
+  "🎥 Թիկնիզյանը գոլային փոխանցում է կատարել․ Օլիմպիակոսը ջախջախել է մրցակցին"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,24 +3320,12 @@
   "Sputnik Արմենիա"
  ],
  "pending": {
-  "Armsport.am:https://armsport.am/?p=616802": {
-   "score": 5,
-   "since": 1797786155.9647603
-  },
   "Armsport.am:https://armsport.am/?p=616775": {
    "score": 5,
    "since": 1797786155.9647603
-  },
-  "News.am:https://news.am/hy/news/1082539": {
-   "score": 5,
-   "since": 1797789806.6289554
-  },
-  "News.am:https://news.am/hy/video/1082538": {
-   "score": 5,
-   "since": 1797789806.6289554
   }
  },
- "last_post": 1797789999.529344,
+ "last_post": 1797790973.6122773,
  "digest_last": {
   "ՀԷՑ": 1797599629.6636195,
   "Վեոլիա Ջուր": 1795366029.3648093
@@ -3345,5 +3333,5 @@
  "top_used": {
   "2026-12-20": 15
  },
- "last_sport": 1797789117.5384865
+ "last_sport": 1797790973.6122816
 }
