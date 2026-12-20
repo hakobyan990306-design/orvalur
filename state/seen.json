@@ -1,16 +1,5 @@
 {
  "seen": [
-  "Factor.am:https://factor.am/?p=1091671",
-  "168.am:https://168.am/?p=2536377",
-  "News.am:https://news.am/hy/news/1081904",
-  "168.am:https://168.am/?p=2536426",
-  "News.am:https://news.am/hy/news/1081903",
-  "News.am:https://news.am/hy/news/1081905",
-  "Aravot.am:https://www.aravot.am/?p=1600885",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261217/heghuk-gazi-shukajum-iravitshaky-kditarkenq-gevvorgjany-rd-sahmanapakumneri-masin-110539009.html",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261217/arvoghjutjan-petakan-apahvovagrutjan-hamar-avel-pvokhancvats-gumarnery-kveradardzven-110538936.html",
-  "Armsport.am:https://armsport.am/?p=616491",
-  "tg:shamshyan_com/58745",
   "tg:twentyfournews/335156",
   "tg:RadarARM/83731",
   "Hetq:https://hetq.am/hy/article/186304",
@@ -2999,11 +2988,20 @@
   "1in.am:https://www.1in.am/?p=3792222",
   "tg:shamshyan_com/58895",
   "Armsport.am:https://armsport.am/?p=616744",
-  "News.am:https://news.am/hy/news/1082453"
+  "News.am:https://news.am/hy/news/1082453",
+  "tg:shamshyan_com/58897",
+  "News.am:https://news.am/hy/news/1082443",
+  "Aravot.am:https://www.aravot.am/?p=1601517",
+  "168.am:https://168.am/?p=2538522",
+  "1in.am:https://www.1in.am/?p=3792228",
+  "tg:shamshyan_com/58896",
+  "tg:twentyfournews/335653",
+  "News.am:https://news.am/hy/news/1082456",
+  "tg:shamshyan_com/58893",
+  "1in.am:https://www.1in.am/?p=3792255",
+  "tg:twentyfournews/335654"
  ],
  "titles": [
-  "Տեղի է ունենում «Թրամփի ուղի՝ հանուն միջազգային խաղաղության և բարգավաճման» հռչակագրի ստորագրումը",
-  "Գեղարքունիքի մարզի մի շարք բնակավայրերում գազանջատում է",
   "Politico. Մարկո Ռուբիոն դադարել է պատասխանել Զելենսկու զանգերին",
   "Կիեւը պատրաստվում է ձմռանը ջեռուցման եւ էլեկտրաէներգիայի պակասի վտանգի ներքո",
   "Պուտինն անհեթեթություն է անվանել ՆԱՏՕ-ի երկրներ ՌԴ-ի ներխուժման մասին եվրոպական կողմի հայտարարությունները",
@@ -3301,7 +3299,9 @@
   "ԱՄՆ նոր Սենատը կքննի Իրանի հետ հակամարտության պատճառները",
   "Արտակարգ դեպք՝ Կոտայքի մարզում․ Արզնի համայնքում վագոն-տնակում բռնկված կրակն ու ծուխը տեսանելի էին մի քանի հարյուր մետրից. այն վերածվել է մոխրակույտի․ ՖՈՏՈՌԵՊՈՐՏԱԺ, ՏԵՍԱՆՅՈՒԹ https://shamshyan.com/hy/",
   "Ռիվեր Փլեյթը ջախջախել է Սելարայանի Բելգրանոյին և նվաճել Չեմպիոնների գավաթը",
-  "Ռումինիան Ռուսաստանին մեղադրել է երեք առևտրային նավերի վրա հարձակման մեջ և խոցել անօդաչու թռչող սարք"
+  "Ռումինիան Ռուսաստանին մեղադրել է երեք առևտրային նավերի վրա հարձակման մեջ և խոցել անօդաչու թռչող սարք",
+  "Վաշինգտոնում թիրախավորել են Հայաստանի առևտուրն Իրանի հետ",
+  "Մեկուկես տարվա ընթացքում Ռուսաստանն ապահովել է ուկրաինական գերությունից 5100 մարդու վերադարձը"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1797753783.9371173,
+ "last_post": 1797754468.0698295,
  "digest_last": {
   "ՀԷՑ": 1797599629.6636195,
   "Վեոլիա Ջուր": 1795366029.3648093
