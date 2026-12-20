@@ -1,17 +1,5 @@
 {
  "seen": [
-  "tg:twentyfournews/335235",
-  "News.am:https://news.am/hy/news/1081996",
-  "168.am:https://168.am/?p=2536771",
-  "tg:twentyfournews/335234",
-  "News.am:https://news.am/hy/news/1081995",
-  "tg:twentyfournews/335241",
-  "Aravot.am:https://www.aravot.am/?p=1601009",
-  "1in.am:https://www.1in.am/?p=3791305",
-  "tg:twentyfournews/335240",
-  "News.am:https://news.am/hy/news/1081997",
-  "Factor.am:https://factor.am/?p=1091856",
-  "1in.am:https://www.1in.am/?p=3791287",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261217/khvorhurd-chei-ta-mijamtel-haj-ekeghecu-gvortserin-rus-prankernery-zangel-en-fivona-hilin-110557886.html",
   "tg:twentyfournews/335239",
   "News.am:https://news.am/hy/news/1082000",
@@ -2999,11 +2987,21 @@
   "tg:shamshyan_com/58934",
   "168.am:https://168.am/?p=2538717",
   "News.am:https://news.am/hy/news/1082512",
-  "168.am:https://168.am/?p=2538711"
+  "168.am:https://168.am/?p=2538711",
+  "tg:twentyfournews/335740",
+  "Armsport.am:https://armsport.am/?p=616788",
+  "News.am:https://news.am/hy/news/1082514",
+  "Aravot.am:https://www.aravot.am/?p=1601597",
+  "168.am:https://168.am/?p=2538722",
+  "1in.am:https://www.1in.am/?p=3791994",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261220/rvobert-qvocharjany-aats-mekusaranum-ushagnac-e-eghel-pastaban-110644142.html",
+  "News.am:https://news.am/hy/news/1082537",
+  "168.am:https://168.am/?p=2538725",
+  "tg:twentyfournews/335738",
+  "tg:twentyfournews/335739",
+  "Armsport.am:https://armsport.am/?p=616778"
  ],
  "titles": [
-  "⚪👑 Այս տարվա վերջին տնային խաղում Մադրիդի «Ռեալը» հյուրընկալելու է «Օսասունային», որին «Սանտիագո Բեռնաբեուում» վերջին անգամ պարտվել է 2004 թվականին:",
-  "Թբիլիսիի կողմից Բաքու արտաքսված լրագրողի համար դատախազը 9 տարվա ազատազրկում է պահանջել",
   "Չվերահսկվող, անտեր-անտիրական վիճակ է. 5-6 տարիների ընթացքում 60 տոկոսով մսի գինը թանկացել է. Աշոտ Հարությունյան",
   "ԻԻՀ քաղաքացիները օգնություն են խնդրում հայրենիք վերադառնալու համար․ պնդում են՝ ՀՀ-ում խաբության զոհ են դարձել. ՏԵՍԱՆՅՈՒԹ",
   "Ֆրանսիայում մահացած են գտել բռնցքամարտի աշխարհի նախկին չեմպիոնին",
@@ -3301,7 +3299,9 @@
   "⚽ Brighton & Hove Albion FC 4–0 Ipswich Town FC",
   "«Համոզված չեմ, որ կգնա արտահերթ ընտրությունների․մի կրակոցով փորձել է երկու նապաստակ խփել». Սերժ Սարգսյան",
   "Երուսաղեմ այցելած Ֆրանսիայի արտգործնախարարը Իսրայելին կոչ է արել դուրս գալ Լիբանանից և Նեթանյահուին մեղադրել Իսրայելի անվտանգությունը խաթարելու մեջ",
-  "Իրաքի Բասրայի նավահանգիստներում անօդաչու թռչող սարքը հարվածել է երկու նավթատարի․ Reuters"
+  "Իրաքի Բասրայի նավահանգիստներում անօդաչու թռչող սարքը հարվածել է երկու նավթատարի․ Reuters",
+  "❗️Այս օրերին նախագահ Քոչարյանը երկու անգամ կորցրել է գիտակցությունն ԱԱԾ մեկուսարանում բարձր ճնշման հետևանքով, հայտնել է նրա փաստաբաններից Հովհաննես Խուդոյանը։",
+  "ԱՊԼ–ում պատմական հակառեկորդ է գրանցվել"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3327,13 +3327,9 @@
   "Armsport.am:https://armsport.am/?p=616775": {
    "score": 5,
    "since": 1797786155.9647603
-  },
-  "Armsport.am:https://armsport.am/?p=616778": {
-   "score": 5,
-   "since": 1797787978.3770723
   }
  },
- "last_post": 1797788563.7856839,
+ "last_post": 1797789117.5384817,
  "digest_last": {
   "ՀԷՑ": 1797599629.6636195,
   "Վեոլիա Ջուր": 1795366029.3648093
@@ -3341,5 +3337,5 @@
  "top_used": {
   "2026-12-20": 15
  },
- "last_sport": 1797787993.0730858
+ "last_sport": 1797789117.5384865
 }
