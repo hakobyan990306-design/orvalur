@@ -1,18 +1,5 @@
 {
  "seen": [
-  "tg:shamshyan_com/58747",
-  "tg:RadarARM/83733",
-  "News.am:https://news.am/hy/news/1081869",
-  "Hetq:https://hetq.am/hy/article/186370",
-  "Aravot.am:https://www.aravot.am/?p=1600777",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261217/baqun-patrast-e-yndunel-haj-gerineri-yntaniqneri-ugharkats-tsanrvocnery-sahakjan-110540561.html",
-  "tg:twentyfournews/335166",
-  "Factor.am:https://factor.am/?p=1091731",
-  "Aravot.am:https://www.aravot.am/?p=1600899",
-  "1in.am:https://www.1in.am/?p=3791192",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261217/hh-karavarutjuny-vorvoshec-anhet-kvoratsneri-miasnakan-reestr-steghtsel-110540150.html",
-  "tg:twentyfournews/335165",
-  "News.am:https://news.am/hy/news/1081921",
   "168.am:https://168.am/?p=2536466",
   "tg:twentyfournews/335164",
   "168.am:https://168.am/?p=2536457",
@@ -2999,12 +2986,22 @@
   "tg:fastsport_am/2235",
   "tg:twentyfournews/335665",
   "News.am:https://news.am/hy/news/1082448",
-  "tg:fastsport_am/2236"
+  "tg:fastsport_am/2236",
+  "tg:shamshyan_com/58904",
+  "News.am:https://news.am/hy/news/1082451",
+  "Factor.am:https://factor.am/?p=1092491",
+  "168.am:https://168.am/?p=2538542",
+  "1in.am:https://www.1in.am/?p=3792213",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261220/taqsinerum-qarsitneri-tivy-zgalivoren-kavelana-khvostanum-e-ngnn-110633280.html",
+  "tg:shamshyan_com/58903",
+  "tg:shamshyan_com/58902",
+  "tg:shamshyan_com/58901",
+  "tg:shamshyan_com/58900",
+  "tg:twentyfournews/335666",
+  "tg:factoram/76349",
+  "Armsport.am:https://armsport.am/?p=616750"
  ],
  "titles": [
-  "WP․ ԱՄՆ բանակի փոխգնդապետը Մեծ Բրիտանիայում ձերբակալվել է Ռուսաստանի օգտին լրտեսելու փորձի համար",
-  "Կուբայի կառավարության անդամները երկրից հեռանալու համար ԱՄՆ-ից օգնություն են խնդրել․ աղբյուր",
-  "Պատեհ պահի մանրամասները կներկայացնենք. ՆԳ նախարարը` Աննա Հակոբյանի վրա մահափորձի մասին",
   "Մահացել է «Սանտա Բարբարա» սերիալի դերասան Մայքլ Դարելը",
   "Իսրայելի ռազմաօդային ուժերը Լիբանանի հարավում հարվածել են դպրոցի տարածքի եզրագծին",
   "Ղրիմի ռուսական իշխանությունները հաստատել են կամրջի վրա հարձակումը",
@@ -3301,7 +3298,10 @@
   "Խաղաղության մասին հայտարարող Ադրբեջանը հերթական հակահայկական միջոցառումն է անցկացնում",
   "Ռուսական զորքը վերահսկողության տակ է վերցրել Խարկովի մարզի Բերեժնոյե բնակավայրը. ՌԴ ՊՆ",
   "Սերբիան միջազգային փորձագետների կներգրավի Prva Iskra գործարանում տեղի ունեցած պայթյունների քննության մեջ",
-  "Մարիո Հիլայի վնասվածքը ստիպել է «Միլանին» փոխել տրանսֆերային ծրագրերը"
+  "Մարիո Հիլայի վնասվածքը ստիպել է «Միլանին» փոխել տրանսֆերային ծրագրերը",
+  "Պուտինը Թրամփին զգուշացրել է G20-ի գագաթնաժողովում հնարավոր լարվածության մասին",
+  "🚘 7 տարին լրացած երեխաների համար քարսիթը պարտադիր չէ, եթե նրանք երթևեկում են մեքենայի հետևի նստատեղին։",
+  "Ռեալում վերջնական որոշում են կայացրել Էնդրիկի վերաբերյալ"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,13 +3320,13 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1797758339.610621,
+ "last_post": 1797759222.7762408,
  "digest_last": {
   "ՀԷՑ": 1797599629.6636195,
   "Վեոլիա Ջուր": 1795366029.3648093
  },
  "top_used": {
-  "2026-12-20": 12
+  "2026-12-20": 13
  },
- "last_sport": 1797758339.6106255
+ "last_sport": 1797759222.7762463
 }
