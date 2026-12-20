@@ -1,22 +1,5 @@
 {
  "seen": [
-  "Factor.am:https://factor.am/?p=1091675",
-  "Aravot.am:https://www.aravot.am/?p=1600869",
-  "168.am:https://168.am/?p=2536405",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261217/vanadzvori-avaganu-liazvorutjunnery-vaghazhamket-dadarecvecin-nvor-yntrutjunner-kanckacven-110532773.html",
-  "tg:fastsport_am/2189",
-  "tg:twentyfournews/335142",
-  "News.am:https://news.am/hy/news/1081898",
-  "Factor.am:https://factor.am/?p=1091663",
-  "168.am:https://168.am/?p=2536402",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261217/adrbejany-2026-tvakanin-grete-24-mln-dvolari-apranq-e-artahanel-hajastan---110536519.html",
-  "News.am:https://news.am/hy/news/1081897",
-  "168.am:https://168.am/?p=2536397",
-  "1in.am:https://www.1in.am/?p=3791153",
-  "News.am:https://news.am/hy/news/1081896",
-  "168.am:https://168.am/?p=2536360",
-  "tg:twentyfournews/335139",
-  "tg:twentyfournews/335143",
   "tg:factoram/76286",
   "1in.am:https://www.1in.am/?p=3791159",
   "1in.am:https://www.1in.am/?p=3791156",
@@ -2999,12 +2982,26 @@
   "News.am:https://news.am/hy/video/1082435",
   "tg:twentyfournews/335634",
   "1in.am:https://www.1in.am/?p=3792032",
-  "News.am:https://news.am/hy/news/1082429"
+  "News.am:https://news.am/hy/news/1082429",
+  "tg:shamshyan_com/58888",
+  "tg:twentyfournews/335637",
+  "News.am:https://news.am/hy/news/1082437",
+  "Factor.am:https://factor.am/?p=1092474",
+  "Aravot.am:https://www.aravot.am/?p=1601510",
+  "168.am:https://168.am/?p=2538338",
+  "1in.am:https://www.1in.am/?p=3792189",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261220/ukrainan-krkin-hardzakvel-e-ghrimi-kamrji-vra-ardzakvel-e-aveli-qan-200-ats-ev-hrtir-110630139.html",
+  "tg:shamshyan_com/58887",
+  "tg:twentyfournews/335636",
+  "News.am:https://news.am/hy/news/1082431",
+  "tg:twentyfournews/335635",
+  "News.am:https://news.am/hy/news/1082428",
+  "Hetq:https://hetq.am/hy/article/186422",
+  "168.am:https://168.am/?p=2538499",
+  "News.am:https://news.am/hy/news/1082430",
+  "168.am:https://168.am/?p=2538496"
  ],
  "titles": [
-  "Ճապոնիայի Կենտրոնական բանկը բարձրացրել է հիմնական տոկոսադրույքը",
-  "ԱՄՆ-ն Ուկրաինային խաղաղության նոր առաջարկներ է փոխանցել",
-  "Նավթի գներն աճել են – 17/12/26",
   "435 տուփ առանց դրոշմանիշի ծխախnտի ձեռքբերման և իրացման դեպք է բացահայտվել. Ագարակի 2 բնակիչ ձերբակալվել է (վիդեո)",
   "Ուկրաինայի զինուժը Լուգանսկում միկրոավտոբուսի է հարվածել. 3 մարդ է մահացել",
   "Վրաստանն ու Ադրբեջանը ստորագրել են գազի մատակարարման նոր 20-ամյա համաձայնագիր",
@@ -3301,7 +3298,10 @@
   "Շինհրապարակում 20–ամյա արցախցի երիտասարդի մահվան դեպքով եղբայրն է ձերբակալվել.փաստաբանն ահազանգում է",
   "Թրամփը Իսրայելի նոր վարչապետի հետ կքննարկի Իրանի ուղղությամբ հարվածները վերսկսելու հարցը",
   "ԱՄՆ-ն փորձելու է ռազմական հավասար հնարավորություններ ստեղծել Երևանի և Բաքվի համար",
-  "Մակրոնին Վերսալի նստավայր հասցրած ժանդարմերիայի մեքենան վրաերթի է ենթարկել հետիոտնին, որը մահացել է"
+  "Մակրոնին Վերսալի նստավայր հասցրած ժանդարմերիայի մեքենան վրաերթի է ենթարկել հետիոտնին, որը մահացել է",
+  "ՆԱՏՕ-ն խոշոր ընկերություններին խորհուրդ է տվել պատրաստվել հնարավոր ռազմական հակամարտության",
+  "WSJ․ Եվրոպան կորցնում է հավատը Ուկրաինայի հարցով Թրամփի խաղաղության ջանքերի նկատմամբ և մտահոգված է Մոսկվայի հետ ԱՄՆ-ի մերձեցմամբ",
+  "Bloomberg․ Զալուժնին պատրաստվում է մարտահրավեր նետել Զելենսկուն նախագահական ընտրություններում"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,21 +3319,8 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {
-  "168.am:https://168.am/?p=2538499": {
-   "score": 5,
-   "since": 1797747868.656825
-  },
-  "168.am:https://168.am/?p=2538496": {
-   "score": 5,
-   "since": 1797747868.656825
-  },
-  "News.am:https://news.am/hy/news/1082428": {
-   "score": 5,
-   "since": 1797747868.656825
-  }
- },
- "last_post": 1797748424.8980072,
+ "pending": {},
+ "last_post": 1797749164.9204059,
  "digest_last": {
   "ՀԷՑ": 1797599629.6636195,
   "Վեոլիա Ջուր": 1795366029.3648093
