@@ -1,18 +1,5 @@
 {
  "seen": [
-  "tg:twentyfournews/335179",
-  "Hetq:https://hetq.am/hy/article/186365",
-  "Aravot.am:https://www.aravot.am/?p=1600778",
-  "168.am:https://168.am/?p=2536507",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261217/hajkakan-ev-amerikjan-ynkerutjunnery-10-mlrd-dvolari-gvortsarqner-en-knqel-spitak-tun--110543189.html",
-  "tg:twentyfournews/335178",
-  "Aravot.am:https://www.aravot.am/?p=1600910",
-  "News.am:https://news.am/hy/news/1081923",
-  "Aravot.am:https://www.aravot.am/?p=1600907",
-  "168.am:https://168.am/?p=2536499",
-  "168.am:https://168.am/?p=2536488",
-  "168.am:https://168.am/?p=2536391",
-  "168.am:https://168.am/?p=2536487",
   "News.am:https://news.am/hy/news/1081928",
   "tg:twentyfournews/335180",
   "News.am:https://news.am/hy/news/1081879",
@@ -2999,11 +2986,22 @@
   "tg:shamshyan_com/58909",
   "News.am:https://news.am/hy/news/1082463",
   "News.am:https://news.am/hy/news/1082477",
-  "1in.am:https://www.1in.am/?p=3792264"
+  "1in.am:https://www.1in.am/?p=3792264",
+  "tg:shamshyan_com/58911",
+  "tg:twentyfournews/335675",
+  "tg:mil_armenia/20035",
+  "News.am:https://news.am/hy/news/1082465",
+  "Factor.am:https://factor.am/?p=1092506",
+  "1in.am:https://www.1in.am/?p=3792276",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261220/rubivon-yndunel-e-rusastani-tntesutjunn-ashkharhi-amenakhvoshvorneric-mekn-e-110634449.html",
+  "Aravot.am:https://www.aravot.am/?p=1601523",
+  "168.am:https://168.am/?p=2538317",
+  "Hetq:https://hetq.am/hy/article/186369",
+  "Aravot.am:https://www.aravot.am/?p=1601527",
+  "168.am:https://168.am/?p=2538563",
+  "tg:shamshyan_com/58910"
  ],
  "titles": [
-  "Զանգեզուրից Ժնև. Հայաստանի դեմ 1,5 միլիարդ դոլարի հայցի անհայտ շահառուները",
-  "Եվրահանձնաժողովը TikTok-ին տուգանել է ռեկորդային 1,91 մլրդ եվրոյով՝ կախվածություն առաջացնող դիզայնի համար",
   "Պուտինի առցանց ելույթը, Մերցի ու Մելոնիի կոշտ քննադատությունը, Փաշինյանն ու Բոչելին. ամփոփելով G20-ի Մայամիի գագաթնաժողովը",
   "BBC. Ռուսաստանը Բրազիլիային առաջարկել է նրա չորս քաղաքացիներին փոխանակել ենթադրյալ հետախույզ Սերգեյ Չերկասովի հետ",
   "🟨 Հոսանքի անկման պատճառով մետրոպոլիտենի գնացքների երթևեկությունը ժամանակավորապես դադարեցվել է։",
@@ -3301,7 +3299,9 @@
   "Անչելոտին արձագանքել է Բրազիլիայի հավաքականից իր հնարավոր հեռանալու մասին լուրերին",
   "Պենտագոնը մտադիր է ամերիկյան զենք մատակարարել Եվրոպային՝ Ուկրաինա փոխանցելու համար",
   "Հակաահաբեկչական ձերբակալությունների թիվը Մեծ Բրիտանիայում վեց անգամ գերազանցել է ամբողջ ԵՄ-ի ցուցանիշը",
-  "ԱՄՆ-ն պատրաստվում է մինչև 2042 թվականն արգելել չինական ավտոմեքենաների ներմուծումը"
+  "ԱՄՆ-ն պատրաստվում է մինչև 2042 թվականն արգելել չինական ավտոմեքենաների ներմուծումը",
+  "Ընտրատարածքային ընտրական հանձնաժողովները բաշխել են ավագանու մանդատները",
+  "Հութիները անօդաչու թռչող սարքով հարձակվել են Ջիդդայի գազի ընկերության վրա"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,13 +3319,8 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {
-  "168.am:https://168.am/?p=2538317": {
-   "score": 5,
-   "since": 1797763425.254519
-  }
- },
- "last_post": 1797763923.0580773,
+ "pending": {},
+ "last_post": 1797764543.8084214,
  "digest_last": {
   "ՀԷՑ": 1797599629.6636195,
   "Վեոլիա Ջուր": 1795366029.3648093
