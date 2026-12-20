@@ -1,18 +1,5 @@
 {
  "seen": [
-  "Factor.am:https://factor.am/?p=1091752",
-  "Aravot.am:https://www.aravot.am/?p=1600905",
-  "168.am:https://168.am/?p=2536496",
-  "1in.am:https://www.1in.am/?p=3791195",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261217/hajastani-amenaerkar-tuneli-shinararutjuny-hetadzgvec-minchev-2028-tvakany-110541433.html",
-  "tg:shamshyan_com/58748",
-  "tg:twentyfournews/335176",
-  "News.am:https://news.am/hy/news/1081924",
-  "Factor.am:https://factor.am/?p=1091713",
-  "Aravot.am:https://www.aravot.am/?p=1600904",
-  "tg:twentyfournews/335175",
-  "News.am:https://news.am/hy/news/1081920",
-  "168.am:https://168.am/?p=2536491",
   "tg:twentyfournews/335173",
   "tg:twentyfournews/335172",
   "168.am:https://168.am/?p=2536419",
@@ -2999,12 +2986,22 @@
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261220/evrvopakan-erkrnery-sahmanapakel-en-kievi-veraberjal-tvjalneri-pvokhancumy-amnin-wsj-110633596.html",
   "Factor.am:https://factor.am/?p=1092495",
   "168.am:https://168.am/?p=2538554",
-  "tg:twentyfournews/335669"
+  "tg:twentyfournews/335669",
+  "tg:shamshyan_com/58908",
+  "tg:twentyfournews/335672",
+  "Aravot.am:https://www.aravot.am/?p=1601521",
+  "168.am:https://168.am/?p=2538552",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261220/7-tarekanic-bardzr-erekhaneri-hamar-qarsity-partadir-che-hh-ngn-110633727.html",
+  "168.am:https://168.am/?p=2538550",
+  "1in.am:https://www.1in.am/?p=3792258",
+  "tg:shamshyan_com/58906",
+  "1in.am:https://www.1in.am/?p=3792261",
+  "1in.am:https://www.1in.am/?p=3792267",
+  "tg:shamshyan_com/58907",
+  "News.am:https://news.am/hy/news/1082460",
+  "1in.am:https://www.1in.am/?p=3792273"
  ],
  "titles": [
-  "Մահացել է «Սանտա Բարբարա» սերիալի դերասան Մայքլ Դարելը",
-  "Իսրայելի ռազմաօդային ուժերը Լիբանանի հարավում հարվածել են դպրոցի տարածքի եզրագծին",
-  "Ղրիմի ռուսական իշխանությունները հաստատել են կամրջի վրա հարձակումը",
   "Նիկոլ Փաշինյանի և Անդրանիկ Քոչարյանի սպանությունը նախապատրաստելու գործով դատապարտվածը ահազանգում է իրեն խոշտանգելու մասին",
   "Ծաղրա՞նք, թե՞ անմեղ կատակ ընկերոջ հետ. սաուդցի լրագրողը նոր տեսանյութով պաշտպանել է Ռոնալդուին",
   "Իսրայելում անկարգությունների մասնակիցները փակել են ճանապարհները. առնվազն 25 մարդ ձերբակալվել է",
@@ -3301,7 +3298,10 @@
   "Մարիո Հիլայի վնասվածքը ստիպել է «Միլանին» փոխել տրանսֆերային ծրագրերը",
   "Պուտինը Թրամփին զգուշացրել է G20-ի գագաթնաժողովում հնարավոր լարվածության մասին",
   "🚘 7 տարին լրացած երեխաների համար քարսիթը պարտադիր չէ, եթե նրանք երթևեկում են մեքենայի հետևի նստատեղին։",
-  "Ռեալում վերջնական որոշում են կայացրել Էնդրիկի վերաբերյալ"
+  "Ռեալում վերջնական որոշում են կայացրել Էնդրիկի վերաբերյալ",
+  "Վան նահանգում երկրաշարժից հետո գրանցվել է 74 հետցնցում․ կան տուժածներ",
+  "Իսրայելի վարչապետը աջակողմյան բողոքի ցույցերի ժամանակ տեղի ունեցած անկարգություններից հետո խոստացել է կասեցնել քաղաքական բռնությունը",
+  "Այվազովսկու կտավի գինը աճուրդում կրկնակի գերազանցել է սպասումները"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,13 +3320,13 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1797759222.7762408,
+ "last_post": 1797761961.0997965,
  "digest_last": {
   "ՀԷՑ": 1797599629.6636195,
   "Վեոլիա Ջուր": 1795366029.3648093
  },
  "top_used": {
-  "2026-12-20": 13
+  "2026-12-20": 14
  },
  "last_sport": 1797759222.7762463
 }
