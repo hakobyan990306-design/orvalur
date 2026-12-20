@@ -1,22 +1,5 @@
 {
  "seen": [
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261217/khvorhurd-chei-ta-mijamtel-haj-ekeghecu-gvortserin-rus-prankernery-zangel-en-fivona-hilin-110557886.html",
-  "tg:twentyfournews/335239",
-  "News.am:https://news.am/hy/news/1082000",
-  "Aravot.am:https://www.aravot.am/?p=1601001",
-  "tg:twentyfournews/335238",
-  "tg:shamshyan_com/58766",
-  "Aravot.am:https://www.aravot.am/?p=1601005",
-  "News.am:https://news.am/hy/news/1082001",
-  "Factor.am:https://factor.am/?p=1091832",
-  "168.am:https://168.am/?p=2536801",
-  "tg:shamshyan_com/58750",
-  "tg:twentyfournews/335244",
-  "News.am:https://news.am/hy/news/1082002",
-  "Factor.am:https://factor.am/?p=1091882",
-  "Aravot.am:https://www.aravot.am/?p=1601014",
-  "168.am:https://168.am/?p=2536811",
-  "1in.am:https://www.1in.am/?p=3791290",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261217/lukashenkvon-sparnacel-e-agresiaji-depqum-andzamb-seghmel-oreshniki-kvotshaky-110559473.html",
   "tg:twentyfournews/335243",
   "News.am:https://news.am/hy/news/1081860",
@@ -2999,11 +2982,26 @@
   "168.am:https://168.am/?p=2538725",
   "tg:twentyfournews/335738",
   "tg:twentyfournews/335739",
-  "Armsport.am:https://armsport.am/?p=616778"
+  "Armsport.am:https://armsport.am/?p=616778",
+  "tg:twentyfournews/335745",
+  "tg:RadarARM/83820",
+  "tg:factoram/76363",
+  "Armsport.am:https://armsport.am/?p=616809",
+  "News.am:https://news.am/hy/video/1082540",
+  "Factor.am:https://factor.am/?p=1092537",
+  "Aravot.am:https://www.aravot.am/?p=1601606",
+  "168.am:https://168.am/?p=2538738",
+  "1in.am:https://www.1in.am/?p=3792157",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261220/rvobert-qvocharjani-arvoghjakan-vitshaky-gnahatvum-e-kajun-hh-arvoghjapahutjan-nakhararutjun-110644656.html",
+  "tg:twentyfournews/335744",
+  "168.am:https://168.am/?p=2538735",
+  "1in.am:https://www.1in.am/?p=3792393",
+  "News.am:https://news.am/hy/news/1082517",
+  "168.am:https://168.am/?p=2538731",
+  "Hetq:https://hetq.am/hy/article/186430",
+  "tg:twentyfournews/335742"
  ],
  "titles": [
-  "Չվերահսկվող, անտեր-անտիրական վիճակ է. 5-6 տարիների ընթացքում 60 տոկոսով մսի գինը թանկացել է. Աշոտ Հարությունյան",
-  "ԻԻՀ քաղաքացիները օգնություն են խնդրում հայրենիք վերադառնալու համար․ պնդում են՝ ՀՀ-ում խաբության զոհ են դարձել. ՏԵՍԱՆՅՈՒԹ",
   "Ֆրանսիայում մահացած են գտել բռնցքամարտի աշխարհի նախկին չեմպիոնին",
   "Առաջարկվում է մինչև 2028 թվականի վերջը պահպանել բանկերի շահաբաժինների պետական տուրքը",
   "Ատալանտա 4-0 Մյալբյու. «Ատալանտան»՝ Կոնֆերենցիաների լիգայի 1/8 եզրափակիչում",
@@ -3301,7 +3299,9 @@
   "Երուսաղեմ այցելած Ֆրանսիայի արտգործնախարարը Իսրայելին կոչ է արել դուրս գալ Լիբանանից և Նեթանյահուին մեղադրել Իսրայելի անվտանգությունը խաթարելու մեջ",
   "Իրաքի Բասրայի նավահանգիստներում անօդաչու թռչող սարքը հարվածել է երկու նավթատարի․ Reuters",
   "❗️Այս օրերին նախագահ Քոչարյանը երկու անգամ կորցրել է գիտակցությունն ԱԱԾ մեկուսարանում բարձր ճնշման հետևանքով, հայտնել է նրա փաստաբաններից Հովհաննես Խուդոյանը։",
-  "ԱՊԼ–ում պատմական հակառեկորդ է գրանցվել"
+  "ԱՊԼ–ում պատմական հակառեկորդ է գրանցվել",
+  "Հոսանքազրկումներ՝ Երևանում և մարզերում",
+  "❗️❗️❗️24News-ի բացառիկ տեղեկությունների համաձայն, 28 տարի առաջ Երևանում իր բնակարանի շքամուտքում պաշտպանության նախկին փոխնախարար Վահրամ Խորխոռունու սպանության գործով մեղադրյալ Հրայր Նարիմանյանին ՌԴ իր"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3327,9 +3327,17 @@
   "Armsport.am:https://armsport.am/?p=616775": {
    "score": 5,
    "since": 1797786155.9647603
+  },
+  "News.am:https://news.am/hy/news/1082539": {
+   "score": 5,
+   "since": 1797789806.6289554
+  },
+  "News.am:https://news.am/hy/video/1082538": {
+   "score": 5,
+   "since": 1797789806.6289554
   }
  },
- "last_post": 1797789117.5384817,
+ "last_post": 1797789999.529344,
  "digest_last": {
   "ՀԷՑ": 1797599629.6636195,
   "Վեոլիա Ջուր": 1795366029.3648093
