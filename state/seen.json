@@ -1,23 +1,5 @@
 {
  "seen": [
-  "168.am:https://168.am/?p=2536924",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261217/rd-zu-tvajin-pvokhakerpumy-petq-e-yntana-arajancik-tempervov-putin-110566205.html",
-  "168.am:https://168.am/?p=2536930",
-  "News.am:https://news.am/hy/news/1082038",
-  "168.am:https://168.am/?p=2536926",
-  "News.am:https://news.am/hy/news/1082037",
-  "tg:twentyfournews/335264",
-  "News.am:https://news.am/hy/news/1082039",
-  "tg:fastsport_am/2215",
-  "News.am:https://news.am/hy/news/1082035",
-  "Factor.am:https://factor.am/?p=1091891",
-  "tg:shamshyan_com/58771",
-  "tg:twentyfournews/335267",
-  "News.am:https://news.am/hy/news/1082044",
-  "Factor.am:https://factor.am/?p=1091960",
-  "Aravot.am:https://www.aravot.am/?p=1601079",
-  "168.am:https://168.am/?p=2536935",
-  "1in.am:https://www.1in.am/?p=3791319",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261217/ev-ajspes-kan-ukrainajum-nacistner-2026-tvakani-mi-qani-paster-110566958.html",
   "tg:shamshyan_com/58770",
   "tg:twentyfournews/335266",
@@ -2999,11 +2981,27 @@
   "168.am:https://168.am/?p=2538853",
   "1in.am:https://www.1in.am/?p=3792463",
   "News.am:https://news.am/hy/video/1082569",
-  "1in.am:https://www.1in.am/?p=3792457"
+  "1in.am:https://www.1in.am/?p=3792457",
+  "tg:shamshyan_com/58940",
+  "tg:twentyfournews/335781",
+  "tg:RadarARM/83825",
+  "tg:factoram/76364",
+  "tg:mil_armenia/20011",
+  "tg:fastsportstv/27292",
+  "Hetq:https://hetq.am/hy/article/186378",
+  "Factor.am:https://factor.am/?p=1092546",
+  "Aravot.am:https://www.aravot.am/?p=1601631",
+  "1in.am:https://www.1in.am/?p=3792473",
+  "tg:shamshyan_com/58935",
+  "tg:twentyfournews/335780",
+  "Aravot.am:https://www.aravot.am/?p=1601629",
+  "168.am:https://168.am/?p=2538865",
+  "1in.am:https://www.1in.am/?p=3792467",
+  "Armsport.am:https://armsport.am/?p=616834",
+  "News.am:https://news.am/hy/news/1082575",
+  "168.am:https://168.am/?p=2538857"
  ],
  "titles": [
-  "ՔՆՆԱՐԿՈւՄ․ «Թուրանական միջա՞նցք», թե՞ պատմական ճեղքում․ ինչ կտա ԹՐԻՓՓ-ի ընդլայնումը",
-  "Ֆլիկը հայտնել է, թե երբ Յամալը կարող է վերադառնալ խաղադաշտ",
   "Կիևն առաջարկել է Նոր տարվա տոներից հետո կազմակերպել Ռուսաստանի հետ բանակցությունների նոր փուլ",
   "Երևանի և 9 մարզի մի շարք հասցեներում էլեկտրաէներգիայի անջատումներ կլինեն",
   "Դորալից՝ Սանկտ Պետերբուրգ․ Նիկոլ Փաշինյանի տարեվերջյան ռուսաստանյան այցը",
@@ -3301,7 +3299,9 @@
   "Ավինյանը մեղադրեց ՀԷՑ-ին. «Եթե աշխարհացունց վթար չի, մեր նորոգված ճանապարհներն ինչի՞ եք քանդում»",
   "Ուկրաինան հարձակվել է Ստավրոպոլի երկրամասի վրա",
   "Սերբիայի գործարանում տեղի ունեցած պայթյունի հետևանքով մոտ 200 տուն ամբողջությամբ ավերվել է",
-  "Բեյրութում ավելի քան 150 հազար մարդ է մասնակցել «Հեզբոլլահի» բողոքի ցույցին"
+  "Բեյրութում ավելի քան 150 հազար մարդ է մասնակցել «Հեզբոլլահի» բողոքի ցույցին",
+  "🎥 Մեսսիի հեթ-տրիկն ու Տևեսի պոկերը․ ինչպես է անցել արգենտինացու հրաժեշտի հանդիպումը",
+  "Վրաստանում բողոքի ակցիաներ են անցկացվել"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,13 +3320,13 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1797833158.27239,
+ "last_post": 1797833721.4200494,
  "digest_last": {
   "ՀԷՑ": 1797827090.8161767,
   "Վեոլիա Ջուր": 1795366029.3648093
  },
  "top_used": {
-  "2026-12-21": 5
+  "2026-12-21": 6
  },
- "last_sport": 1797829127.6600988
+ "last_sport": 1797833492.0058224
 }
