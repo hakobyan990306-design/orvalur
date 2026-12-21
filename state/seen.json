@@ -1,19 +1,5 @@
 {
  "seen": [
-  "News.am:https://news.am/hy/news/1082032",
-  "Hetq:https://hetq.am/hy/article/186383",
-  "Factor.am:https://factor.am/?p=1091940",
-  "Aravot.am:https://www.aravot.am/?p=1601074",
-  "168.am:https://168.am/?p=2536912",
-  "1in.am:https://www.1in.am/?p=3791354",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261217/ete-karucapatvoghy-stipvats-zhamket-e-erkaracnum-uremn-gvortsery-lav-chen-grigvorjan-110465430.html",
-  "tg:fastsport_am/2195",
-  "tg:twentyfournews/335259",
-  "News.am:https://news.am/hy/news/1082033",
-  "168.am:https://168.am/?p=2536910",
-  "1in.am:https://www.1in.am/?p=3791351",
-  "tg:fastsport_am/2194",
-  "tg:twentyfournews/335258",
   "News.am:https://news.am/hy/news/1082030",
   "1in.am:https://www.1in.am/?p=3791348",
   "tg:fastsport_am/2193",
@@ -2999,12 +2985,23 @@
   "1in.am:https://www.1in.am/?p=3791998",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261221/hajkakan-startapy-hajeren-dzajnajin-hrahangnervov-ashkhatvogh-khelaci-tun-e-steghtsel-110573825.html",
   "tg:twentyfournews/335771",
-  "News.am:https://news.am/hy/news/1082565"
+  "News.am:https://news.am/hy/news/1082565",
+  "tg:shamshyan_com/58938",
+  "tg:twentyfournews/335777",
+  "tg:RadarARM/83823",
+  "Aravot.am:https://www.aravot.am/?p=1601550",
+  "168.am:https://168.am/?p=2538851",
+  "1in.am:https://www.1in.am/?p=3792439",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261221/erevani-gisherajin-akumbneric-mekum-eritasard-aghjka-di-e-hajtnabervel-110651228.html",
+  "tg:shamshyan_com/58937",
+  "1in.am:https://www.1in.am/?p=3792436",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261221/amn-um-nvojemberin-kajacats-mijankjal-yntrutjunneri-ardjunqnery-keghtsvats-en-tramp-110651113.html",
+  "tg:twentyfournews/335775",
+  "tg:twentyfournews/335776",
+  "tg:twentyfournews/335773",
+  "News.am:https://news.am/hy/news/1082563"
  ],
  "titles": [
-  "Արտակարգ դեպք՝ Վայոց ձորի մարզում․ Երևան-Մեղրի ավտոճանապարհին վառելանյութ տեղափոխող իրանական համարանիշներով «Mack» մակնիշի կցորդիչով բեռնատարը կողաշրջվել է․ ՖՈՏՈՌԵՊՈՐՏԱԺ",
-  "«Բան» ակումբի գործով Ելիզավետա Դանիլչևան 4 տարի 8 ամիս կանցկացնի բանտում․ դատավճիռը մտել է օրինական ուժի մեջ",
-  "Մառախուղ և մերկասառույց. իրավիճակը ճանապարհներին",
   "Երևանում ՃՏՊ-ների հետևանքով առաջացող խցանումները նվազեցնելու նպատակով վերանայվելու է ՃՏՊ-ների ԱՊՊԱ համակարգով ձևակերպման կարգը։ Նոր համակարգի ներդրումը նախատեսվում է 2027թ. հունիսի 1-ից։",
   "Իսպանիայի գավաթ․ հայտնի են Ռեալի և Բարսելոնայի մրցակիցները 1/8 եզրափակիչում",
   "Դեկտեմբերի 21-ին ԱԺ արտահերթ նստաշրջան կգումարվի",
@@ -3301,7 +3298,10 @@
   "Թրամփը մտադիր է զենք ուղարկել Իսրայելին, Վրաստանին և ևս երկու երկրի",
   "Պուտինը դեկտեմբերի 21-ին ոչ պաշտոնական հանդիպում կանցկացնի ԱՊՀ երկրների ղեկավարների հետ",
   "Ա Սերիայի գլխավոր ռմբարկուն հայտնվել է գրանդների դիտակետում",
-  "Էլեկտրաէներգիայի անջատումներ Երևանի 6 վարչական շրջաններում և 9 մարզերում"
+  "Էլեկտրաէներգիայի անջատումներ Երևանի 6 վարչական շրջաններում և 9 մարզերում",
+  "Այսօր՝ դեկտեմբերի 21-ին, ժամը 14։00-ին, տեղի կունենա ՀՀ երկրորդ նախագահ Ռոբերտ Քոչարյանի և նրա որդու՝ Սեդրակ Քոչարյանի դեմ հարուցված ապօրինի քրեական գործով դատական նիստը։",
+  "Փրկարարները օգնության են հասել վիրավոր եղնիկին",
+  "Իսրայելում վերսկսվել է Նեթանյահուի դատավարությունը"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,13 +3320,13 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1797830740.7742164,
+ "last_post": 1797832017.4109936,
  "digest_last": {
   "ՀԷՑ": 1797827090.8161767,
   "Վեոլիա Ջուր": 1795366029.3648093
  },
  "top_used": {
-  "2026-12-21": 4
+  "2026-12-21": 5
  },
  "last_sport": 1797829127.6600988
 }
