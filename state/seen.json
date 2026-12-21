@@ -1,19 +1,5 @@
 {
  "seen": [
-  "News.am:https://news.am/hy/news/1082027",
-  "Hetq:https://hetq.am/hy/article/186381",
-  "Factor.am:https://factor.am/?p=1091917",
-  "Aravot.am:https://www.aravot.am/?p=1601069",
-  "168.am:https://168.am/?p=2536897",
-  "1in.am:https://www.1in.am/?p=3791322",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261217/sarvojany-pvordzum-e-krvacnel-majr-atvori-himnakan-pashtpannerin-hvovhannisjan-110563865.html",
-  "Factor.am:https://factor.am/?p=1091920",
-  "Aravot.am:https://www.aravot.am/?p=1601061",
-  "168.am:https://168.am/?p=2536760",
-  "News.am:https://news.am/hy/news/1082025",
-  "Armsport.am:https://armsport.am/?p=616529",
-  "tg:twentyfournews/335253",
-  "News.am:https://news.am/hy/news/1082026",
   "tg:twentyfournews/335254",
   "tg:twentyfournews/335257",
   "tg:RadarARM/83747",
@@ -2999,12 +2985,23 @@
   "Armsport.am:https://armsport.am/?p=616828",
   "News.am:https://news.am/hy/news/1082471",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261220/ukrainaji-zu-n-zangvatsajin-harvats-e-hascrel-valujki-qaghaqin-kan-viravvorner-110647139.html",
-  "News.am:https://news.am/hy/news/1081968"
+  "News.am:https://news.am/hy/news/1081968",
+  "Aravot.am:https://www.aravot.am/?p=1601625",
+  "1in.am:https://www.1in.am/?p=3792421",
+  "digest:ena:a33e5896b163",
+  "ena:a33e5896b163",
+  "ena:dc46f71d5290",
+  "ena:be2dd85b5473",
+  "ena:ada729899de6",
+  "ena:7d1e18a3905e",
+  "ena:9afeda51483a",
+  "ena:c16eb28fa4d6",
+  "ena:0cfe2991dec7",
+  "ena:1d859dc9e63e",
+  "Armsport.am:https://armsport.am/?p=616822",
+  "Hetq:https://hetq.am/hy/article/186380"
  ],
  "titles": [
-  "Ճապոնիան 54 տոկոսով կավելացնի ռազմական ծախսերը․ NYT",
-  "Կսահմանվեն առաջիկա 3 տարվա պահանջված մասնագիտություններն ու անվճար տեղերը. կրթաթոշակը կկազմի մինչև 50 հազար դրամ",
-  "Պուտինը մերժեց Փաշինյանին՝ Մոսկվան դեմ է, որ ԵԱՏՄ հանրաքվեն կապի Սահմանադրության հետ I ԼՈՒՐԵՐ I20:00",
   "ԲԱՑԱՌԻԿ ՏԵՍԱՆՅՈւԹ․ Երևանում՝ Գարեգին Նժդեհ փողոցում, «Mercedes ML»-ը բախվել կայանված «Nissan Tiida»-ին, վերջինը՝ «Nissan Sentra»-ին, վերջինն էլ՝ «Mercedes CLA 250»-ին, իսկ «Mercedes ML»-ը հայտնվել է մ",
   "«Բժշկական սխալ»․ բանտում մահացած Արսեն Գևորգյանի գործը նոր փուլ է մտնում․ խցակիցները հարցաքննվել են",
   "Մարտուն Գրիգորյանին պատա՞նդ են պահում․ դատարանն անարձագանք է թողնում նրան ազատ արձակելու միջնորդությանը",
@@ -3301,7 +3298,10 @@
   "🎥 Նապոլին չկարողացավ ընդհատել Ատալանտայի տպավորիչ շարքը",
   "138 զոհի պատճառ դարձած հրդեհը, որը կապում էին Էլ Նինյոյի հետ, կազմակերպել են հենց հրշեջները",
   "Ուկրաինայի ԶՈւ-ն զանգվածային հարված է հասցրել Վալույկի քաղաքին. կան վիրավորներ",
-  "Ալմա-Աթայի հռչակագիր. Պանդորայի ա՞րկղ, թե՞ ոսկե հրովարտակ"
+  "Ալմա-Աթայի հռչակագիր. Պանդորայի ա՞րկղ, թե՞ ոսկե հրովարտակ",
+  "Լույսի անջատումներ՝ Երևանի Աջափնյակ վարչական շրջան, դեկտեմբերի 21-ին; Երևանի Էրեբունի վարչական շրջան, դեկտեմբերի 21-ին; Արմավիրի մարզ, դեկտեմբերի 21-ին",
+  "Պաշտոնական․ Անգլիական ակումբը հայտարարել է գլխավոր մարզչի պաշտոնանկության մասին",
+  "Անհայտ կորած 18 զինծառայողի ընտանիքներին դրամական աջակցության տրամադրումը կերկարաձգվի մինչև 2027թ. մարտը"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,14 +3320,6 @@
   "Sputnik Արմենիա"
  ],
  "pending": {
-  "Aravot.am:https://www.aravot.am/?p=1601625": {
-   "score": 5,
-   "since": 1797826162.0317397
-  },
-  "Armsport.am:https://armsport.am/?p=616822": {
-   "score": 5,
-   "since": 1797826162.0317397
-  },
   "Armsport.am:https://armsport.am/?p=616190": {
    "score": 5,
    "since": 1797826162.0317397
@@ -3335,19 +3327,15 @@
   "Armsport.am:https://armsport.am/?p=616772": {
    "score": 5,
    "since": 1797826162.0317397
-  },
-  "1in.am:https://www.1in.am/?p=3792421": {
-   "score": 5,
-   "since": 1797826162.0317397
   }
  },
- "last_post": 1797826841.2083323,
+ "last_post": 1797827517.5336401,
  "digest_last": {
-  "ՀԷՑ": 1797599629.6636195,
+  "ՀԷՑ": 1797827090.8161767,
   "Վեոլիա Ջուր": 1795366029.3648093
  },
  "top_used": {
-  "2026-12-21": 1
+  "2026-12-21": 2
  },
- "last_sport": 1797826180.7014904
+ "last_sport": 1797827299.4875937
 }
