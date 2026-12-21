@@ -1,25 +1,5 @@
 {
  "seen": [
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261217/pashinjany-pvordzum-e-khaghal-hasarakutjan-chhaghtaharvats-shvoki-vra-qaghaqaget-110566571.html",
-  "tg:shamshyan_com/58758",
-  "tg:twentyfournews/335273",
-  "168.am:https://168.am/?p=2536953",
-  "tg:twentyfournews/335268",
-  "168.am:https://168.am/?p=2536937",
-  "tg:shamshyan_com/58772",
-  "Factor.am:https://factor.am/?p=1091950",
-  "Armsport.am:https://armsport.am/?p=616538",
-  "News.am:https://news.am/hy/news/1082042",
-  "tg:shamshyan_com/58776",
-  "tg:twentyfournews/335278",
-  "tg:RadarARM/83750",
-  "Hetq:https://hetq.am/hy/article/186318",
-  "Aravot.am:https://www.aravot.am/?p=1601085",
-  "168.am:https://168.am/?p=2536965",
-  "1in.am:https://www.1in.am/?p=3791388",
-  "tg:shamshyan_com/58775",
-  "tg:twentyfournews/335277",
-  "168.am:https://168.am/?p=2536879",
   "1in.am:https://www.1in.am/?p=3791380",
   "tg:shamshyan_com/58774",
   "tg:shamshyan_com/58773",
@@ -2999,11 +2979,29 @@
   "168.am:https://168.am/?p=2538867",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261221/rd-zun-zapvorvozhieum-harvatsel-e-vantvovi-kamrjin-pn-110652335.html",
   "Factor.am:https://factor.am/?p=1092557",
-  "1in.am:https://www.1in.am/?p=3792476"
+  "1in.am:https://www.1in.am/?p=3792476",
+  "tg:shamshyan_com/58944",
+  "tg:twentyfournews/335796",
+  "tg:RadarARM/83832",
+  "Aravot.am:https://www.aravot.am/?p=1601637",
+  "168.am:https://168.am/?p=2538895",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261221/rvobert-qvocharjany-teghapvokhvel-e-hivandasenjak-nra-vitshaky-kajun-e-an-110652853.html",
+  "tg:twentyfournews/335795",
+  "tg:RadarARM/83831",
+  "Factor.am:https://factor.am/?p=1092565",
+  "Aravot.am:https://www.aravot.am/?p=1601639",
+  "168.am:https://168.am/?p=2538870",
+  "tg:twentyfournews/335794",
+  "Factor.am:https://factor.am/?p=1092566",
+  "Aravot.am:https://www.aravot.am/?p=1601636",
+  "tg:twentyfournews/335789",
+  "tg:twentyfournews/335788",
+  "Factor.am:https://factor.am/?p=1092582",
+  "News.am:https://news.am/hy/news/1082586",
+  "1in.am:https://www.1in.am/?p=3792488",
+  "News.am:https://news.am/hy/news/1082585"
  ],
  "titles": [
-  "Հայաստանը երրորդ անգամ կհյուրընկալի «Մանկական Եվրատեսիլը»",
-  "Դատարանը սխալներ է գտել Նոյեմբերյանի ընտրությունների վերահաշվարկում, բայց արդյունքները չեն փոխվել",
   "ԵԱՀԿ/ԺՀՄԻԳ․ 2026-ի խորհրդարանական ընտրություններն անցել են մրցակցային, բայց խիստ բևեռացված միջավայրում",
   "Կորուստների և վնասների արձագանքման հիմնադրամի խորհուրդը հաստատել է Հայաստանի ներկայացրած 6,8 մլն ԱՄՆ դոլարի դրամաշնորհային հայտը",
   "🎥 Սերիա Ա. Ինտերը հյուրընկալվելիս ջախջախեց Լեչեին․ Մխիթարյանը մասնակցեց հանդիպմանը",
@@ -3301,7 +3299,9 @@
   "#LIVE. ՔՊ-Ն ԱԺ ԱՐՏԱՀԵՐԹ ՆԻՍՏ Է ԱՆՈՒՄ՝ ՕՐԱԿԱՐԳՈՒՄ ՆԱԵՎ ՊԱՇՏՈՆՅԱՆԵՐԻ ԱՇԽԱՏԱՎԱՐՁԻ ԲԱՐՁՐԱՑՄԱՆ ՆԱԽԱԳԻԾՆ Է. #ՀԻՄԱ",
   "Ռուսաստանի զինված ուժերը Զապորոժիեում հարվածել են Վանտովի կամրջին. ՊՆ",
   "Իրանում էներգադեֆիցիտի պատճառով մեկ օրով կփակվեն պետական հաստատություններն ու դպրոցները",
-  "Թրամփը հայտնել է միջանկյալ ընտրություններում ընտրակեղծիքների մասին"
+  "Թրամփը հայտնել է միջանկյալ ընտրություններում ընտրակեղծիքների մասին",
+  "Ռոբերտ Քոչարյանը այսօր տեղափոխվել է հիվանդասենյակ. ԱՆ",
+  "Ադրբեջանը հայտարարել է, որ մինչև Սյունիք տանող ճանապարհի շինարարությունն ավարտվել է 97 տոկոսով"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,13 +3320,13 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1797835846.7272651,
+ "last_post": 1797836456.8459885,
  "digest_last": {
   "ՀԷՑ": 1797827090.8161767,
   "Վեոլիա Ջուր": 1795366029.3648093
  },
  "top_used": {
-  "2026-12-21": 7
+  "2026-12-21": 8
  },
  "last_sport": 1797833492.0058224
 }
