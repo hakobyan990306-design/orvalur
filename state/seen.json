@@ -1,18 +1,5 @@
 {
  "seen": [
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261217/ev-ajspes-kan-ukrainajum-nacistner-2026-tvakani-mi-qani-paster-110566958.html",
-  "tg:shamshyan_com/58770",
-  "tg:twentyfournews/335266",
-  "News.am:https://news.am/hy/news/1082036",
-  "168.am:https://168.am/?p=2536883",
-  "168.am:https://168.am/?p=2536922",
-  "1in.am:https://www.1in.am/?p=3791337",
-  "1in.am:https://www.1in.am/?p=3791384",
-  "tg:fastsport_am/2213",
-  "Factor.am:https://factor.am/?p=1091943",
-  "tg:twentyfournews/335272",
-  "tg:RadarARM/83749",
-  "Armsport.am:https://armsport.am/?p=616535",
   "Aravot.am:https://www.aravot.am/?p=1601082",
   "168.am:https://168.am/?p=2536946",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261217/mahacel-e-arcakhci-lragrvogh-vahram-atanesjany-110567447.html",
@@ -2999,10 +2986,22 @@
   "1in.am:https://www.1in.am/?p=3792467",
   "Armsport.am:https://armsport.am/?p=616834",
   "News.am:https://news.am/hy/news/1082575",
-  "168.am:https://168.am/?p=2538857"
+  "168.am:https://168.am/?p=2538857",
+  "tg:twentyfournews/335783",
+  "tg:RadarARM/83827",
+  "News.am:https://news.am/hy/news/1082579",
+  "Factor.am:https://factor.am/?p=1092553",
+  "Aravot.am:https://www.aravot.am/?p=1601633",
+  "168.am:https://168.am/?p=2538873",
+  "1in.am:https://www.1in.am/?p=3792470",
+  "tg:shamshyan_com/58941",
+  "tg:twentyfournews/335782",
+  "tg:RadarARM/83826",
+  "News.am:https://news.am/hy/news/1082578",
+  "Aravot.am:https://www.aravot.am/?p=1601632",
+  "tg:shamshyan_com/58942"
  ],
  "titles": [
-  "Կիևն առաջարկել է Նոր տարվա տոներից հետո կազմակերպել Ռուսաստանի հետ բանակցությունների նոր փուլ",
   "Երևանի և 9 մարզի մի շարք հասցեներում էլեկտրաէներգիայի անջատումներ կլինեն",
   "Դորալից՝ Սանկտ Պետերբուրգ․ Նիկոլ Փաշինյանի տարեվերջյան ռուսաստանյան այցը",
   "Դեկտեմբերի 22-ին կքննարկվեն ԵԱՏՄ-ին Հայաստանի մասնակցության հեռանկարները. ՌԴ ԱԳՆ",
@@ -3301,7 +3300,8 @@
   "Սերբիայի գործարանում տեղի ունեցած պայթյունի հետևանքով մոտ 200 տուն ամբողջությամբ ավերվել է",
   "Բեյրութում ավելի քան 150 հազար մարդ է մասնակցել «Հեզբոլլահի» բողոքի ցույցին",
   "🎥 Մեսսիի հեթ-տրիկն ու Տևեսի պոկերը․ ինչպես է անցել արգենտինացու հրաժեշտի հանդիպումը",
-  "Վրաստանում բողոքի ակցիաներ են անցկացվել"
+  "Վրաստանում բողոքի ակցիաներ են անցկացվել",
+  "Ողբերգական դեպք՝ Արմավիրի մարզում. «Արմավիր» բժշկական կենտրոնում նորածին աղջիկ է մահացել. մայրը մեղադրանքներ է հնչեցնում բժշկի հասցեին և պահանջում արդար քննություն. ՏԵՍԱՆՅՈՒԹ"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,13 +3320,13 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1797833721.4200494,
+ "last_post": 1797834414.0491257,
  "digest_last": {
   "ՀԷՑ": 1797827090.8161767,
   "Վեոլիա Ջուր": 1795366029.3648093
  },
  "top_used": {
-  "2026-12-21": 6
+  "2026-12-21": 7
  },
  "last_sport": 1797833492.0058224
 }
