@@ -1,22 +1,5 @@
 {
  "seen": [
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261218/chinastany-dem-e-anorinakan-patzhamijvocnerin-agnn-em-hakarusakan-22-rd-pateti-masin-110579574.html",
-  "tg:twentyfournews/335351",
-  "News.am:https://news.am/hy/video/1082138",
-  "168.am:https://168.am/?p=2537286",
-  "tg:twentyfournews/335350",
-  "Factor.am:https://factor.am/?p=1092060",
-  "168.am:https://168.am/?p=2537196",
-  "tg:twentyfournews/335349",
-  "168.am:https://168.am/?p=2537283",
-  "tg:twentyfournews/335348",
-  "168.am:https://168.am/?p=2537279",
-  "tg:twentyfournews/335347",
-  "tg:twentyfournews/335346",
-  "tg:twentyfournews/335345",
-  "tg:twentyfournews/335344",
-  "tg:RadarARM/83761",
-  "News.am:https://news.am/hy/news/1082126",
   "Factor.am:https://factor.am/?p=1092008",
   "News.am:https://news.am/hy/news/1082137",
   "tg:twentyfournews/335357",
@@ -2999,13 +2982,26 @@
   "tg:twentyfournews/335886",
   "Factor.am:https://factor.am/?p=1092787",
   "News.am:https://news.am/hy/news/1082679",
-  "tg:fastsport_am/2266"
+  "tg:fastsport_am/2266",
+  "tg:RadarARM/83844",
+  "News.am:https://news.am/hy/news/1082682",
+  "Hetq:https://hetq.am/hy/article/186443",
+  "Aravot.am:https://www.aravot.am/?p=1601773",
+  "168.am:https://168.am/?p=2539249",
+  "News.am:https://news.am/hy/video/1082681",
+  "Hetq:https://hetq.am/hy/article/186442",
+  "Aravot.am:https://www.aravot.am/?p=1601769",
+  "168.am:https://168.am/?p=2539246",
+  "News.am:https://news.am/hy/news/1082683",
+  "168.am:https://168.am/?p=2539242",
+  "168.am:https://168.am/?p=2539237",
+  "News.am:https://news.am/hy/news/1082671",
+  "Factor.am:https://factor.am/?p=1092761",
+  "1in.am:https://www.1in.am/?p=3792637",
+  "1in.am:https://www.1in.am/?p=3792630",
+  "Hetq:https://hetq.am/hy/article/186391"
  ],
  "titles": [
-  "Netflix-ը 3.1 մլրդ դոլարով ձեռք բերեց ԱԱ-ի ԱՄՆ հեռարձակման բացառիկ իրավունքը",
-  "Հորմուզի նեղուցում հզոր պայթյուններից հետո երկու տանկեր է բռնկվել․ Իրանի ԻՀՊԿ",
-  "Ջրատարի վթարի հետևանքով Բրուքլինում գետնի մեջ մեծ փոս է առաջացել․ տարհանվել է 30 մարդ",
-  "Խոշոր տուգանք՝ ՀՖՖ-ին․ ՈՒԵՖԱ-ն բավարարել է Ադրբեջանի բողոքը",
   "Սպիտակ տունը չի բացառում, որ Կուբայի պարագայում կարող է կրկնվել Մադուրոյի ձերբակալման սցենարը",
   "Իսրայելի վարչապետը համաձայնել է զորքերը դուրս բերել Լիբանանից «Հեզբոլլահի» զինաթափման դիմաց․ ԶԼՄ",
   "Այս պահին նախագահ Քոչարյանը զրկված է իր նախընտրած բժշկի մոտ զննում իրականացնելու իրավունքից. պաշտպան",
@@ -3301,7 +3297,11 @@
   "Ճապոնիան հաստատել է 410 մլրդ դոլարի պաշտպանության ծրագիրը",
   "Հայաստանում շուրջ 30 հազար մարդ կորցրել է իր աշխատանքը. Հայկ Ֆարմանյան",
   "Իսրայելի պաշտպանության նախարարը հանձնարարել է աշխատանքներ սկսել Գազայի վերակառուցման գործընթացի ուղղությամբ",
-  "⚽ Arsenal FC 3–2 Manchester United FC"
+  "⚽ Arsenal FC 3–2 Manchester United FC",
+  "Թուրքիայի դատախազությունը նոր հետաքննություն է սկսել Հրանտ Դինքի սպանության գործով",
+  "Հայաստանի երկրորդ դեսպանությունը Վաշինգտոնում",
+  "Վերին Լարսում հայկական բեռնատարների վարորդներին ստիպել են դատարկել հեղուկ գազը",
+  "ԱՄՆ Կոնգրեսը հաղթահարել է Էփշթեյնի գործով նոր փաստաթղթերի հրապարակման օրինագծի վրա Թրամփի դրած վետոն"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,20 +3320,8 @@
   "Sputnik Արմենիա"
  ],
  "pending": {
-  "Hetq:https://hetq.am/hy/article/186442": {
-   "score": 5,
-   "since": 1797852741.9375918
-  },
   "Factor.am:https://factor.am/?p=1092814": {
    "score": 5,
-   "since": 1797852741.9375918
-  },
-  "Hetq:https://hetq.am/hy/article/186391": {
-   "score": 6,
-   "since": 1797852741.9375918
-  },
-  "1in.am:https://www.1in.am/?p=3792630": {
-   "score": 6,
    "since": 1797852741.9375918
   },
   "News.am:https://news.am/hy/news/1082678": {
@@ -3341,11 +3329,15 @@
    "since": 1797852741.9375918
   },
   "News.am:https://news.am/hy/news/1082668": {
-   "score": 7,
+   "score": 6,
    "since": 1797852741.9375918
+  },
+  "tg:twentyfournews/335890": {
+   "score": 5,
+   "since": 1797853616.9148297
   }
  },
- "last_post": 1797852756.204445,
+ "last_post": 1797854207.732875,
  "digest_last": {
   "ՀԷՑ": 1797827090.8161767,
   "Վեոլիա Ջուր": 1795366029.3648093
