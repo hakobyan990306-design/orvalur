@@ -1,22 +1,5 @@
 {
  "seen": [
-  "tg:twentyfournews/335362",
-  "Aravot.am:https://www.aravot.am/?p=1601110",
-  "168.am:https://168.am/?p=2537308",
-  "tg:twentyfournews/335361",
-  "Aravot.am:https://www.aravot.am/?p=1601177",
-  "168.am:https://168.am/?p=2537305",
-  "tg:twentyfournews/335360",
-  "168.am:https://168.am/?p=2537302",
-  "tg:twentyfournews/335359",
-  "tg:twentyfournews/335358",
-  "tg:twentyfournews/335363",
-  "Factor.am:https://factor.am/?p=1092067",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261218/adts-n-ukrainaji-atsi-hertakan-gvortsakalin-e-dzerbakalel-110581526.html",
-  "Factor.am:https://factor.am/?p=1092087",
-  "Armsport.am:https://armsport.am/?p=616556",
-  "tg:shamshyan_com/58801",
-  "tg:twentyfournews/335367",
   "Factor.am:https://factor.am/?p=1092079",
   "168.am:https://168.am/?p=2537326",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261218/chinastann-ab-vov-ashkhatvogh-khelaci-hracan-e-mshakum-110581915.html",
@@ -2999,7 +2982,24 @@
   "tg:twentyfournews/335894",
   "News.am:https://news.am/hy/news/1082678",
   "tg:twentyfournews/335890",
-  "tg:RadarARM/83845"
+  "tg:RadarARM/83845",
+  "tg:twentyfournews/335897",
+  "tg:RadarARM/83846",
+  "tg:factoram/76376",
+  "Armsport.am:https://armsport.am/?p=616840",
+  "News.am:https://news.am/hy/video/1082687",
+  "Hetq:https://hetq.am/hy/article/186445",
+  "Factor.am:https://factor.am/?p=1092795",
+  "Aravot.am:https://www.aravot.am/?p=1601779",
+  "168.am:https://168.am/?p=2539263",
+  "1in.am:https://www.1in.am/?p=3792601",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261221/rdn-arajzhm-himq-e-yndunum-ajn-vor-hajastany-durs-chi-galis-eatmic-peskvov-110668990.html",
+  "Factor.am:https://factor.am/?p=1092835",
+  "168.am:https://168.am/?p=2539260",
+  "1in.am:https://www.1in.am/?p=3792592",
+  "tg:twentyfournews/335895",
+  "168.am:https://168.am/?p=2539258",
+  "tg:twentyfournews/335896"
  ],
  "titles": [
   "Թրամփը սպառնացել է առևտրային պակասուրդի պատճառով դուրս բերել ԱՄՆ զորքերը Հարավային Կորեայից",
@@ -3319,12 +3319,7 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {
-  "1in.am:https://www.1in.am/?p=3792592": {
-   "score": 5,
-   "since": 1797854548.0056996
-  }
- },
+ "pending": {},
  "last_post": 1797855114.40189,
  "digest_last": {
   "ՀԷՑ": 1797827090.8161767,
