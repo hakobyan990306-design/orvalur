@@ -1,24 +1,5 @@
 {
  "seen": [
-  "tg:twentyfournews/335319",
-  "tg:RadarARM/83756",
-  "tg:fastsportstv/27284",
-  "News.am:https://news.am/hy/news/1082101",
-  "tg:shamshyan_com/58786",
-  "tg:twentyfournews/335323",
-  "Factor.am:https://factor.am/?p=1092005",
-  "Aravot.am:https://www.aravot.am/?p=1601146",
-  "168.am:https://168.am/?p=2537146",
-  "1in.am:https://www.1in.am/?p=3791474",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261218/inchpes-e-anhajt-andzy-hasel-pashinjani-kecavajr-zhvoghvovurd-110572888.html",
-  "News.am:https://news.am/hy/news/1082107",
-  "168.am:https://168.am/?p=2537123",
-  "tg:twentyfournews/335321",
-  "News.am:https://news.am/hy/news/1082106",
-  "News.am:https://news.am/hy/news/1082105",
-  "News.am:https://news.am/hy/news/1082103",
-  "tg:shamshyan_com/58785",
-  "tg:twentyfournews/335322",
   "168.am:https://168.am/?p=2537125",
   "tg:shamshyan_com/58787",
   "News.am:https://news.am/hy/video/1082111",
@@ -2999,11 +2980,28 @@
   "Armsport.am:https://armsport.am/?p=616837",
   "tg:twentyfournews/335853",
   "News.am:https://news.am/hy/news/1082638",
-  "tg:twentyfournews/335845"
+  "tg:twentyfournews/335845",
+  "tg:twentyfournews/335858",
+  "Armsport.am:https://armsport.am/?p=616856",
+  "Factor.am:https://factor.am/?p=1092727",
+  "Aravot.am:https://www.aravot.am/?p=1601719",
+  "168.am:https://168.am/?p=2539123",
+  "1in.am:https://www.1in.am/?p=3792580",
+  "News.am:https://news.am/hy/news/1082647",
+  "Aravot.am:https://www.aravot.am/?p=1601718",
+  "168.am:https://168.am/?p=2539119",
+  "1in.am:https://www.1in.am/?p=3792545",
+  "tg:twentyfournews/335856",
+  "News.am:https://news.am/hy/video/1082648",
+  "Aravot.am:https://www.aravot.am/?p=1601706",
+  "tg:twentyfournews/335855",
+  "168.am:https://168.am/?p=2539111",
+  "tg:twentyfournews/335857",
+  "News.am:https://news.am/hy/news/1082644",
+  "News.am:https://news.am/hy/news/1082577",
+  "168.am:https://168.am/?p=2539115"
  ],
  "titles": [
-  "Անչելոտին մտածում է Բրազիլիայի հավաքականից հեռանալու մասին․ հայտնի են պատճառները",
-  "Հունվարի 1-ից էլեկտրական մեքենաների սեփականատերերը ևս պարտավոր կլինեն կարմիր գծերի համար․ Գևորգ Ստեփանյան",
   "Թրամփն առաջ է մղում Իսրայելին շուրջ 7 մլրդ դոլարի զենքի մատակարարման ծրագիրը․ NYT",
   "ԱՄՆ-ն ահաբեկչական է ճանաչել Maniac Murder Cult խմբավորումը, որը ծրագրել էր երեխաներին թունավորված կոնֆետներ բաժանել",
   "Գերմանիայում ապրող աղջկա պատվերով «պարտք վերադարձնող» քրեականներ են ձերբակալվել Երևանում",
@@ -3301,7 +3299,9 @@
   "Ավելի լավ է՝ նոր ակումբ գտնես․ Էնրիկեն հստակ ուղերձ է հղել ՊՍԺ-ի ֆուտբոլիստին",
   "Քոչարյանին կրիտիկական վիճակում են հասցրել հիվանդանոց, նա հիմա ինտենսիվ թերապիայում է. Գալստյան",
   "Զալուժնին հրաժարականի դիմում է ներկայացրել․ Ուկրաինայի արտգործնախարար",
-  "ԱՄՆ ռազմածովային ուժերը 174 առևտրային նավ են կալանել Իրանի շրջափակման վերսկսումից ի վեր"
+  "ԱՄՆ ռազմածովային ուժերը 174 առևտրային նավ են կալանել Իրանի շրջափակման վերսկսումից ի վեր",
+  "Իրավապահներն այս պահին փնտրում են Երևանի կենտրոնում 3 անձանց դանակահարողներին",
+  "Ձերբակալվել է Սերբիայի նախկին վարչապետը"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1797846014.9899988,
+ "last_post": 1797846526.452606,
  "digest_last": {
   "ՀԷՑ": 1797827090.8161767,
   "Վեոլիա Ջուր": 1795366029.3648093
