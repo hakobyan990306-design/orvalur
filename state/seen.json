@@ -1,23 +1,5 @@
 {
  "seen": [
-  "168.am:https://168.am/?p=2537223",
-  "1in.am:https://www.1in.am/?p=3791547",
-  "tg:twentyfournews/335341",
-  "News.am:https://news.am/hy/video/1082132",
-  "168.am:https://168.am/?p=2537270",
-  "News.am:https://news.am/hy/news/1082134",
-  "168.am:https://168.am/?p=2537268",
-  "168.am:https://168.am/?p=2537255",
-  "News.am:https://news.am/hy/news/1082135",
-  "tg:shamshyan_com/58796",
-  "tg:fastsport_am/2198",
-  "tg:twentyfournews/335342",
-  "168.am:https://168.am/?p=2537265",
-  "tg:twentyfournews/335352",
-  "Factor.am:https://factor.am/?p=1092084",
-  "Aravot.am:https://www.aravot.am/?p=1601117",
-  "168.am:https://168.am/?p=2537289",
-  "1in.am:https://www.1in.am/?p=3791605",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261218/chinastany-dem-e-anorinakan-patzhamijvocnerin-agnn-em-hakarusakan-22-rd-pateti-masin-110579574.html",
   "tg:twentyfournews/335351",
   "News.am:https://news.am/hy/video/1082138",
@@ -2999,10 +2981,27 @@
   "tg:twentyfournews/335883",
   "News.am:https://news.am/hy/news/1082570",
   "tg:twentyfournews/335884",
-  "168.am:https://168.am/?p=2539161"
+  "168.am:https://168.am/?p=2539161",
+  "tg:twentyfournews/335889",
+  "News.am:https://news.am/hy/news/1082562",
+  "Aravot.am:https://www.aravot.am/?p=1601768",
+  "168.am:https://168.am/?p=2539063",
+  "1in.am:https://www.1in.am/?p=3792627",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261221/rvobert-qvocharjany-hakvats-cher-anhimn-gangatner-nerkajacnelu-arman-tatvojan-110668062.html",
+  "tg:twentyfournews/335888",
+  "News.am:https://news.am/hy/video/1082677",
+  "Factor.am:https://factor.am/?p=1092773",
+  "168.am:https://168.am/?p=2539234",
+  "tg:twentyfournews/335887",
+  "News.am:https://news.am/hy/video/1082675",
+  "Factor.am:https://factor.am/?p=1092801",
+  "168.am:https://168.am/?p=2539231",
+  "tg:twentyfournews/335886",
+  "Factor.am:https://factor.am/?p=1092787",
+  "News.am:https://news.am/hy/news/1082679",
+  "tg:fastsport_am/2266"
  ],
  "titles": [
-  "Պենտագոնն առաջարկել է ռազմական քոլեջներին ուսումնասիրել Թրամփի քննադատների գործողությունները․ ԶԼՄ",
   "Netflix-ը 3.1 մլրդ դոլարով ձեռք բերեց ԱԱ-ի ԱՄՆ հեռարձակման բացառիկ իրավունքը",
   "Հորմուզի նեղուցում հզոր պայթյուններից հետո երկու տանկեր է բռնկվել․ Իրանի ԻՀՊԿ",
   "Ջրատարի վթարի հետևանքով Բրուքլինում գետնի մեջ մեծ փոս է առաջացել․ տարհանվել է 30 մարդ",
@@ -3301,7 +3300,8 @@
   "⚽ RC Deportivo La Coruña 0–3 Real Madrid CF",
   "Ճապոնիան հաստատել է 410 մլրդ դոլարի պաշտպանության ծրագիրը",
   "Հայաստանում շուրջ 30 հազար մարդ կորցրել է իր աշխատանքը. Հայկ Ֆարմանյան",
-  "Իսրայելի պաշտպանության նախարարը հանձնարարել է աշխատանքներ սկսել Գազայի վերակառուցման գործընթացի ուղղությամբ"
+  "Իսրայելի պաշտպանության նախարարը հանձնարարել է աշխատանքներ սկսել Գազայի վերակառուցման գործընթացի ուղղությամբ",
+  "⚽ Arsenal FC 3–2 Manchester United FC"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,18 +3320,38 @@
   "Sputnik Արմենիա"
  ],
  "pending": {
-  "tg:fastsport_am/2266": {
+  "Hetq:https://hetq.am/hy/article/186442": {
+   "score": 5,
+   "since": 1797852741.9375918
+  },
+  "Factor.am:https://factor.am/?p=1092814": {
+   "score": 5,
+   "since": 1797852741.9375918
+  },
+  "Hetq:https://hetq.am/hy/article/186391": {
+   "score": 6,
+   "since": 1797852741.9375918
+  },
+  "1in.am:https://www.1in.am/?p=3792630": {
+   "score": 6,
+   "since": 1797852741.9375918
+  },
+  "News.am:https://news.am/hy/news/1082678": {
+   "score": 6,
+   "since": 1797852741.9375918
+  },
+  "News.am:https://news.am/hy/news/1082668": {
    "score": 7,
-   "since": 1797851792.3653052
+   "since": 1797852741.9375918
   }
  },
- "last_post": 1797852269.0274544,
+ "last_post": 1797852756.204445,
  "digest_last": {
   "ՀԷՑ": 1797827090.8161767,
   "Վեոլիա Ջուր": 1795366029.3648093
  },
  "top_used": {
-  "2026-12-21": 14
+  "2026-12-21": 15
  },
- "last_sport": 1797851808.3465936
+ "last_sport": 1797852756.204449
 }
