@@ -1,20 +1,5 @@
 {
  "seen": [
-  "1in.am:https://www.1in.am/?p=3792090",
-  "tg:fastsport_am/2233",
-  "tg:shamshyan_com/58874",
-  "News.am:https://news.am/hy/news/1082401",
-  "tg:shamshyan_com/58875",
-  "tg:twentyfournews/335607",
-  "News.am:https://news.am/hy/news/1082402",
-  "168.am:https://168.am/?p=2538168",
-  "1in.am:https://www.1in.am/?p=3792102",
-  "tg:twentyfournews/335606",
-  "Armsport.am:https://armsport.am/?p=616687",
-  "tg:shamshyan_com/58876",
-  "tg:twentyfournews/335608",
-  "Aravot.am:https://www.aravot.am/?p=1601477",
-  "1in.am:https://www.1in.am/?p=3792129",
   "News.am:https://news.am/hy/news/1082403",
   "Hetq:https://hetq.am/hy/article/186357",
   "Armsport.am:https://armsport.am/?p=616690",
@@ -2999,11 +2984,24 @@
   "tg:twentyfournews/336204",
   "Factor.am:https://factor.am/?p=1093393",
   "1in.am:https://www.1in.am/?p=3793054",
-  "News.am:https://news.am/hy/news/1082994"
+  "News.am:https://news.am/hy/news/1082994",
+  "tg:shamshyan_com/59034",
+  "tg:twentyfournews/336209",
+  "tg:RadarARM/83903",
+  "Aravot.am:https://www.aravot.am/?p=1602135",
+  "168.am:https://168.am/?p=2540336",
+  "1in.am:https://www.1in.am/?p=3793139",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261222/qvocharjani-pastabany-srbuhi-galjanin-meghadrel-e-datarani-nkatmamb-tshnshum-gvortsadrelu-mej-110719298.html",
+  "tg:twentyfournews/336208",
+  "News.am:https://news.am/hy/news/1082999",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261222/em-n-vizajin-argelqnervov-ancel-e-bvolvor-sahmannery-rd-spvorti-nakharar-110719111.html",
+  "tg:twentyfournews/336207",
+  "168.am:https://168.am/?p=2540167",
+  "Factor.am:https://factor.am/?p=1093405",
+  "168.am:https://168.am/?p=2540334",
+  "News.am:https://news.am/hy/news/1082995"
  ],
  "titles": [
-  "Բեյրութում հարյուր հազարավոր մարդիկ մասնակցել են «Հեզբոլլահին» աջակցող հանրահավաքին",
-  "Բեյրութում անհայտ անձը կրակ է բացել ցուցարարների ուղղությամբ, ինչի հետևանքով մեկ մարդ զոհվել է, իսկ չորսը՝ վիրավորվել, հայտնում է «Al-Markaziya»-ն։",
   "🤩✨ Ավելի քան 9 տարի անց «Ռեալը» ժամանել է Լա Կորունյա` այս տարվա վերջին խաղում հյուրընկալվելու «Դեպորտիվոյին»:",
   "5 վիրավոր, փլուզված տներ․ նոր մանրամասներ Թուրքիայում տեղի ունեցած ուժեղ երկրաշարժից",
   "Լեհաստանը 14 տարվա ընդմիջումից հետո վերսկսել է Դամասկոսում իր դեսպանության աշխատանքը",
@@ -3301,7 +3299,9 @@
   "Քաղցրաշենում հայտնաբերվել է կեղծ ալկոհոլային խմիչքների արտադրամաս",
   "Բավարիան կփորձի խափանել աստղային ֆուտբոլիստի վերադարձը Ռեալ",
   "Իտալիան Կիևին տրամադրվող 2 միլիարդ եվրոյի օգնության նոր փաթեթում 12 Eurofighter կործանիչ է ներառել",
-  "ԱՄՆ-ի և Թրամփի աջակցությունը վճռորոշ նշանակություն ունի ՀՀ-ի և Ադրբեջանի միջև խաղաղության համար. Ռիքեր"
+  "ԱՄՆ-ի և Թրամփի աջակցությունը վճռորոշ նշանակություն ունի ՀՀ-ի և Ադրբեջանի միջև խաղաղության համար. Ռիքեր",
+  "Ռոբերտ Քոչարյանին թույլատրվել է բժշկական հաստատությունում գտնվել մերձավոր ազգականի խնամքի ներքո",
+  "ԱՄՆ զինված ուժերը զորավարժություններ են սկսել Կարիբյան ծովում՝ Կուբայի շուրջ լարվածության ֆոնին"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1797961555.0150504,
+ "last_post": 1797962675.3625166,
  "digest_last": {
   "ՀԷՑ": 1797945962.781585,
   "Վեոլիա Ջուր": 1795366029.3648093
