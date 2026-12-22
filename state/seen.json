@@ -1,22 +1,5 @@
 {
  "seen": [
-  "tg:twentyfournews/335594",
-  "News.am:https://news.am/hy/news/1082388",
-  "Factor.am:https://factor.am/?p=1092459",
-  "168.am:https://168.am/?p=2538372",
-  "tg:twentyfournews/335593",
-  "Hetq:https://hetq.am/hy/article/186420",
-  "1in.am:https://www.1in.am/?p=3791985",
-  "tg:fastsport_am/2229",
-  "tg:shamshyan_com/58868",
-  "Aravot.am:https://www.aravot.am/?p=1601465",
-  "168.am:https://168.am/?p=2538173",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261219/apahvovagrutjan-pattsharvov-svocialakan-mjus-tsragrery-tuzhum-en-tntesageti-hashvarknery-110605989.html",
-  "1in.am:https://www.1in.am/?p=3792111",
-  "tg:twentyfournews/335595",
-  "News.am:https://news.am/hy/news/1082390",
-  "1in.am:https://www.1in.am/?p=3792108",
-  "tg:shamshyan_com/58869",
   "tg:twentyfournews/335596",
   "News.am:https://news.am/hy/news/1082394",
   "Aravot.am:https://www.aravot.am/?p=1601467",
@@ -2999,10 +2982,26 @@
   "1in.am:https://www.1in.am/?p=3793129",
   "News.am:https://news.am/hy/news/1082984",
   "168.am:https://168.am/?p=2540204",
-  "tg:twentyfournews/336191"
+  "tg:twentyfournews/336191",
+  "tg:shamshyan_com/59028",
+  "tg:twentyfournews/336196",
+  "tg:RadarARM/83901",
+  "News.am:https://news.am/hy/news/1082988",
+  "Factor.am:https://factor.am/?p=1093379",
+  "Aravot.am:https://www.aravot.am/?p=1602125",
+  "168.am:https://168.am/?p=2540314",
+  "1in.am:https://www.1in.am/?p=3793181",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261222/eatmum-mshakum-en-minchev-2030-tvakany-gazi-yndhanur-shukaji-zargacman-tsragiry-putin-110717538.html",
+  "tg:twentyfournews/336194",
+  "News.am:https://news.am/hy/news/1082987",
+  "Factor.am:https://factor.am/?p=1093384",
+  "168.am:https://168.am/?p=2540313",
+  "1in.am:https://www.1in.am/?p=3793051",
+  "News.am:https://news.am/hy/news/1082982",
+  "168.am:https://168.am/?p=2540254",
+  "Armsport.am:https://armsport.am/?p=616939"
  ],
  "titles": [
-  "Ձերբակալված արցախցի երիտասարդն ազատ արձակվեց",
   "🟨 Ուկրաինան Գերմանիայից ստացել է IRIS-T հակաօդային պաշտպանության նոր համակարգ։",
   "Հոսանքազրկումների գինը․ հերթական դրվագը՝ անկել է շուրջ 550 լոր",
   "ԱՄՆ Սենատը խոչընդոտել է Հաշվեքննիչ պալատի ղեկավարի պաշտոնում Թրամփի թեկնածուի նշանակմանը",
@@ -3301,7 +3300,8 @@
   "ФСБ-ի կեղծ վկայական, անհետացած Porsche․ Վարդան Հայրապետյանի գործի նոր մանրամասները",
   "Իրանի ԻՀՊԿ-ն հայտնել է Հորմուզի նեղուցի մոտ չորս նավթատար նավերի վրա տեղի ունեցած պայթյունների մասին",
   "Մեր երկիրն այսօր զոհ է դարձել պոպուլիզմին. պոպուլիզմին պետք է դեմ հանդիման դուրս գա ճշմարտությունը. Սերժ Սարգսյան",
-  "Ռուսաստանը պատրաստ է Հայաստանի հետ երկխոսություն սկսել հայկական գյուղատնտեսական արտադրանքի՝ ռուսական շուկա մուտքի թույլտվության հարցով։ Այս մասին հայտարարել է ՌԴ փոխվարչապետ Ալեքսեյ Օվերչուկը։"
+  "Ռուսաստանը պատրաստ է Հայաստանի հետ երկխոսություն սկսել հայկական գյուղատնտեսական արտադրանքի՝ ռուսական շուկա մուտքի թույլտվության հարցով։ Այս մասին հայտարարել է ՌԴ փոխվարչապետ Ալեքսեյ Օվերչուկը։",
+  "Մեծ սկանդալ Արգենտինայում․ Մարադոնայի մահվան գործով մի քանի բժիշկ դատապարտվել է երկարաժամկետ ազատազրկման"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1797957407.636284,
+ "last_post": 1797957853.407402,
  "digest_last": {
   "ՀԷՑ": 1797945962.781585,
   "Վեոլիա Ջուր": 1795366029.3648093
@@ -3328,5 +3328,5 @@
  "top_used": {
   "2026-12-22": 15
  },
- "last_sport": 1797952371.4866242
+ "last_sport": 1797957853.4074066
 }
