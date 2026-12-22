@@ -1,23 +1,5 @@
 {
  "seen": [
-  "168.am:https://168.am/?p=2538186",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261219/ararati-marzi-avtvotnakneric-mekum-hajtnabervel-e-365-shish-keghts-oghi-ev-kvonjak-ngn-110624219.html",
-  "tg:twentyfournews/335582",
-  "News.am:https://news.am/hy/news/1082392",
-  "tg:twentyfournews/335581",
-  "News.am:https://news.am/hy/news/1082375",
-  "1in.am:https://www.1in.am/?p=3791964",
-  "tg:twentyfournews/335586",
-  "tg:mil_armenia/20026",
-  "News.am:https://news.am/hy/news/1082378",
-  "168.am:https://168.am/?p=2538356",
-  "tg:twentyfournews/335585",
-  "News.am:https://news.am/hy/news/1082393",
-  "tg:twentyfournews/335584",
-  "Aravot.am:https://www.aravot.am/?p=1601461",
-  "168.am:https://168.am/?p=2538269",
-  "168.am:https://168.am/?p=2538176",
-  "Armsport.am:https://armsport.am/?p=616676",
   "tg:shamshyan_com/58865",
   "tg:twentyfournews/335588",
   "168.am:https://168.am/?p=2538178",
@@ -2999,11 +2981,27 @@
   "News.am:https://news.am/hy/news/1082979",
   "tg:twentyfournews/336177",
   "tg:twentyfournews/336174",
-  "News.am:https://news.am/hy/news/1082974"
+  "News.am:https://news.am/hy/news/1082974",
+  "tg:twentyfournews/336182",
+  "tg:RadarARM/83899",
+  "tg:fastsportstv/27304",
+  "News.am:https://news.am/hy/news/1082980",
+  "Aravot.am:https://www.aravot.am/?p=1602119",
+  "168.am:https://168.am/?p=2540284",
+  "1in.am:https://www.1in.am/?p=3793209",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261222/skzbunqajin-qnnarkum-e-hasunacel-lukashenkvon-navti-u-gazi-miasnakan-shukaji-masin-110715583.html",
+  "tg:twentyfournews/336181",
+  "tg:fastsportstv/27294",
+  "Aravot.am:https://www.aravot.am/?p=1602116",
+  "168.am:https://168.am/?p=2540086",
+  "1in.am:https://www.1in.am/?p=3793136",
+  "tg:twentyfournews/336180",
+  "tg:twentyfournews/336179",
+  "Factor.am:https://factor.am/?p=1093203",
+  "News.am:https://news.am/hy/news/1082977",
+  "Factor.am:https://factor.am/?p=1093343"
  ],
  "titles": [
-  "Թուրքիայի ներգրավվածությունը ԹՐԻՓՓ-ին ի սկզբանե քննարկվել է, բայց հաստատում չի եղել. Փաշինյան",
-  "«Հույսը դրել ենք արդարության վրա. Բժիշկը նշել է՝ անզգուշություն չի եղել, ընկելու հետևանքով չեն առաջացել վնասվածքները». Աիդա Գրիգորյան",
   "Իսրայելը ավիահարված է հասցրել Գազայի հատվածի կենտրոնական մասում գտնվող Նուսեյրաթ ճամբարին։",
   "Թեհրանի մերձակայքում ավտոմեքենայի պայթյունից զոհվել են տեխնոլոգիական ընկերության մասնագետն ու նրա վարորդը",
   "Հռոմի պապը հույս է հայտնել, որ Ռուսաստանի և Ուկրաինայի միջև Սուրբ Ծննդյան հրադադարը կհանգեցնի կայուն խաղաղության",
@@ -3301,7 +3299,9 @@
   "Միջադեպ՝ Երևանի դպրոցներից մեկում․ աշակերտների միջև վիճաբանությունն ավարտվել է ծեծկռտուքով․ 2 անչափահաս ստացել է մարմնական վնասվածքներ",
   "Զախարովայի կոշտ արձագանքը, փողոցի անվանափոխման «հետկանչն» ու Նարիշկին-Սիմոնյան փոխհրաձգությունը․ ի՞նչ է կատարվում հայ-ռուսական հարաբերություններում",
   "Լարսում հեղուկ գազով բեռնված 200 բեռնատար է կանգնած․ Իրինա Յոլյանն ահազանգում է",
-  "Զելենսկին զրուցել է Թրամփի հետ․ Ուկրաինան ակնկալում է փոխանակման շրջանակում ևս 700 մարդու տուն վերադարձնել"
+  "Զելենսկին զրուցել է Թրամփի հետ․ Ուկրաինան ակնկալում է փոխանակման շրջանակում ևս 700 մարդու տուն վերադարձնել",
+  "Ուկրաինայի ԶՈՒ-ն առաջին անգամ ուկրաինական արտադրության բալիստիկ հրթիռ է կիրառել ռուսական թիրախը խոցելիս․ Զելենսկի",
+  "Բելգրադի քաղաքապետին ձերբակալել են 820 հազար եվրո արժողությամբ առանձնատունը թաքցնելու գործով"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1797954426.2935548,
+ "last_post": 1797955297.266482,
  "digest_last": {
   "ՀԷՑ": 1797945962.781585,
   "Վեոլիա Ջուր": 1795366029.3648093
