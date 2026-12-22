@@ -1,21 +1,5 @@
 {
  "seen": [
-  "tg:RadarARM/83774",
-  "News.am:https://news.am/hy/news/1082221",
-  "Hetq:https://hetq.am/hy/article/186402",
-  "Factor.am:https://factor.am/?p=1092239",
-  "Aravot.am:https://www.aravot.am/?p=1601281",
-  "168.am:https://168.am/?p=2537691",
-  "1in.am:https://www.1in.am/?p=3791670",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261218/pashinjani-mnalu-depqum-kkvorcnenq-trippum-yndgrkvats-taratsqy-oskanjan-110599306.html",
-  "tg:twentyfournews/335431",
-  "News.am:https://news.am/hy/news/1082220",
-  "Hetq:https://hetq.am/hy/article/186401",
-  "Aravot.am:https://www.aravot.am/?p=1601283",
-  "168.am:https://168.am/?p=2537685",
-  "1in.am:https://www.1in.am/?p=3791684",
-  "tg:twentyfournews/335430",
-  "Hetq:https://hetq.am/hy/article/186338",
   "Aravot.am:https://www.aravot.am/?p=1601282",
   "168.am:https://168.am/?p=2537680",
   "News.am:https://news.am/hy/news/1082219",
@@ -2999,10 +2983,25 @@
   "1in.am:https://www.1in.am/?p=3792868",
   "News.am:https://news.am/hy/news/1082807",
   "Factor.am:https://factor.am/?p=1093028",
-  "168.am:https://168.am/?p=2539694"
+  "168.am:https://168.am/?p=2539694",
+  "tg:shamshyan_com/58993",
+  "tg:twentyfournews/336024",
+  "Hetq:https://hetq.am/hy/article/186466",
+  "Factor.am:https://factor.am/?p=1093031",
+  "Aravot.am:https://www.aravot.am/?p=1601914",
+  "168.am:https://168.am/?p=2539676",
+  "1in.am:https://www.1in.am/?p=3792875",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261222/hff-nakhagahi-yntrutjuny-vorvosh-ishkhanakanneri-shrjanum-khutshap-e-arajacrel-zhvoghvovurd-110685317.html",
+  "tg:shamshyan_com/58992",
+  "tg:twentyfournews/336023",
+  "News.am:https://news.am/hy/news/1082815",
+  "168.am:https://168.am/?p=2539685",
+  "1in.am:https://www.1in.am/?p=3792865",
+  "tg:shamshyan_com/58991",
+  "tg:twentyfournews/336022",
+  "News.am:https://news.am/hy/news/1082811"
  ],
  "titles": [
-  "ԹՐԻՓՓ-ի հայկական շահաբաժինը հաշվում են Տաշքենդում ու Աստանայում",
   "Ընտրություններն անցել են խիստ բևեռացված մթնոլորտում, ուղեկցվել են բորբոքիչ հռետորաբանությամբ․ ԵԱՀԿ ԺՀՄԻԳ",
   "Բաղային մեղադրել է ԱՄՆ իշխանություններին Իրանի դեմ մարտական գործողություններին մասնակցող ամերիկացի զինծառայողների շրջանում ինքնասպանությունների թվի աճի համար",
   "Բարսելոնայի նախկին ֆուտբոլիստը կարող է եվրոպական հեղինակավոր ակումբ գլխավորել",
@@ -3301,7 +3300,8 @@
   "Էլեկտրաէներգիայի պլանային անջատումներ",
   "Իրանը հայտնել է Հորմուզի նեղուցի մոտ երկու լցանավերում տեղի ունեցած պայթյունների մասին",
   "«Շիրակի երեխայի խնամքի կենտրոնում» ժամկետանց սնունդ և երեխաների տարիքին չհամապատասխանող մահճակալներ են հայտնաբերվել․ ՄԻՊ",
-  "ԱՄՆ-ն պատրաստ չէ Ուկրաինային անվտանգության երաշխիքներ խոստանալ, քանի դեռ Եվրոպան չի պայմանավորվել Ռուսաստանի հետ. Քուշներ"
+  "ԱՄՆ-ն պատրաստ չէ Ուկրաինային անվտանգության երաշխիքներ խոստանալ, քանի դեռ Եվրոպան չի պայմանավորվել Ռուսաստանի հետ. Քուշներ",
+  "ԱՄՆ-ն իր քաղաքացիներին կոչ է արել վերանայել Արաբական Միացյալ Էմիրություններ մեկնելու ծրագրերը"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1797919070.6091754,
+ "last_post": 1797919445.022052,
  "digest_last": {
   "ՀԷՑ": 1797827090.8161767,
   "Վեոլիա Ջուր": 1795366029.3648093
