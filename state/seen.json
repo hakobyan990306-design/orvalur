@@ -1,17 +1,5 @@
 {
  "seen": [
-  "tg:twentyfournews/335596",
-  "News.am:https://news.am/hy/news/1082394",
-  "Aravot.am:https://www.aravot.am/?p=1601467",
-  "News.am:https://news.am/hy/news/1082404",
-  "1in.am:https://www.1in.am/?p=3791988",
-  "Factor.am:https://factor.am/?p=1092462",
-  "168.am:https://168.am/?p=2538376",
-  "1in.am:https://www.1in.am/?p=3792114",
-  "tg:twentyfournews/335598",
-  "Armsport.am:https://armsport.am/?p=616679",
-  "News.am:https://news.am/hy/news/1082395",
-  "Aravot.am:https://www.aravot.am/?p=1601470",
   "168.am:https://168.am/?p=2538380",
   "1in.am:https://www.1in.am/?p=3791991",
   "tg:twentyfournews/335597",
@@ -2999,10 +2987,21 @@
   "1in.am:https://www.1in.am/?p=3793051",
   "News.am:https://news.am/hy/news/1082982",
   "168.am:https://168.am/?p=2540254",
-  "Armsport.am:https://armsport.am/?p=616939"
+  "Armsport.am:https://armsport.am/?p=616939",
+  "tg:twentyfournews/336198",
+  "News.am:https://news.am/hy/news/1082992",
+  "Factor.am:https://factor.am/?p=1093386",
+  "Aravot.am:https://www.aravot.am/?p=1602127",
+  "168.am:https://168.am/?p=2540304",
+  "1in.am:https://www.1in.am/?p=3793109",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261222/eatm-erkrneri-ghekavarnern-aknkalum-en-vor-hh-um-hanraqven-kanckacvi-minchev-2027-i-verj-110717817.html",
+  "tg:twentyfournews/336197",
+  "News.am:https://news.am/hy/news/1082986",
+  "168.am:https://168.am/?p=2540258",
+  "News.am:https://news.am/hy/news/1082989",
+  "Hetq:https://hetq.am/hy/article/186420"
  ],
  "titles": [
-  "🟨 Ուկրաինան Գերմանիայից ստացել է IRIS-T հակաօդային պաշտպանության նոր համակարգ։",
   "Հոսանքազրկումների գինը․ հերթական դրվագը՝ անկել է շուրջ 550 լոր",
   "ԱՄՆ Սենատը խոչընդոտել է Հաշվեքննիչ պալատի ղեկավարի պաշտոնում Թրամփի թեկնածուի նշանակմանը",
   "Բաքվի 390 հազար դոլարը և ամերիկացի կոնգրեսականի ընտանեկան բիզնեսը",
@@ -3301,7 +3300,8 @@
   "Իրանի ԻՀՊԿ-ն հայտնել է Հորմուզի նեղուցի մոտ չորս նավթատար նավերի վրա տեղի ունեցած պայթյունների մասին",
   "Մեր երկիրն այսօր զոհ է դարձել պոպուլիզմին. պոպուլիզմին պետք է դեմ հանդիման դուրս գա ճշմարտությունը. Սերժ Սարգսյան",
   "Ռուսաստանը պատրաստ է Հայաստանի հետ երկխոսություն սկսել հայկական գյուղատնտեսական արտադրանքի՝ ռուսական շուկա մուտքի թույլտվության հարցով։ Այս մասին հայտարարել է ՌԴ փոխվարչապետ Ալեքսեյ Օվերչուկը։",
-  "Մեծ սկանդալ Արգենտինայում․ Մարադոնայի մահվան գործով մի քանի բժիշկ դատապարտվել է երկարաժամկետ ազատազրկման"
+  "Մեծ սկանդալ Արգենտինայում․ Մարադոնայի մահվան գործով մի քանի բժիշկ դատապարտվել է երկարաժամկետ ազատազրկման",
+  "Քաղցրաշենում հայտնաբերվել է կեղծ ալկոհոլային խմիչքների արտադրամաս"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1797957853.407402,
+ "last_post": 1797958773.0663912,
  "digest_last": {
   "ՀԷՑ": 1797945962.781585,
   "Վեոլիա Ջուր": 1795366029.3648093
