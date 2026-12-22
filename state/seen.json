@@ -1,21 +1,5 @@
 {
  "seen": [
-  "tg:twentyfournews/335549",
-  "News.am:https://news.am/hy/news/1082353",
-  "Hetq:https://hetq.am/hy/article/186415",
-  "Aravot.am:https://www.aravot.am/?p=1601341",
-  "168.am:https://168.am/?p=2538082",
-  "1in.am:https://www.1in.am/?p=3791951",
-  "Hetq:https://hetq.am/hy/article/186354",
-  "Aravot.am:https://www.aravot.am/?p=1601431",
-  "168.am:https://168.am/?p=2538023",
-  "1in.am:https://www.1in.am/?p=3791939",
-  "News.am:https://news.am/hy/news/1082346",
-  "1in.am:https://www.1in.am/?p=3791954",
-  "Armsport.am:https://armsport.am/?p=616657",
-  "tg:RadarARM/83790",
-  "News.am:https://news.am/hy/news/1082339",
-  "tg:fastsport_am/2228",
   "tg:twentyfournews/335551",
   "tg:fastsportstv/27300",
   "News.am:https://news.am/hy/news/1082358",
@@ -2999,10 +2983,25 @@
   "News.am:https://news.am/hy/news/1082940",
   "168.am:https://168.am/?p=2540103",
   "News.am:https://news.am/hy/video/1082941",
-  "168.am:https://168.am/?p=2540055"
+  "168.am:https://168.am/?p=2540055",
+  "tg:shamshyan_com/59017",
+  "tg:twentyfournews/336144",
+  "tg:RadarARM/83893",
+  "Hetq:https://hetq.am/hy/article/186332",
+  "Factor.am:https://factor.am/?p=1093189",
+  "Aravot.am:https://www.aravot.am/?p=1602077",
+  "168.am:https://168.am/?p=2540069",
+  "1in.am:https://www.1in.am/?p=3793103",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261222/mvoskvajum-meknarkel-e-andrej-stenini-anvan-fvotvolragrutjan-13-rd-mijazgajin-mrcujty-110703683.html",
+  "tg:twentyfournews/336143",
+  "News.am:https://news.am/hy/video/1082937",
+  "Aravot.am:https://www.aravot.am/?p=1602075",
+  "168.am:https://168.am/?p=2540063",
+  "tg:twentyfournews/336142",
+  "Aravot.am:https://www.aravot.am/?p=1602068",
+  "News.am:https://news.am/hy/news/1082812"
  ],
  "titles": [
-  "Իսրայելի վարչապետը աջակողմյան բողոքի ցույցերի ժամանակ տեղի ունեցած անկարգություններից հետո խոստացել է կասեցնել քաղաքական բռնությունը",
   "Այվազովսկու կտավի գինը աճուրդում կրկնակի գերազանցել է սպասումները",
   "🔴 Երևանի կենտրոնում երեք քաղաքացի է դանակահարվել․ նախաձեռնվել է քրեական վարույթ։",
   "Անչելոտին արձագանքել է Բրազիլիայի հավաքականից իր հնարավոր հեռանալու մասին լուրերին",
@@ -3301,7 +3300,8 @@
   "Դիֆիցիտի պատճառով հեղուկ գազը կթանկանա. Թունյան․ ՏԵՍԱՆՅՈՒԹ",
   "Հունվարի 1-ից տրանսպորտի շաբաթական ուղետոմսի արժեքը կնվազի. Արմեն Գալջյան",
   "ՀԷՑ-ի նախկին պաշտոնյաները մեղադրվում են շուրջ 29 մլն դրամի հափշտակության մեջ․ երեք անձ ձերբակալվել է",
-  "Ֆինլանդիան միանում է ՆԱՏՕ-ի հակաօդային և հակահրթիռային պաշտպանության ինտեգրված համակարգին"
+  "Ֆինլանդիան միանում է ՆԱՏՕ-ի հակաօդային և հակահրթիռային պաշտպանության ինտեգրված համակարգին",
+  "Գիտնականները հայտնաբերել են Ռամզես II-ի որդու դամբարանը"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1797944149.0884147,
+ "last_post": 1797945056.0221424,
  "digest_last": {
   "ՀԷՑ": 1797929489.5635116,
   "Վեոլիա Ջուր": 1795366029.3648093
