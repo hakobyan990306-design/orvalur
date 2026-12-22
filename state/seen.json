@@ -1,19 +1,5 @@
 {
  "seen": [
-  "tg:twentyfournews/335416",
-  "News.am:https://news.am/hy/video/1082205",
-  "168.am:https://168.am/?p=2537580",
-  "News.am:https://news.am/hy/news/1082207",
-  "News.am:https://news.am/hy/video/1082204",
-  "Factor.am:https://factor.am/?p=1092237",
-  "Aravot.am:https://www.aravot.am/?p=1601269",
-  "168.am:https://168.am/?p=2537605",
-  "tg:twentyfournews/335421",
-  "Armsport.am:https://armsport.am/?p=616600",
-  "News.am:https://news.am/hy/news/1082208",
-  "tg:shamshyan_com/58811",
-  "tg:twentyfournews/335428",
-  "tg:RadarARM/83773",
   "News.am:https://news.am/hy/news/1082217",
   "Factor.am:https://factor.am/?p=1092245",
   "Aravot.am:https://www.aravot.am/?p=1601278",
@@ -2999,11 +2985,23 @@
   "1in.am:https://www.1in.am/?p=3792853",
   "tg:twentyfournews/336011",
   "Hetq:https://hetq.am/hy/article/186463",
-  "1in.am:https://www.1in.am/?p=3792856"
+  "1in.am:https://www.1in.am/?p=3792856",
+  "tg:twentyfournews/336015",
+  "tg:RadarARM/83865",
+  "News.am:https://news.am/hy/news/1082797",
+  "Hetq:https://hetq.am/hy/article/186465",
+  "168.am:https://168.am/?p=2539666",
+  "1in.am:https://www.1in.am/?p=3792859",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261222/pashinjani-het-handipumy-tsanr-e-nstel-zinvvorakani-vra-hraparak-110684312.html",
+  "tg:twentyfournews/336014",
+  "tg:RadarARM/83864",
+  "News.am:https://news.am/hy/news/1082795",
+  "tg:twentyfournews/336013",
+  "News.am:https://news.am/hy/news/1082794",
+  "News.am:https://news.am/hy/news/1082801",
+  "tg:twentyfournews/336012"
  ],
  "titles": [
-  "Թրամփը, անտեսելով դեմոկրատների առարկությունները, Իսրայելին շուրջ 7 մլրդ դոլարի սպառազինություն կմատակարարի",
-  "Իսրայելը լայնածավալ ռազմական գործողություն է սկսել Հորդանան գետի Արևմտյան ափին և փակել ավելի քան 50 անցակետ",
   "Բացառիկ տեսանյութ Նաիրի Հունանյանից` Հոկտեմբերի 27-ի ոճրագործությունից ավելի քան 20 տարի անց․ Makaryan News ",
   "«Թեմա համար 1». IMEI կոդերի բազան սև շուկայի վերացո՞ւմ, թե՞ վերահսկողության նոր գործիք",
   "Իրանը գազային ճգնաժամի պատճառով կարող է փակել դպրոցներն ու պետական հիմնարկները",
@@ -3301,7 +3299,9 @@
   "ՊՆ-ն սահմանափակում է պաշտոնյաների՝ դիրքեր այցելությունները․ Սուրեն Պապիկյանի որոշումը․ «Ժողովուրդ»",
   "ՀՀ տարածքում կան փակ և դժվարանցանելի ավտոճանապարհներ",
   "Փաշինյանը Լևոն Զուրաբյանից պահանջում է 6 մլն դրամ փոխհատուցում և հրապարակային ներողություն",
-  "Լարսը բաց է"
+  "Լարսը բաց է",
+  "Իրանը հայտարարել է անօդաչու թռչող սարք խոցելու և Քուվեյթում ամերիկյան ռազմաբազային հարվածելու մասին",
+  "Կարեն Գրիգորյանի (50-ի) պաշտոնանկության հարցը դեռ թեժ է ՊՆ-ում․ փոխարինող չեն գտնում․ «Ժողովուրդ»"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,13 +3320,13 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1797916092.1893477,
+ "last_post": 1797916850.4043405,
  "digest_last": {
   "ՀԷՑ": 1797827090.8161767,
   "Վեոլիա Ջուր": 1795366029.3648093
  },
  "top_used": {
-  "2026-12-22": 2
+  "2026-12-22": 3
  },
  "last_sport": 1797912642.968139
 }
