@@ -1,23 +1,5 @@
 {
  "seen": [
-  "168.am:https://168.am/?p=2538380",
-  "1in.am:https://www.1in.am/?p=3791991",
-  "tg:twentyfournews/335597",
-  "News.am:https://news.am/hy/video/1082406",
-  "168.am:https://168.am/?p=2538403",
-  "168.am:https://168.am/?p=2538397",
-  "168.am:https://168.am/?p=2538395",
-  "168.am:https://168.am/?p=2538367",
-  "Armsport.am:https://armsport.am/?p=616673",
-  "tg:twentyfournews/335601",
-  "Armsport.am:https://armsport.am/?p=616681",
-  "Aravot.am:https://www.aravot.am/?p=1601472",
-  "168.am:https://168.am/?p=2538143",
-  "1in.am:https://www.1in.am/?p=3792075",
-  "tg:shamshyan_com/58864",
-  "tg:twentyfournews/335600",
-  "News.am:https://news.am/hy/news/1082396",
-  "1in.am:https://www.1in.am/?p=3792117",
   "News.am:https://news.am/hy/news/1082410",
   "tg:shamshyan_com/58870",
   "News.am:https://news.am/hy/news/1082412",
@@ -2999,11 +2981,27 @@
   "News.am:https://news.am/hy/news/1082986",
   "168.am:https://168.am/?p=2540258",
   "News.am:https://news.am/hy/news/1082989",
-  "Hetq:https://hetq.am/hy/article/186420"
+  "Hetq:https://hetq.am/hy/article/186420",
+  "tg:shamshyan_com/59031",
+  "tg:twentyfournews/336201",
+  "Factor.am:https://factor.am/?p=1093330",
+  "Aravot.am:https://www.aravot.am/?p=1602128",
+  "168.am:https://168.am/?p=2540324",
+  "1in.am:https://www.1in.am/?p=3793112",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261222/pashinjany-khndrel-e-eatmem-harcvov-hanraqvei-zhamkety-erkaradzgel-lukashenkvo-110718225.html",
+  "tg:shamshyan_com/59030",
+  "tg:twentyfournews/336199",
+  "News.am:https://news.am/hy/video/1082993",
+  "168.am:https://168.am/?p=2540322",
+  "1in.am:https://www.1in.am/?p=3793124",
+  "tg:shamshyan_com/59029",
+  "News.am:https://news.am/hy/video/1082985",
+  "168.am:https://168.am/?p=2540308",
+  "168.am:https://168.am/?p=2540328",
+  "Armsport.am:https://armsport.am/?p=616942",
+  "News.am:https://news.am/hy/news/1082990"
  ],
  "titles": [
-  "Հոսանքազրկումների գինը․ հերթական դրվագը՝ անկել է շուրջ 550 լոր",
-  "ԱՄՆ Սենատը խոչընդոտել է Հաշվեքննիչ պալատի ղեկավարի պաշտոնում Թրամփի թեկնածուի նշանակմանը",
   "Բաքվի 390 հազար դոլարը և ամերիկացի կոնգրեսականի ընտանեկան բիզնեսը",
   "Բեյրութում հարյուր հազարավոր մարդիկ մասնակցել են «Հեզբոլլահին» աջակցող հանրահավաքին",
   "Բեյրութում անհայտ անձը կրակ է բացել ցուցարարների ուղղությամբ, ինչի հետևանքով մեկ մարդ զոհվել է, իսկ չորսը՝ վիրավորվել, հայտնում է «Al-Markaziya»-ն։",
@@ -3301,7 +3299,9 @@
   "Մեր երկիրն այսօր զոհ է դարձել պոպուլիզմին. պոպուլիզմին պետք է դեմ հանդիման դուրս գա ճշմարտությունը. Սերժ Սարգսյան",
   "Ռուսաստանը պատրաստ է Հայաստանի հետ երկխոսություն սկսել հայկական գյուղատնտեսական արտադրանքի՝ ռուսական շուկա մուտքի թույլտվության հարցով։ Այս մասին հայտարարել է ՌԴ փոխվարչապետ Ալեքսեյ Օվերչուկը։",
   "Մեծ սկանդալ Արգենտինայում․ Մարադոնայի մահվան գործով մի քանի բժիշկ դատապարտվել է երկարաժամկետ ազատազրկման",
-  "Քաղցրաշենում հայտնաբերվել է կեղծ ալկոհոլային խմիչքների արտադրամաս"
+  "Քաղցրաշենում հայտնաբերվել է կեղծ ալկոհոլային խմիչքների արտադրամաս",
+  "Բավարիան կփորձի խափանել աստղային ֆուտբոլիստի վերադարձը Ռեալ",
+  "Իտալիան Կիևին տրամադրվող 2 միլիարդ եվրոյի օգնության նոր փաթեթում 12 Eurofighter կործանիչ է ներառել"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1797958773.0663912,
+ "last_post": 1797959934.6469336,
  "digest_last": {
   "ՀԷՑ": 1797945962.781585,
   "Վեոլիա Ջուր": 1795366029.3648093
@@ -3328,5 +3328,5 @@
  "top_used": {
   "2026-12-22": 15
  },
- "last_sport": 1797957853.4074066
+ "last_sport": 1797959695.0600967
 }
