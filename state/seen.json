@@ -1,21 +1,5 @@
 {
  "seen": [
-  "168.am:https://168.am/?p=2538224",
-  "News.am:https://news.am/hy/news/1082366",
-  "168.am:https://168.am/?p=2538240",
-  "168.am:https://168.am/?p=2538153",
-  "News.am:https://news.am/hy/news/1082376",
-  "168.am:https://168.am/?p=2538187",
-  "1in.am:https://www.1in.am/?p=3792039",
-  "tg:twentyfournews/335565",
-  "News.am:https://news.am/hy/news/1082362",
-  "1in.am:https://www.1in.am/?p=3792002",
-  "News.am:https://news.am/hy/news/1082374",
-  "1in.am:https://www.1in.am/?p=3792036",
-  "News.am:https://news.am/hy/news/1082373",
-  "tg:shamshyan_com/58854",
-  "tg:twentyfournews/335566",
-  "Factor.am:https://factor.am/?p=1092440",
   "tg:shamshyan_com/58855",
   "tg:twentyfournews/335567",
   "Aravot.am:https://www.aravot.am/?p=1601450",
@@ -2999,10 +2983,25 @@
   "tg:RadarARM/83897",
   "News.am:https://news.am/hy/news/1082950",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261222/em-i-het-hh-merdzecumy-hrahrvel-e-naev-eatm-gvortsynkerneri-hajtararutjunnervov-pashinjan-110708870.html",
-  "168.am:https://168.am/?p=2540159"
+  "168.am:https://168.am/?p=2540159",
+  "tg:twentyfournews/336162",
+  "Hetq:https://hetq.am/hy/article/186416",
+  "168.am:https://168.am/?p=2540226",
+  "1in.am:https://www.1in.am/?p=3793014",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261222/lukashenkvon-patrast-e-nervoghutjun-khndrel-hhi-hascein-hnchecrats-hajtararutjunneri-masin-110711459.html",
+  "tg:twentyfournews/336161",
+  "News.am:https://news.am/hy/video/1082967",
+  "Factor.am:https://factor.am/?p=1093290",
+  "168.am:https://168.am/?p=2540221",
+  "1in.am:https://www.1in.am/?p=3793145",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261222/eatm-erkrneri-pvokhadardz-arevtri-tsavaln-ajs-tari-karvogh-e-gerazancel-100-mlrd-dvolary-tvokaev-110711040.html",
+  "168.am:https://168.am/?p=2540080",
+  "News.am:https://news.am/hy/news/1082954",
+  "Aravot.am:https://www.aravot.am/?p=1602112",
+  "Factor.am:https://factor.am/?p=1093328",
+  "News.am:https://news.am/hy/video/1082964"
  ],
  "titles": [
-  "«Ռիսկ կա, որ ծառայությունների արժեքները կարող են թանկանալ. արդեն նկատելի է, որ տաքսիների քանակը նվազել է. ՀՀ եկող գազի պաշարների մոտ 86 տոկոսը ռուսական է». Գագիկ Մակարյան",
   "⚽ Valencia CF 0–2 RCD Espanyol de Barcelona",
   "ՊԵԿ-ը պահանջեց Դումանյանին սնանկ ճանաչել․ 2 ամիս անց նա ԱՄՆ-ում միլիոնանոց առանձնատուն գնեց",
   "Բանկային ավանդները հասել են 8.6 տրլն դրամի. ովքեր են ավանդատուները",
@@ -3301,7 +3300,8 @@
   "Գերմանիայում Լատվիայի երկու քաղաքացի է ձերբակալվել պաշտպանական ձեռնարկության հրկիզում նախապատրաստելու կասկածանքով",
   "Ծաղկաձորի նախկին համայնքապետը մեղադրվում է համայնքին 208 մլն դրամի վնաս պատճառելու և փողերի լվացման մեջ",
   "Սենատի դեմոկրատներն արգելափակել են 1,15 տրիլիոն դոլար հատկացնելու Ազգային պաշտպանության մասին օրինագիծը՝ պահանջելով դրանում ներառել Իրանի դեմ նախագահ Թրամփի ռազմական լիազորությունները սահմանափակող դրույթ",
-  "Պակիստանն ու Օմանը հայտարարել են, որ կշարունակեն նպաստել Իրանի դեմ ԱՄՆ-ի և Իսրայելի պատերազմի խաղաղ կարգավորմանը"
+  "Պակիստանն ու Օմանը հայտարարել են, որ կշարունակեն նպաստել Իրանի դեմ ԱՄՆ-ի և Իսրայելի պատերազմի խաղաղ կարգավորմանը",
+  "Հայ-ամերիկյան նախաձեռնությունը գլոբալ մասշտաբ է ստանում․ Փաշինյանը՝ ԵՏԲԽ գագաթնաժողովում TRIPP-ի մասին"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1797948716.1062315,
+ "last_post": 1797949616.0256526,
  "digest_last": {
   "ՀԷՑ": 1797945962.781585,
   "Վեոլիա Ջուր": 1795366029.3648093
