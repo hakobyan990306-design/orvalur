@@ -1,19 +1,5 @@
 {
  "seen": [
-  "News.am:https://news.am/hy/news/1082441",
-  "Factor.am:https://factor.am/?p=1092483",
-  "168.am:https://168.am/?p=2538515",
-  "1in.am:https://www.1in.am/?p=3792210",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261220/makrvoni-anvtangutjan-tsarajutjan-meqenan-mahacu-vraerti-e-entarkel-mi-tghamardu-zlm-110631405.html",
-  "168.am:https://168.am/?p=2538512",
-  "tg:twentyfournews/335648",
-  "tg:twentyfournews/335645",
-  "Armsport.am:https://armsport.am/?p=616740",
-  "Hetq:https://hetq.am/hy/article/186366",
-  "tg:twentyfournews/335649",
-  "tg:twentyfournews/335652",
-  "tg:RadarARM/83807",
-  "News.am:https://news.am/hy/video/1082455",
   "Hetq:https://hetq.am/hy/article/186423",
   "168.am:https://168.am/?p=2538520",
   "1in.am:https://www.1in.am/?p=3792216",
@@ -2999,10 +2985,23 @@
   "168.am:https://168.am/?p=2540397",
   "News.am:https://news.am/hy/news/1083046",
   "168.am:https://168.am/?p=2540392",
-  "1in.am:https://www.1in.am/?p=3793261"
+  "1in.am:https://www.1in.am/?p=3793261",
+  "tg:twentyfournews/336251",
+  "Aravot.am:https://www.aravot.am/?p=1602168",
+  "168.am:https://168.am/?p=2540406",
+  "1in.am:https://www.1in.am/?p=3793267",
+  "tg:twentyfournews/336250",
+  "Factor.am:https://factor.am/?p=1093416",
+  "Aravot.am:https://www.aravot.am/?p=1602161",
+  "168.am:https://168.am/?p=2540428",
+  "1in.am:https://www.1in.am/?p=3793205",
+  "tg:twentyfournews/336249",
+  "168.am:https://168.am/?p=2540419",
+  "Armsport.am:https://armsport.am/?p=616951",
+  "tg:RadarARM/83915",
+  "Factor.am:https://factor.am/?p=1093418"
  ],
  "titles": [
-  "⚽ Rayo Vallecano de Madrid 3–2 Málaga CF",
   "Հնդկաստանում կահույքի պահեստում բռնկված հրդեհի հետևանքով 9 մարդ է մահացել",
   "ՆԱՏՕ-ն չի տեսնում նշաններ, որ Ռուսաստանն անհապաղ հարձակման է պատրաստվում",
   "Թրամփը խոստացել է գաղտնազերծել ընտրակեղծիքների մասին զեկույցը",
@@ -3301,7 +3300,8 @@
   "«Ժողովուրդ». Քաղաքապետարանը երևանցիներից ավելի շատ գումար կհավաքի, որ աշխատավարձ բարձրացնի. հավելյալ 4,9 մլրդ դրամ",
   "Ռուսական զորքերը զանգվածային հարված են հասցրել Ուկրաինայի ՌԱՀ-ի ձեռնարկություններին. ՌԴ ՊՆ",
   "ԱՄՆ-ն Իրանի դեմ անհապաղ գործողությունների ծրագրեր չունի, հայտարարել է Դոնալդ Թրամփը։",
-  "Կաջակցեմ, եթե Իսրայելը որոշի վերջ տալ «Համասին». Թրամփ"
+  "Կաջակցեմ, եթե Իսրայելը որոշի վերջ տալ «Համասին». Թրամփ",
+  "Ֆլիկը տրանսֆերային խնդրանքով դիմել է Բարսելոնայի ղեկավարությանը"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3325,13 +3325,13 @@
    "since": 1797999064.592154
   }
  },
- "last_post": 1798005486.0478494,
+ "last_post": 1798006404.0080588,
  "digest_last": {
   "ՀԷՑ": 1797945962.781585,
   "Վեոլիա Ջուր": 1795366029.3648093
  },
  "top_used": {
-  "2026-12-23": 5
+  "2026-12-23": 6
  },
- "last_sport": 1798002023.0839643
+ "last_sport": 1798006404.0080636
 }
