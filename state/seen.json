@@ -1,23 +1,5 @@
 {
  "seen": [
-  "168.am:https://168.am/?p=2538545",
-  "1in.am:https://www.1in.am/?p=3792207",
-  "tg:twentyfournews/335667",
-  "News.am:https://news.am/hy/news/1082454",
-  "168.am:https://168.am/?p=2538093",
-  "tg:twentyfournews/335668",
-  "tg:twentyfournews/335670",
-  "News.am:https://news.am/hy/news/1082457",
-  "Aravot.am:https://www.aravot.am/?p=1601520",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261220/evrvopakan-erkrnery-sahmanapakel-en-kievi-veraberjal-tvjalneri-pvokhancumy-amnin-wsj-110633596.html",
-  "Factor.am:https://factor.am/?p=1092495",
-  "168.am:https://168.am/?p=2538554",
-  "tg:twentyfournews/335669",
-  "tg:shamshyan_com/58908",
-  "tg:twentyfournews/335672",
-  "Aravot.am:https://www.aravot.am/?p=1601521",
-  "168.am:https://168.am/?p=2538552",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261220/7-tarekanic-bardzr-erekhaneri-hamar-qarsity-partadir-che-hh-ngn-110633727.html",
   "168.am:https://168.am/?p=2538550",
   "1in.am:https://www.1in.am/?p=3792258",
   "tg:shamshyan_com/58906",
@@ -2999,11 +2981,27 @@
   "Factor.am:https://factor.am/?p=1093438",
   "tg:twentyfournews/336272",
   "tg:twentyfournews/336274",
-  "News.am:https://news.am/hy/news/1083065"
+  "News.am:https://news.am/hy/news/1083065",
+  "tg:shamshyan_com/59046",
+  "tg:twentyfournews/336277",
+  "Factor.am:https://factor.am/?p=1093446",
+  "Aravot.am:https://www.aravot.am/?p=1602184",
+  "168.am:https://168.am/?p=2540463",
+  "1in.am:https://www.1in.am/?p=3793282",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/erevani-qaghaqapetarani-ashkhatakicnery-havelavtsharner-kstanan-avinjan-110731064.html",
+  "tg:twentyfournews/336276",
+  "News.am:https://news.am/hy/news/1083071",
+  "Aravot.am:https://www.aravot.am/?p=1602182",
+  "168.am:https://168.am/?p=2540459",
+  "tg:twentyfournews/336275",
+  "News.am:https://news.am/hy/video/1083066",
+  "168.am:https://168.am/?p=2540456",
+  "tg:RadarARM/83924",
+  "News.am:https://news.am/hy/news/1083067",
+  "News.am:https://news.am/hy/news/1083068",
+  "168.am:https://168.am/?p=2540426"
  ],
  "titles": [
-  "🎥 Թիկնիզյանը գոլային փոխանցում է կատարել․ Օլիմպիակոսը ջախջախել է մրցակցին",
-  "Խորխոռունու սպանության մեղադրյալներից Նարիմանյանն ազատության մեջ է և պատրաստվում է ՀՀ գալ",
   "Մահացել է Հունաստանի արտաքին գործերի փոխնախարար Յանիս Լովերդոսը",
   "«Հնարավորություն ունեցա կարճ հանդիպել նախագահի հետ, կրիտիկական վիճակը չի մեղմվել»․ Մեսրոպ Մանուկյանը՝ Ռոբերտ Քոչարյանի հետ հանդիպումից հետո",
   "Իրանի և Ադրբեջանի նախագահները պայմանավորվել են հակազդել տարածաշրջանային կայունությանը սպառնացող սադրանքներին",
@@ -3301,7 +3299,9 @@
   "Կիվուն բացատրել է Ինտերի պարտությունը Իտալիայի Սուպերգավաթի եզրափակիչում",
   "Չինաստանում 3 մարդ ուղտերի MERS վիրուսով է վարակվել, մեկը մահացել է․ վարակի տարածման մեխանիզմը դեռ պարզ չէ",
   "Ամերիկյան կործանիչը հարվածել է Իրանի ծովային շրջափակումը խախտած նավին",
-  "Թրամփը մոտ ժամանակներս Կուբայում ռազմական գործողություն իրականացնելու անհրաժեշտություն չի տեսնում"
+  "Թրամփը մոտ ժամանակներս Կուբայում ռազմական գործողություն իրականացնելու անհրաժեշտություն չի տեսնում",
+  "Ադրբեջանի բանտային հիվանդանոցում մահացել է Meydan TV-ի գործով անցնող ընդդիմադիր լրագրող Նաթիգ Ջավադլին",
+  "Նավթի գներն աճել են"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,17 +3319,8 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/erevani-qaghaqapetarani-ashkhatakicnery-havelavtsharner-kstanan-avinjan-110731064.html": {
-   "score": 5,
-   "since": 1798010044.8552032
-  },
-  "News.am:https://news.am/hy/news/1083068": {
-   "score": 5,
-   "since": 1798010044.8552032
-  }
- },
- "last_post": 1798010715.8837328,
+ "pending": {},
+ "last_post": 1798011182.719296,
  "digest_last": {
   "ՀԷՑ": 1797945962.781585,
   "Վեոլիա Ջուր": 1795366029.3648093
