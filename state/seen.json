@@ -1,24 +1,5 @@
 {
  "seen": [
-  "Aravot.am:https://www.aravot.am/?p=1601609",
-  "168.am:https://168.am/?p=2538754",
-  "tg:twentyfournews/335751",
-  "Armsport.am:https://armsport.am/?p=616782",
-  "News.am:https://news.am/hy/news/1082524",
-  "Hetq:https://hetq.am/hy/article/186379",
-  "Aravot.am:https://www.aravot.am/?p=1601611",
-  "168.am:https://168.am/?p=2538761",
-  "1in.am:https://www.1in.am/?p=3792384",
-  "tg:twentyfournews/335750",
-  "1in.am:https://www.1in.am/?p=3792400",
-  "168.am:https://168.am/?p=2538756",
-  "1in.am:https://www.1in.am/?p=3792397",
-  "168.am:https://168.am/?p=2538758",
-  "Armsport.am:https://armsport.am/?p=616775",
-  "tg:twentyfournews/335752",
-  "News.am:https://news.am/hy/news/1082542",
-  "News.am:https://news.am/hy/news/1082541",
-  "News.am:https://news.am/hy/news/1082550",
   "News.am:https://news.am/hy/news/1082536",
   "News.am:https://news.am/hy/video/1082549",
   "News.am:https://news.am/hy/video/1082548",
@@ -2999,11 +2980,28 @@
   "Aravot.am:https://www.aravot.am/?p=1602282",
   "Hetq:https://hetq.am/hy/article/186430",
   "1in.am:https://www.1in.am/?p=3793444",
-  "Factor.am:https://factor.am/?p=1093607"
+  "Factor.am:https://factor.am/?p=1093607",
+  "tg:shamshyan_com/59068",
+  "tg:twentyfournews/336353",
+  "tg:RadarARM/83936",
+  "tg:factoram/76426",
+  "News.am:https://news.am/hy/video/1083157",
+  "Factor.am:https://factor.am/?p=1093571",
+  "Aravot.am:https://www.aravot.am/?p=1602290",
+  "168.am:https://168.am/?p=2540715",
+  "1in.am:https://www.1in.am/?p=3793453",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/nikvol-pashinjani-glkhavvorutjamb-akh-nist-e-anckacvel-110744462.html",
+  "tg:twentyfournews/336352",
+  "tg:factoram/76425",
+  "News.am:https://news.am/hy/news/1083158",
+  "Aravot.am:https://www.aravot.am/?p=1602288",
+  "News.am:https://news.am/hy/video/1083156",
+  "Aravot.am:https://www.aravot.am/?p=1602286",
+  "News.am:https://news.am/hy/news/1083155",
+  "Factor.am:https://factor.am/?p=1093524",
+  "1in.am:https://www.1in.am/?p=3793472"
  ],
  "titles": [
-  "Իրանը պատրաստ է ընդլայնել ռազմական գործողությունների աշխարհագրությունը ԱՄՆ-ի հետ պատերազմի վերսկսման դեպքում",
-  "Ճնշումներ են գործադրվել ակումբների վրա, որ պետք է ընտրությունը կատարվի իրենց ուղղորդած մարդու օգտին․ Գևորգ Ղազարյան",
   "Ռոբերտ Քոչարյանի գործն ավելացվել է քաղաքական հետապնդումների ռեգիստրում. ՔԻՀԿ",
   "Ֆրանսիայի արտգործնախարարն այցելել է Գազա և հայտարարել, որ անկլավի շրջափակումը վերացվել է",
   "Ֆրանսիական բանկի վրա կիբեռհարձակման հետևանքով 220 միլիոն եվրո է գողացվել",
@@ -3301,7 +3299,9 @@
   "Օդում փոշու պարունակությունը Վանաձորում, Հրազդանում, Գյումրիում և Արարատում գերազանցել է սահմանային թույլատրելի կոնցենտրացիան",
   "Հոսանքազրկումներ՝ Երևանում և մարզերում",
   "Սամարայի բանկի անհետացած միլիարդներն ու 2 հայ գործարարների դատավճիռները",
-  "Երևանը 259 նոր ավտոբուս կգնի․ դրանք քաղաքի մուտքերից ուղևորներին կհասցնեն կենտրոն և մետրոյի կայարաններ"
+  "Երևանը 259 նոր ավտոբուս կգնի․ դրանք քաղաքի մուտքերից ուղևորներին կհասցնեն կենտրոն և մետրոյի կայարաններ",
+  "Զելենսկին հայտնել է Սուրբ Ծննդյան առիթով հրադադարից առաջ ՌԴ-ի զանգվածային հարձակման ընթացքում կիրառված հրթիռների քանակը",
+  "Գագիկ Ծառուկյանի լիազորությունները ժամանակավորապես փոխանցվել են ՀԱՕԿ փոխնախագահին"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,17 +3319,8 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {
-  "1in.am:https://www.1in.am/?p=3793472": {
-   "score": 5,
-   "since": 1798029225.13467
-  },
-  "Factor.am:https://factor.am/?p=1093524": {
-   "score": 5,
-   "since": 1798029225.13467
-  }
- },
- "last_post": 1798029739.0226705,
+ "pending": {},
+ "last_post": 1798030286.727184,
  "digest_last": {
   "ՀԷՑ": 1797945962.781585,
   "Վեոլիա Ջուր": 1795366029.3648093
