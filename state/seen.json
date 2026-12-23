@@ -1,17 +1,5 @@
 {
  "seen": [
-  "1in.am:https://www.1in.am/?p=3792504",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261221/levvon-qvocharjany-parzabanel-e-hvory-hivandasenjak-teghapvokhelu-masin-teghekutjuny-110655870.html",
-  "tg:twentyfournews/335817",
-  "tg:RadarARM/83837",
-  "News.am:https://news.am/hy/news/1082597",
-  "Aravot.am:https://www.aravot.am/?p=1601641",
-  "168.am:https://168.am/?p=2538927",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261221/levvon-qvocharjany-parzabanel-e-hvor-hivandasenjak-teghapvokhvelu-masin-teghekutjuny-110655750.html",
-  "168.am:https://168.am/?p=2538921",
-  "tg:twentyfournews/335815",
-  "168.am:https://168.am/?p=2538918",
-  "tg:twentyfournews/335814",
   "168.am:https://168.am/?p=2538916",
   "tg:twentyfournews/335813",
   "168.am:https://168.am/?p=2538862",
@@ -2999,10 +2987,21 @@
   "1in.am:https://www.1in.am/?p=3793520",
   "Armsport.am:https://armsport.am/?p=616984",
   "1in.am:https://www.1in.am/?p=3793484",
-  "News.am:https://news.am/hy/news/1083195"
+  "News.am:https://news.am/hy/news/1083195",
+  "tg:shamshyan_com/59083",
+  "tg:twentyfournews/336398",
+  "News.am:https://news.am/hy/news/1083202",
+  "Hetq:https://hetq.am/hy/article/186437",
+  "Factor.am:https://factor.am/?p=1093687",
+  "Aravot.am:https://www.aravot.am/?p=1602342",
+  "168.am:https://168.am/?p=2540887",
+  "1in.am:https://www.1in.am/?p=3793529",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/spacex-y-hajtnum-e-ukrainajum-starlink-i-lajnatsaval-anorinakan-ogtagvortsman-masin-110758400.html",
+  "168.am:https://168.am/?p=2540774",
+  "1in.am:https://www.1in.am/?p=3793321",
+  "Armsport.am:https://armsport.am/?p=617013"
  ],
  "titles": [
-  "Վրաերթ՝ Լոռու մարզում․ Վանաձորում 66-ամյա վարորդը «ՎԱԶ 2121»-ով վրաերթի է ենթարկել փողոցի չթույլատրելի հատվածով հատող 17-ամյա հետիոտնի․ վերջինը տեղափոխվել է հիվանդանոց․ ՖՈՏՈՌԵՊՈՐՏԱԺ, ՏԵՍԱՆՅՈւԹ",
   "Զելենսկին հանձնարարել է նոր հեռահար հարվածներ հասցնել Ռուսաստանին",
   "Հայկական կողմը կողջունի «Աջափնյակ» մետրոյի կայարանի կառուցման մրցույթին ռուսական ընկերությունների մասնակցությունը",
   "Օտարերկրացիների կատարած ճանապարհային խախտումների համար կարող են պատասխանատվության ենթարկվել մեքենաների սեփականատերերը․ ՆԳՆ",
@@ -3301,7 +3300,8 @@
   "Գավաթակիրների գավաթի վերադա՞րձ, թե՞ անհեթեթություն․ ՈՒԵՖԱ-ն պատասխանել է ֆրանսիական մամուլին",
   "Իսրայելը ԱԹՍ-ներով հարված է հասցրել Լիբանանին",
   "Marca. Իսպանիայի հավաքականի պաշտպանը կարող է տեղափոխվել Ինտեր",
-  "Չինաստանում MERS-CoV-ով վարակման 3 դեպք է հաստատվել. կա մահ"
+  "Չինաստանում MERS-CoV-ով վարակման 3 դեպք է հաստատվել. կա մահ",
+  "Էնրիկեն բացատրել է ՊՍԺ-ի դիրքորոշումը Դուեի և Կվարացխելիայի բացակայության ֆոնին"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798047922.5331123,
+ "last_post": 1798048439.0623975,
  "digest_last": {
   "ՀԷՑ": 1798032018.0427835,
   "Վեոլիա Ջուր": 1795366029.3648093
@@ -3328,5 +3328,5 @@
  "top_used": {
   "2026-12-23": 15
  },
- "last_sport": 1798047751.9860306
+ "last_sport": 1798048439.0624022
 }
