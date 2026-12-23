@@ -1,16 +1,5 @@
 {
  "seen": [
-  "Aravot.am:https://www.aravot.am/?p=1601592",
-  "1in.am:https://www.1in.am/?p=3792387",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261220/iravitshaky-durs-e-ekel-mardkajin-nvormeri-shrjanakic-uzhegh-hajastany-qvocharjani-masin-110642954.html",
-  "tg:twentyfournews/335734",
-  "Aravot.am:https://www.aravot.am/?p=1601590",
-  "tg:twentyfournews/335733",
-  "168.am:https://168.am/?p=2538659",
-  "tg:twentyfournews/335728",
-  "168.am:https://168.am/?p=2538709",
-  "tg:twentyfournews/335727",
-  "168.am:https://168.am/?p=2538707",
   "tg:twentyfournews/335726",
   "tg:fastsport_am/2255",
   "tg:shamshyan_com/58934",
@@ -2999,11 +2988,20 @@
   "Hetq:https://hetq.am/hy/article/186431",
   "1in.am:https://www.1in.am/?p=3793382",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/chinastani-ishkhanutjuny-karvogh-e-khist-sahmanapakel-hazvagjut-metaghneri-artahanumy-zlm-110741139.html",
-  "News.am:https://news.am/hy/news/1083142"
+  "News.am:https://news.am/hy/news/1083142",
+  "tg:twentyfournews/336339",
+  "News.am:https://news.am/hy/video/1083146",
+  "Factor.am:https://factor.am/?p=1093578",
+  "1in.am:https://www.1in.am/?p=3793415",
+  "tg:twentyfournews/336338",
+  "Factor.am:https://factor.am/?p=1093537",
+  "tg:twentyfournews/336337",
+  "News.am:https://news.am/hy/news/1083139",
+  "168.am:https://168.am/?p=2540598",
+  "tg:shamshyan_com/59061",
+  "News.am:https://news.am/hy/news/1083145"
  ],
  "titles": [
-  "27-ամյա երիտասարդի մոտ թմրшմիջոցի 12 փաթեթ են հայտնաբերել (վիդեո)",
-  "Ավելի լավ է՝ նոր ակումբ գտնես․ Էնրիկեն հստակ ուղերձ է հղել ՊՍԺ-ի ֆուտբոլիստին",
   "Քոչարյանին կրիտիկական վիճակում են հասցրել հիվանդանոց, նա հիմա ինտենսիվ թերապիայում է. Գալստյան",
   "Զալուժնին հրաժարականի դիմում է ներկայացրել․ Ուկրաինայի արտգործնախարար",
   "ԱՄՆ ռազմածովային ուժերը 174 առևտրային նավ են կալանել Իրանի շրջափակման վերսկսումից ի վեր",
@@ -3301,7 +3299,9 @@
   "🟢⏳ Կոնֆերենցիաների լիգայի Լիգայի փուլը մոտեցել է ավարտին.",
   "Ռոբերտ Քոչարյանը տեղափոխվել է «Էրեբունի» ԲԿ",
   "Չինաստանի իշխանությունը կարող է խիստ սահմանափակել հազվագյուտ մետաղների արտահանումը. ԶԼՄ",
-  "Գլխավոր դատախազը բավարարել է միջնորդությունը. մեղադրվող անձը հանձնվել է Գերմանիայի իրավասու մարմիններին"
+  "Գլխավոր դատախազը բավարարել է միջնորդությունը. մեղադրվող անձը հանձնվել է Գերմանիայի իրավասու մարմիններին",
+  "Կասեցվել է Երևանում գործող հացաբուլկեղենի արտադրամասի արտադրական գործունեությունը",
+  "Հանցավոր խմբի կողմից 700 հազար դոլար հափշտակելու և փողերի լվացման գործով քրեական վարույթի նախաքննությունն ավարտվել է"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798026113.7103672,
+ "last_post": 1798026701.266794,
  "digest_last": {
   "ՀԷՑ": 1797945962.781585,
   "Վեոլիա Ջուր": 1795366029.3648093
