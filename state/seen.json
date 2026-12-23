@@ -1,21 +1,5 @@
 {
  "seen": [
-  "1in.am:https://www.1in.am/?p=3791998",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261221/hajkakan-startapy-hajeren-dzajnajin-hrahangnervov-ashkhatvogh-khelaci-tun-e-steghtsel-110573825.html",
-  "tg:twentyfournews/335771",
-  "News.am:https://news.am/hy/news/1082565",
-  "tg:shamshyan_com/58938",
-  "tg:twentyfournews/335777",
-  "tg:RadarARM/83823",
-  "Aravot.am:https://www.aravot.am/?p=1601550",
-  "168.am:https://168.am/?p=2538851",
-  "1in.am:https://www.1in.am/?p=3792439",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261221/erevani-gisherajin-akumbneric-mekum-eritasard-aghjka-di-e-hajtnabervel-110651228.html",
-  "tg:shamshyan_com/58937",
-  "1in.am:https://www.1in.am/?p=3792436",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261221/amn-um-nvojemberin-kajacats-mijankjal-yntrutjunneri-ardjunqnery-keghtsvats-en-tramp-110651113.html",
-  "tg:twentyfournews/335775",
-  "tg:twentyfournews/335776",
   "tg:twentyfournews/335773",
   "News.am:https://news.am/hy/news/1082563",
   "tg:shamshyan_com/58939",
@@ -2999,10 +2983,25 @@
   "Armsport.am:https://armsport.am/?p=616979",
   "News.am:https://news.am/hy/news/1083174",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/qevosajani-anvan-mrcanaky-kstana-restvorani-hrdehi-zhamanak-mardkanc-prkats-animatvory-110749591.html",
-  "1in.am:https://www.1in.am/?p=3793478"
+  "1in.am:https://www.1in.am/?p=3793478",
+  "tg:shamshyan_com/59073",
+  "tg:twentyfournews/336372",
+  "News.am:https://news.am/hy/news/1083188",
+  "Factor.am:https://factor.am/?p=1093656",
+  "Aravot.am:https://www.aravot.am/?p=1602319",
+  "168.am:https://168.am/?p=2540810",
+  "1in.am:https://www.1in.am/?p=3793490",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/datakhazy-pahanjum-e-evs-3-amsvov-erkaracnel-rvobert-ev-sedrak-qvocharjanneri-kalanqi-zhamkety-110750435.html",
+  "tg:shamshyan_com/59072",
+  "tg:twentyfournews/336371",
+  "News.am:https://news.am/hy/news/1083172",
+  "168.am:https://168.am/?p=2540812",
+  "News.am:https://news.am/hy/news/1083187",
+  "168.am:https://168.am/?p=2540808",
+  "tg:twentyfournews/336369",
+  "tg:twentyfournews/336370"
  ],
  "titles": [
-  "⚽ Arsenal FC 3–2 Manchester United FC",
   "Թուրքիայի դատախազությունը նոր հետաքննություն է սկսել Հրանտ Դինքի սպանության գործով",
   "Հայաստանի երկրորդ դեսպանությունը Վաշինգտոնում",
   "Վերին Լարսում հայկական բեռնատարների վարորդներին ստիպել են դատարկել հեղուկ գազը",
@@ -3301,7 +3300,8 @@
   "Բելինգեմն անվանել է այս պահին իր ամենասիրելի ֆուտբոլիստին․ նա Ռեալից չէ",
   "Հունաստանում Predator լրտեսական ծրագրի գործով երկրի վարչապետի եղբորորդուն ձերբակալելու հրաման է տրվել",
   "Քեոսայանի անվան մրցանակը կստանա ռեստորանի հրդեհի ժամանակ մարդկանց փրկած անիմատորը",
-  "«Հեզբոլլահի» կողմնակիցները փակել են Բեյրութի ճանապարհները և բախվել բանակի հետ"
+  "«Հեզբոլլահի» կողմնակիցները փակել են Բեյրութի ճանապարհները և բախվել բանակի հետ",
+  "Զելենսկին հայտնել է Ուկրաինայի ուղղությամբ Ռուսաստանի զանգվածային հարվածների մասին. կան զոհեր"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,13 +3319,8 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {
-  "tg:twentyfournews/336369": {
-   "score": 5,
-   "since": 1798035628.7408772
-  }
- },
- "last_post": 1798036202.6166162,
+ "pending": {},
+ "last_post": 1798036559.2583787,
  "digest_last": {
   "ՀԷՑ": 1798032018.0427835,
   "Վեոլիա Ջուր": 1795366029.3648093
