@@ -1,22 +1,5 @@
 {
  "seen": [
-  "News.am:https://news.am/hy/news/1082527",
-  "tg:fastsportstv/27295",
-  "168.am:https://168.am/?p=2538672",
-  "News.am:https://news.am/hy/news/1082509",
-  "tg:twentyfournews/335725",
-  "tg:RadarARM/83819",
-  "tg:factoram/76361",
-  "News.am:https://news.am/hy/news/1082528",
-  "Hetq:https://hetq.am/hy/article/186431",
-  "Aravot.am:https://www.aravot.am/?p=1601589",
-  "168.am:https://168.am/?p=2538702",
-  "tg:twentyfournews/335724",
-  "tg:factoram/76360",
-  "News.am:https://news.am/hy/news/1082510",
-  "Hetq:https://hetq.am/hy/article/186432",
-  "tg:fastsport_am/2254",
-  "tg:twentyfournews/335723",
   "tg:fastsport_am/2253",
   "tg:fastsport_am/2256",
   "1in.am:https://www.1in.am/?p=3792381",
@@ -2999,10 +2982,26 @@
   "tg:twentyfournews/336330",
   "tg:factoram/76422",
   "tg:twentyfournews/336329",
-  "News.am:https://news.am/hy/news/1083134"
+  "News.am:https://news.am/hy/news/1083134",
+  "tg:twentyfournews/336333",
+  "tg:factoram/76423",
+  "Armsport.am:https://armsport.am/?p=616996",
+  "Factor.am:https://factor.am/?p=1093561",
+  "Aravot.am:https://www.aravot.am/?p=1602262",
+  "168.am:https://168.am/?p=2540538",
+  "1in.am:https://www.1in.am/?p=3793324",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/sedraky-lsel-e-dzajnery-bajc-chi-karvoghacel-ognel-hvory-patmum-e-rvobert-qvocharjani-harsy-110739101.html",
+  "tg:twentyfournews/336332",
+  "Factor.am:https://factor.am/?p=1093556",
+  "Aravot.am:https://www.aravot.am/?p=1602261",
+  "168.am:https://168.am/?p=2540688",
+  "tg:twentyfournews/336331",
+  "Factor.am:https://factor.am/?p=1093516",
+  "Aravot.am:https://www.aravot.am/?p=1602260",
+  "168.am:https://168.am/?p=2540508",
+  "tg:RadarARM/83934"
  ],
  "titles": [
-  "Եվրոպացի քննիչները կմեկնեն Սերբիա՝ աջակցելու զինամթերքի գործարանում պայթյունի պատճառի հետաքննությանը",
   "Գյումրու նախկին քաղաքապետի և 2 նախկին աշխատակցի նկատմամբ քրեական հետապնդում է հարուցվել",
   "Մահացել է The Four Seasons խմբի վոկալիստ Ֆրենկի Վալլին",
   "Ընդդիմությանն արածն այս պահին կարևոր չէ, հիմա մենք հանրային քննարկման ենք դրել սահմանադրությունը",
@@ -3301,7 +3300,8 @@
   "Հայաստանից ցորենի արտահանման արգելքը կերկարաձգվի",
   "Սեյրան Օհանյանի նկատմամբ ևս մեկ քրեական հետապնդում է հարուցվել՝ զինծառայողի բնակարանային արտոնության գործով",
   "Արայիկ Հարությունյանի թեկնածությունն առաջադրվել է ՀԱՕԿ նախագահի պաշտոնում",
-  "Պակիստանի բանակը հարվածել է Աֆղանստանում զինված խմբավորումների ճամբարներին. 19 մարդ է զոհվել"
+  "Պակիստանի բանակը հարվածել է Աֆղանստանում զինված խմբավորումների ճամբարներին. 19 մարդ է զոհվել",
+  "🟨 Արցախի պողոտայում հայտնաբերված վիրավոր արագիլի ձախ թևում փամփուշտի պարկուճ է հայտնաբերվել։ Թռչնի վիճակը բավարար է։"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798024323.0682395,
+ "last_post": 1798024665.477912,
  "digest_last": {
   "ՀԷՑ": 1797945962.781585,
   "Վեոլիա Ջուր": 1795366029.3648093
