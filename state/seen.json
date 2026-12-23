@@ -1,20 +1,5 @@
 {
  "seen": [
-  "News.am:https://news.am/hy/news/1082554",
-  "tg:twentyfournews/335766",
-  "News.am:https://news.am/hy/news/1082553",
-  "Hetq:https://hetq.am/hy/article/186381",
-  "tg:twentyfournews/335768",
-  "Armsport.am:https://armsport.am/?p=616190",
-  "tg:twentyfournews/335767",
-  "News.am:https://news.am/hy/news/1082552",
-  "News.am:https://news.am/hy/news/1082555",
-  "tg:twentyfournews/335770",
-  "Armsport.am:https://armsport.am/?p=616772",
-  "tg:twentyfournews/335769",
-  "tg:twentyfournews/335772",
-  "tg:RadarARM/83822",
-  "News.am:https://news.am/hy/news/1082561",
   "1in.am:https://www.1in.am/?p=3791998",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261221/hajkakan-startapy-hajeren-dzajnajin-hrahangnervov-ashkhatvogh-khelaci-tun-e-steghtsel-110573825.html",
   "tg:twentyfournews/335771",
@@ -2999,13 +2984,24 @@
   "News.am:https://news.am/hy/news/1083184",
   "News.am:https://news.am/hy/news/1083183",
   "News.am:https://news.am/hy/news/1083171",
-  "168.am:https://168.am/?p=2540728"
+  "168.am:https://168.am/?p=2540728",
+  "tg:shamshyan_com/59071",
+  "tg:RadarARM/83938",
+  "Hetq:https://hetq.am/hy/article/186516",
+  "Factor.am:https://factor.am/?p=1093649",
+  "Aravot.am:https://www.aravot.am/?p=1602318",
+  "168.am:https://168.am/?p=2540796",
+  "1in.am:https://www.1in.am/?p=3793441",
+  "tg:twentyfournews/336368",
+  "News.am:https://news.am/hy/news/1083186",
+  "Factor.am:https://factor.am/?p=1093641",
+  "tg:twentyfournews/336367",
+  "Armsport.am:https://armsport.am/?p=616979",
+  "News.am:https://news.am/hy/news/1083174",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/qevosajani-anvan-mrcanaky-kstana-restvorani-hrdehi-zhamanak-mardkanc-prkats-animatvory-110749591.html",
+  "1in.am:https://www.1in.am/?p=3793478"
  ],
  "titles": [
-  "⚽ RC Deportivo La Coruña 0–3 Real Madrid CF",
-  "Ճապոնիան հաստատել է 410 մլրդ դոլարի պաշտպանության ծրագիրը",
-  "Հայաստանում շուրջ 30 հազար մարդ կորցրել է իր աշխատանքը. Հայկ Ֆարմանյան",
-  "Իսրայելի պաշտպանության նախարարը հանձնարարել է աշխատանքներ սկսել Գազայի վերակառուցման գործընթացի ուղղությամբ",
   "⚽ Arsenal FC 3–2 Manchester United FC",
   "Թուրքիայի դատախազությունը նոր հետաքննություն է սկսել Հրանտ Դինքի սպանության գործով",
   "Հայաստանի երկրորդ դեսպանությունը Վաշինգտոնում",
@@ -3301,7 +3297,11 @@
   "Դատարանը մերժել է Քոչարյանի գործով դատախազին ներկայացված բացարկը",
   "Գազայի Խաղաղության խորհուրդը հայտարարել է ՀԱՄԱՍ շարժման զինյալների լիակատար զինաթափման անհրաժեշտության մասին",
   "Իսրայելում ձերբակալել են վարչապետ Այզենկոտին սպանելու սպառնալիք հնչեցրած տղամարդուն",
-  "Մեծ քսանյակի գագաթնաժողով. Ամերիկայի Միացյալ Նահանգները Կենտրոնական Ասիան միացնում է «Թրամփի երթուղուն»"
+  "Մեծ քսանյակի գագաթնաժողով. Ամերիկայի Միացյալ Նահանգները Կենտրոնական Ասիան միացնում է «Թրամփի երթուղուն»",
+  "Բելինգեմն անվանել է այս պահին իր ամենասիրելի ֆուտբոլիստին․ նա Ռեալից չէ",
+  "Հունաստանում Predator լրտեսական ծրագրի գործով երկրի վարչապետի եղբորորդուն ձերբակալելու հրաման է տրվել",
+  "Քեոսայանի անվան մրցանակը կստանա ռեստորանի հրդեհի ժամանակ մարդկանց փրկած անիմատորը",
+  "«Հեզբոլլահի» կողմնակիցները փակել են Բեյրութի ճանապարհները և բախվել բանակի հետ"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,8 +3319,13 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {},
- "last_post": 1798034871.4515026,
+ "pending": {
+  "tg:twentyfournews/336369": {
+   "score": 5,
+   "since": 1798035628.7408772
+  }
+ },
+ "last_post": 1798036202.6166162,
  "digest_last": {
   "ՀԷՑ": 1798032018.0427835,
   "Վեոլիա Ջուր": 1795366029.3648093
@@ -3328,5 +3333,5 @@
  "top_used": {
   "2026-12-23": 15
  },
- "last_sport": 1798028321.212457
+ "last_sport": 1798035636.0418906
 }
