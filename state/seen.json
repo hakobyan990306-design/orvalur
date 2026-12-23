@@ -1,23 +1,5 @@
 {
  "seen": [
-  "tg:factoram/76363",
-  "Armsport.am:https://armsport.am/?p=616809",
-  "News.am:https://news.am/hy/video/1082540",
-  "Factor.am:https://factor.am/?p=1092537",
-  "Aravot.am:https://www.aravot.am/?p=1601606",
-  "168.am:https://168.am/?p=2538738",
-  "1in.am:https://www.1in.am/?p=3792157",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261220/rvobert-qvocharjani-arvoghjakan-vitshaky-gnahatvum-e-kajun-hh-arvoghjapahutjan-nakhararutjun-110644656.html",
-  "tg:twentyfournews/335744",
-  "168.am:https://168.am/?p=2538735",
-  "1in.am:https://www.1in.am/?p=3792393",
-  "News.am:https://news.am/hy/news/1082517",
-  "168.am:https://168.am/?p=2538731",
-  "Hetq:https://hetq.am/hy/article/186430",
-  "tg:twentyfournews/335742",
-  "168.am:https://168.am/?p=2538745",
-  "News.am:https://news.am/hy/news/1082539",
-  "168.am:https://168.am/?p=2538425",
   "News.am:https://news.am/hy/video/1082538",
   "168.am:https://168.am/?p=2538743",
   "168.am:https://168.am/?p=2538751",
@@ -2999,10 +2981,27 @@
   "Aravot.am:https://www.aravot.am/?p=1602256",
   "tg:shamshyan_com/59062",
   "tg:shamshyan_com/59065",
-  "tg:shamshyan_com/59063"
+  "tg:shamshyan_com/59063",
+  "tg:twentyfournews/336347",
+  "tg:RadarARM/83935",
+  "tg:factoram/76424",
+  "News.am:https://news.am/hy/news/1083150",
+  "Hetq:https://hetq.am/hy/article/186508",
+  "Factor.am:https://factor.am/?p=1093583",
+  "Aravot.am:https://www.aravot.am/?p=1602280",
+  "168.am:https://168.am/?p=2540695",
+  "tg:twentyfournews/336346",
+  "News.am:https://news.am/hy/video/1083148",
+  "Aravot.am:https://www.aravot.am/?p=1602277",
+  "168.am:https://168.am/?p=2540642",
+  "tg:twentyfournews/336345",
+  "News.am:https://news.am/hy/news/1083149",
+  "tg:twentyfournews/336344",
+  "tg:twentyfournews/336343",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/apivony-mankakan-orvorvocum-u-mahtshakalum-irani-qaghaqaci-e-dzerbakalvel-110743322.html",
+  "Armsport.am:https://armsport.am/?p=616990"
  ],
  "titles": [
-  "ԱՄՆ ռազմածովային ուժերը 174 առևտրային նավ են կալանել Իրանի շրջափակման վերսկսումից ի վեր",
   "Իրավապահներն այս պահին փնտրում են Երևանի կենտրոնում 3 անձանց դանակահարողներին",
   "Ձերբակալվել է Սերբիայի նախկին վարչապետը",
   "«Եթե մարդը վարչապետ է ու իր աշխատանքի արդյունքը լինում են հազարավոր զոհեր, դրան հլը մենք պիտի՞ փող տանք». Էդգար Ղազարյան",
@@ -3301,7 +3300,8 @@
   "Կասեցվել է Երևանում գործող հացաբուլկեղենի արտադրամասի արտադրական գործունեությունը",
   "Հանցավոր խմբի կողմից 700 հազար դոլար հափշտակելու և փողերի լվացման գործով քրեական վարույթի նախաքննությունն ավարտվել է",
   "Արտակարգ դեպք՝ Երևանում․ 26-ամյա աղջիկը պատուհանից վայր է ընկել ու բազմաթիվ ծանր վնասվածքներով տեղափոխվել «Աստղիկ» բժշկական կենտրոն․ բժիշկները պայքարում են նրա կյանքի համար",
-  "Հայաստանում արձանագրվել է սուր շնչառական վարակով պայմանավորված ակտիվություն․ ԱՆ"
+  "Հայաստանում արձանագրվել է սուր շնչառական վարակով պայմանավորված ակտիվություն․ ԱՆ",
+  "Ֆերդինանդն նշել է երեք հարձակվողի, որոնց դեմ ամենադժվարն է եղել խաղալ"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798027546.798223,
+ "last_post": 1798028321.2124524,
  "digest_last": {
   "ՀԷՑ": 1797945962.781585,
   "Վեոլիա Ջուր": 1795366029.3648093
@@ -3328,5 +3328,5 @@
  "top_used": {
   "2026-12-23": 15
  },
- "last_sport": 1798025583.3620803
+ "last_sport": 1798028321.212457
 }
