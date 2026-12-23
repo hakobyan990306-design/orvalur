@@ -1,25 +1,5 @@
 {
  "seen": [
-  "tg:twentyfournews/335726",
-  "tg:fastsport_am/2255",
-  "tg:shamshyan_com/58934",
-  "168.am:https://168.am/?p=2538717",
-  "News.am:https://news.am/hy/news/1082512",
-  "168.am:https://168.am/?p=2538711",
-  "tg:twentyfournews/335740",
-  "Armsport.am:https://armsport.am/?p=616788",
-  "News.am:https://news.am/hy/news/1082514",
-  "Aravot.am:https://www.aravot.am/?p=1601597",
-  "168.am:https://168.am/?p=2538722",
-  "1in.am:https://www.1in.am/?p=3791994",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261220/rvobert-qvocharjany-aats-mekusaranum-ushagnac-e-eghel-pastaban-110644142.html",
-  "News.am:https://news.am/hy/news/1082537",
-  "168.am:https://168.am/?p=2538725",
-  "tg:twentyfournews/335738",
-  "tg:twentyfournews/335739",
-  "Armsport.am:https://armsport.am/?p=616778",
-  "tg:twentyfournews/335745",
-  "tg:RadarARM/83820",
   "tg:factoram/76363",
   "Armsport.am:https://armsport.am/?p=616809",
   "News.am:https://news.am/hy/video/1082540",
@@ -2999,11 +2979,29 @@
   "News.am:https://news.am/hy/news/1083139",
   "168.am:https://168.am/?p=2540598",
   "tg:shamshyan_com/59061",
-  "News.am:https://news.am/hy/news/1083145"
+  "News.am:https://news.am/hy/news/1083145",
+  "tg:twentyfournews/336342",
+  "News.am:https://news.am/hy/news/1083144",
+  "Hetq:https://hetq.am/hy/article/186507",
+  "Factor.am:https://factor.am/?p=1093590",
+  "Aravot.am:https://www.aravot.am/?p=1602270",
+  "168.am:https://168.am/?p=2540627",
+  "1in.am:https://www.1in.am/?p=3793435",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/zakharvovan-patmel-e-khvorhrdajin-hetakhuzutjan-arajin-ghekavar-hakvob-davtjani-masin--110742268.html",
+  "tg:shamshyan_com/59064",
+  "tg:twentyfournews/336341",
+  "News.am:https://news.am/hy/news/1083141",
+  "Factor.am:https://factor.am/?p=1093546",
+  "Aravot.am:https://www.aravot.am/?p=1602269",
+  "168.am:https://168.am/?p=2540621",
+  "1in.am:https://www.1in.am/?p=3793385",
+  "tg:twentyfournews/336340",
+  "Aravot.am:https://www.aravot.am/?p=1602256",
+  "tg:shamshyan_com/59062",
+  "tg:shamshyan_com/59065",
+  "tg:shamshyan_com/59063"
  ],
  "titles": [
-  "Քոչարյանին կրիտիկական վիճակում են հասցրել հիվանդանոց, նա հիմա ինտենսիվ թերապիայում է. Գալստյան",
-  "Զալուժնին հրաժարականի դիմում է ներկայացրել․ Ուկրաինայի արտգործնախարար",
   "ԱՄՆ ռազմածովային ուժերը 174 առևտրային նավ են կալանել Իրանի շրջափակման վերսկսումից ի վեր",
   "Իրավապահներն այս պահին փնտրում են Երևանի կենտրոնում 3 անձանց դանակահարողներին",
   "Ձերբակալվել է Սերբիայի նախկին վարչապետը",
@@ -3301,7 +3299,9 @@
   "Չինաստանի իշխանությունը կարող է խիստ սահմանափակել հազվագյուտ մետաղների արտահանումը. ԶԼՄ",
   "Գլխավոր դատախազը բավարարել է միջնորդությունը. մեղադրվող անձը հանձնվել է Գերմանիայի իրավասու մարմիններին",
   "Կասեցվել է Երևանում գործող հացաբուլկեղենի արտադրամասի արտադրական գործունեությունը",
-  "Հանցավոր խմբի կողմից 700 հազար դոլար հափշտակելու և փողերի լվացման գործով քրեական վարույթի նախաքննությունն ավարտվել է"
+  "Հանցավոր խմբի կողմից 700 հազար դոլար հափշտակելու և փողերի լվացման գործով քրեական վարույթի նախաքննությունն ավարտվել է",
+  "Արտակարգ դեպք՝ Երևանում․ 26-ամյա աղջիկը պատուհանից վայր է ընկել ու բազմաթիվ ծանր վնասվածքներով տեղափոխվել «Աստղիկ» բժշկական կենտրոն․ բժիշկները պայքարում են նրա կյանքի համար",
+  "Հայաստանում արձանագրվել է սուր շնչառական վարակով պայմանավորված ակտիվություն․ ԱՆ"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798026701.266794,
+ "last_post": 1798027546.798223,
  "digest_last": {
   "ՀԷՑ": 1797945962.781585,
   "Վեոլիա Ջուր": 1795366029.3648093
