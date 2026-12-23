@@ -1,16 +1,5 @@
 {
  "seen": [
-  "1in.am:https://www.1in.am/?p=3792032",
-  "News.am:https://news.am/hy/news/1082429",
-  "tg:shamshyan_com/58888",
-  "tg:twentyfournews/335637",
-  "News.am:https://news.am/hy/news/1082437",
-  "Factor.am:https://factor.am/?p=1092474",
-  "Aravot.am:https://www.aravot.am/?p=1601510",
-  "168.am:https://168.am/?p=2538338",
-  "1in.am:https://www.1in.am/?p=3792189",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261220/ukrainan-krkin-hardzakvel-e-ghrimi-kamrji-vra-ardzakvel-e-aveli-qan-200-ats-ev-hrtir-110630139.html",
-  "tg:shamshyan_com/58887",
   "tg:twentyfournews/335636",
   "News.am:https://news.am/hy/news/1082431",
   "tg:twentyfournews/335635",
@@ -2999,12 +2988,20 @@
   "Armsport.am:https://armsport.am/?p=616962",
   "Factor.am:https://factor.am/?p=1093306",
   "News.am:https://news.am/hy/news/1083025",
-  "News.am:https://news.am/hy/news/1083024"
+  "News.am:https://news.am/hy/news/1083024",
+  "tg:twentyfournews/336236",
+  "tg:RadarARM/83909",
+  "News.am:https://news.am/hy/news/1083040",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/khvozi-bud-te-jerm-mtnvolvort-inchpes-en-erevanabnaknery-dimavvorelu-amanvory-110673312.html",
+  "tg:twentyfournews/336235",
+  "tg:RadarARM/83908",
+  "tg:twentyfournews/336234",
+  "tg:twentyfournews/336233",
+  "News.am:https://news.am/hy/news/1083026",
+  "Armsport.am:https://armsport.am/?p=616949",
+  "News.am:https://news.am/hy/news/1083036"
  ],
  "titles": [
-  "Զելենսկին հորդորել է Զալուժնուն չմրցակցել իր հետ ընտրություններում. The Telegraph",
-  "Գետինը մտնեք, չե՞ք ամաչում. էս բյուջեն պիտի ձերբակալել, տեղով քրեական հանցանք է. Հրանտ Բագրատյան",
-  "«Թող ձեր Փաշինյանը զանգի Պուտինին` խնդիրը կարգավորի». հեղուկ գազով բեռնված տասնյակ բեռնատարներ մնացել են Լարսում",
   "Երևանում դանակահարություն է տեղի ունեցել․ կա 3 վիրավոր",
   "Մաքսանս Կակրեն մահվան սպառնալիքներ է ստացել Մարիո Գիլայի վնասվածքից հետո",
   "🟨 Ռոբերտ Քոչարյանը տեղափոխվել է բժշկական կենտրոն` լրացուցիչ հետազոտություններ անցնելու նպատակով: ",
@@ -3301,7 +3298,10 @@
   "Նա ինձ ավելի լավ է հասկանում, քան որևէ մեկը. Վինիսիուսն անվանել է իր կարիերայի լավագույն մարզչին",
   "Թուրք դատախազը 377 տարվա ազատազրկում է պահանջում Ստամբուլի կալանավորված քաղաքապետի համար",
   "Իրանը հայտարարել է, որ ԱՄՆ-ին ստիպել է հեռանալ Իրանի ծովային սահմաններից",
-  "Բասրայի մոտ լցանավը վնասվել է անհայտ արկի հարվածից"
+  "Բասրայի մոտ լցանավը վնասվել է անհայտ արկի հարվածից",
+  "Թրամփը հայտարարել է, որ ԱՄՆ-ում կքննարկեն Իսրայելին ռազմական օգնության դադարեցման հարցը",
+  "Հայտնի է՝ որ դեպքում Ռեալը կփորձի ձեռք բերել Հալանդին կամ Օլիսեին",
+  "«Իրավունք». Վարորդներն ահազանգում են. մինչև տարեվերջ հնարավոր է՝ առհասարակ հեղուկ գազ չլինի"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,22 +3320,18 @@
   "Sputnik Արմենիա"
  ],
  "pending": {
-  "Armsport.am:https://armsport.am/?p=616949": {
-   "score": 5,
-   "since": 1797999064.592154
-  },
   "1in.am:https://www.1in.am/?p=3793151": {
    "score": 5,
    "since": 1797999064.592154
   }
  },
- "last_post": 1798001565.39296,
+ "last_post": 1798002218.2291257,
  "digest_last": {
   "ՀԷՑ": 1797945962.781585,
   "Վեոլիա Ջուր": 1795366029.3648093
  },
  "top_used": {
-  "2026-12-23": 4
+  "2026-12-23": 5
  },
- "last_sport": 1798000916.0348449
+ "last_sport": 1798002023.0839643
 }
