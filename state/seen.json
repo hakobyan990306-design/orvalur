@@ -1,21 +1,5 @@
 {
  "seen": [
-  "Aravot.am:https://www.aravot.am/?p=1601633",
-  "168.am:https://168.am/?p=2538873",
-  "1in.am:https://www.1in.am/?p=3792470",
-  "tg:shamshyan_com/58941",
-  "tg:twentyfournews/335782",
-  "tg:RadarARM/83826",
-  "News.am:https://news.am/hy/news/1082578",
-  "Aravot.am:https://www.aravot.am/?p=1601632",
-  "tg:shamshyan_com/58942",
-  "tg:shamshyan_com/58943",
-  "tg:twentyfournews/335787",
-  "tg:RadarARM/83830",
-  "tg:factoram/76365",
-  "News.am:https://news.am/hy/news/1082568",
-  "Hetq:https://hetq.am/hy/article/186435",
-  "Factor.am:https://factor.am/?p=1092575",
   "Aravot.am:https://www.aravot.am/?p=1601635",
   "1in.am:https://www.1in.am/?p=3792485",
   "tg:twentyfournews/335786",
@@ -2999,13 +2983,25 @@
   "News.am:https://news.am/hy/news/1083181",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/hvormuzi-shrjanum-akanneri-vra-pajtats-lcanaveri-tivy-hasel-e-6-i-irani-razmatsvovajin-uzher-110754934.html",
   "Aravot.am:https://www.aravot.am/?p=1602321",
-  "tg:fastsport_am/2290"
+  "tg:fastsport_am/2290",
+  "tg:shamshyan_com/59077",
+  "tg:twentyfournews/336380",
+  "Aravot.am:https://www.aravot.am/?p=1602328",
+  "168.am:https://168.am/?p=2540722",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/rd-pn-ghekavarn-ajcelel-e-hjusis-khmbavvorman-teghakajman-vajr-inch-en-zekucel-nran-110755436.html",
+  "tg:shamshyan_com/59076",
+  "168.am:https://168.am/?p=2540850",
+  "1in.am:https://www.1in.am/?p=3793408",
+  "168.am:https://168.am/?p=2540849",
+  "1in.am:https://www.1in.am/?p=3793499",
+  "Factor.am:https://factor.am/?p=1093679",
+  "Factor.am:https://factor.am/?p=1093676",
+  "tg:fastsport_am/2289",
+  "News.am:https://news.am/hy/news/1083190",
+  "1in.am:https://www.1in.am/?p=3793502",
+  "News.am:https://news.am/hy/news/1083189"
  ],
  "titles": [
-  "AAD.am 17-րդ ամենամյա մրցանակաբաշխություն․ ՖՈՏՈՌԵՊՈՐՏԱԺ",
-  "ԵԱՏՄ-ն Մոնղոլիային ներկայացրել է միասնական մաքսային կարգավորման մեխանիզմները",
-  "OpenAI-ի գործակալները հետաձգել են առաջադրանքների կատարումը՝ «դուստր ունենալու» և «հարսանիք կազմակերպելու» համար․ այդ մոդելն անջատել են",
-  "🏴󠁧󠁢󠁥󠁮󠁧󠁿🔥 ԱՊԼ-ի 16-րդ տուրի վերջին խաղում «Չելսին» հյուրընկալելու է «Ասթոն Վիլային», որին գերազանցում է 1 միավորով:",
   "«Իրավունք». Խորխոռոնու սպանությանը վերաբերող շոկային մանրամասներ են ջրի երես դուրս գալու",
   "Հայ ժողովուրդը երախտագիտությամբ է հիշում սերբ օդաչուների անձնազոհությունը. Սերբիայում ՀՀ դեսպան",
   "Լույս չի լինելու",
@@ -3301,7 +3297,11 @@
   "ԱՄՆ-ը նոր հարված է հասցրել Կարիբյան ծովում գտնվող մոտորանավակին․ զոհերի ընդհանուր թիվը հասել է 259-ի",
   "Հորմուզի շրջանում ականների վրա պայթած լցանավերի թիվը հասել է 6-ի. Իրանի ռազմածովային ուժեր",
   "Վաղինակ Վարդանովը հանդիպել է Արցախի ԱԱԾ զոհված հատուկ ջոկատայինների ընտանիքի անդամների հետ",
-  "Նեմանյա Մատիչը հայտնել է, որ պատրաստվում էր փոխել հավաքականը"
+  "Նեմանյա Մատիչը հայտնել է, որ պատրաստվում էր փոխել հավաքականը",
+  "Դրոնով ու տեսախցիկով հետևելու են ավտովթարի մասնակիցներին․ ինչ փոփոխություն է քննարկվում ԱՊՊԱ-ում. ՏԵՍԱՆՅՈՒԹ",
+  "Ապօրինի զենք-զինամթերք՝ Սյունիքում, Տավուշում և Արմավիրում․ կան ձերբակալվածներ",
+  "Դիեգո Մարադոնայի մահը. բժշկական թիմը դատապարտվել է պատմական վճռով",
+  "Իսրայելի բանակի գլխավոր շտաբի պետը չի բացառել Իրանի հետ պատերազմի շուտափույթ վերսկսումը"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3324,24 +3324,16 @@
    "score": 5,
    "since": 1798039290.27604
   },
-  "tg:fastsport_am/2289": {
-   "score": 5,
-   "since": 1798039290.27604
-  },
   "tg:fastsport_am/2288": {
    "score": 5,
    "since": 1798039290.27604
   },
-  "168.am:https://168.am/?p=2540849": {
+  "News.am:https://news.am/hy/news/1083201": {
    "score": 5,
-   "since": 1798040198.7455947
-  },
-  "1in.am:https://www.1in.am/?p=3793499": {
-   "score": 5,
-   "since": 1798040198.7455947
+   "since": 1798041110.287341
   }
  },
- "last_post": 1798040723.4050105,
+ "last_post": 1798041653.3259335,
  "digest_last": {
   "ՀԷՑ": 1798032018.0427835,
   "Վեոլիա Ջուր": 1795366029.3648093
@@ -3349,5 +3341,5 @@
  "top_used": {
   "2026-12-23": 15
  },
- "last_sport": 1798040723.4050152
+ "last_sport": 1798041421.5604568
 }
