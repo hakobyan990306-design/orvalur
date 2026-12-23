@@ -1,22 +1,5 @@
 {
  "seen": [
-  "tg:twentyfournews/335758",
-  "News.am:https://news.am/hy/news/1082449",
-  "Aravot.am:https://www.aravot.am/?p=1601613",
-  "168.am:https://168.am/?p=2538832",
-  "1in.am:https://www.1in.am/?p=3792409",
-  "tg:twentyfournews/335757",
-  "News.am:https://news.am/hy/news/1082551",
-  "168.am:https://168.am/?p=2538829",
-  "tg:twentyfournews/335756",
-  "News.am:https://news.am/hy/news/1082543",
-  "168.am:https://168.am/?p=2538825",
-  "Armsport.am:https://armsport.am/?p=616828",
-  "News.am:https://news.am/hy/news/1082471",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261220/ukrainaji-zu-n-zangvatsajin-harvats-e-hascrel-valujki-qaghaqin-kan-viravvorner-110647139.html",
-  "News.am:https://news.am/hy/news/1081968",
-  "Aravot.am:https://www.aravot.am/?p=1601625",
-  "1in.am:https://www.1in.am/?p=3792421",
   "digest:ena:a33e5896b163",
   "ena:a33e5896b163",
   "ena:dc46f71d5290",
@@ -2999,13 +2982,26 @@
   "Aravot.am:https://www.aravot.am/?p=1602301",
   "tg:twentyfournews/336362",
   "News.am:https://news.am/hy/news/1083165",
-  "Factor.am:https://factor.am/?p=1093606"
+  "Factor.am:https://factor.am/?p=1093606",
+  "tg:twentyfournews/336364",
+  "Hetq:https://hetq.am/hy/article/186514",
+  "Factor.am:https://factor.am/?p=1093625",
+  "Aravot.am:https://www.aravot.am/?p=1602314",
+  "168.am:https://168.am/?p=2540782",
+  "1in.am:https://www.1in.am/?p=3793532",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/ajzenkvoty-dem-e-israjeli-ev-turqiaji-haraberutjunneri-srmany-zlm-110748343.html",
+  "tg:twentyfournews/336363",
+  "Hetq:https://hetq.am/hy/article/186506",
+  "Aravot.am:https://www.aravot.am/?p=1602312",
+  "168.am:https://168.am/?p=2540778",
+  "Aravot.am:https://www.aravot.am/?p=1602306",
+  "Aravot.am:https://www.aravot.am/?p=1602311",
+  "News.am:https://news.am/hy/news/1083168",
+  "News.am:https://news.am/hy/news/1083176",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/datarany-merzhel-e-qvocharjani-gvortsvov-datakhazin-nerkajacvats-bacarky-110747921.html",
+  "168.am:https://168.am/?p=2540707"
  ],
  "titles": [
-  "Ո՞վ է որոշել, որ վարսավիրը միկրոձեռնարկատեր չէ, իսկ կահույքագործը միկրոձեռնարկատեր է. Հայկ Ֆարմանյան",
-  "Ամփոփվել են դեկտեմբերի 13-ին տեղի ունեցած ՏԻՄ ընտրությունների արդյունքները",
-  "Swissinfo. Ինչու չկայացավ Հայաստանի և Ադրբեջանի միջև խաղաղության շվեյցարական համաժողովը",
-  "ՀՖՖ նախագահ ընտրվեց Դենիս Ջորկաեֆը",
   "Չինաստանն արձագանքել է միկրոսխեմաների արտահանման նկատմամբ վերահսկողություն սահմանելու ԱՄՆ-ի մտադրությանը",
   "Զելենսկին կարող է Պուտինի հետ հանդիպել միայն Մոսկվայում, այլ տարբերակներ չկան․ ՌԴ ԱԳՆ",
   "⚽ RC Deportivo La Coruña 0–3 Real Madrid CF",
@@ -3301,7 +3297,11 @@
   "Լույսի անջատումներ՝ Երևանի Կենտրոն վարչական շրջան, դեկտեմբերի 24-ին; Երևանի Արաբկիր վարչական շրջան, դեկտեմբերի 24-ին; Երևանի Նոր Նորք վարչական շրջան, դեկտեմբերի 24-ին",
   "Եվրոպական հետախուզական ծառայությունները զգուշացրել են, որ 2027 թվականին Ռուսաստանի հիբրիդային պատերազմը «նոր մակարդակի կանցնի»",
   "Հայաստանը դիտարկվում է որպես Pax Silica նախաձեռնության կարևոր թեկնածու. Դեյվիդ Ալեն",
-  "Ուկրաինային անհրաժեշտ է ամուր խաղաղություն, ոչ թե ժամանակավոր զինադադար․ Ռյուտե"
+  "Ուկրաինային անհրաժեշտ է ամուր խաղաղություն, ոչ թե ժամանակավոր զինադադար․ Ռյուտե",
+  "Իրանի գերագույն առաջնորդը ժողովրդին ուղղված ուղերձում նշել է հակառակորդների դավադրություններին դիմակայելու միջոցը",
+  "Դատախազը միջնորդել է երկարաձգել Ռոբերտ Քոչարյանի և նրա որդու կալանքի ժամկետը",
+  "Դատարանը մերժել է Քոչարյանի գործով դատախազին ներկայացված բացարկը",
+  "Գազայի Խաղաղության խորհուրդը հայտարարել է ՀԱՄԱՍ շարժման զինյալների լիակատար զինաթափման անհրաժեշտության մասին"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798032911.1106048,
+ "last_post": 1798034359.826714,
  "digest_last": {
   "ՀԷՑ": 1798032018.0427835,
   "Վեոլիա Ջուր": 1795366029.3648093
