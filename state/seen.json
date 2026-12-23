@@ -1,19 +1,5 @@
 {
  "seen": [
-  "168.am:https://168.am/?p=2538880",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261221/tim-unem-gevvorg-ghazarjany-khvosec-ir-shanseri-ev-tsragreri-masin-110657582.html",
-  "tg:twentyfournews/335829",
-  "News.am:https://news.am/hy/news/1082564",
-  "Hetq:https://hetq.am/hy/article/186386",
-  "Factor.am:https://factor.am/?p=1092646",
-  "Aravot.am:https://www.aravot.am/?p=1601503",
-  "168.am:https://168.am/?p=2538962",
-  "tg:twentyfournews/335828",
-  "News.am:https://news.am/hy/video/1082605",
-  "168.am:https://168.am/?p=2538953",
-  "tg:twentyfournews/335827",
-  "News.am:https://news.am/hy/news/1082603",
-  "tg:twentyfournews/335826",
   "News.am:https://news.am/hy/news/1082607",
   "tg:twentyfournews/335825",
   "News.am:https://news.am/hy/news/1082604",
@@ -2999,11 +2985,23 @@
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/vorn-e-hajastanum-heghuk-gazi-gni-ktruk-bardzracman-pattshary-pvordzageti-gnahatakany---110751397.html",
   "News.am:https://news.am/hy/news/1083210",
   "168.am:https://168.am/?p=2540751",
-  "tg:shamshyan_com/59088"
+  "tg:shamshyan_com/59088",
+  "tg:twentyfournews/336406",
+  "tg:factoram/76430",
+  "Hetq:https://hetq.am/hy/article/186438",
+  "Aravot.am:https://www.aravot.am/?p=1602349",
+  "168.am:https://168.am/?p=2540893",
+  "tg:twentyfournews/336405",
+  "tg:factoram/76429",
+  "News.am:https://news.am/hy/news/1083213",
+  "168.am:https://168.am/?p=2540648",
+  "tg:twentyfournews/336404",
+  "News.am:https://news.am/hy/video/1083226",
+  "1in.am:https://www.1in.am/?p=3793550",
+  "Factor.am:https://factor.am/?p=1093668",
+  "168.am:https://168.am/?p=2540900"
  ],
  "titles": [
-  "Ադրբեջանում ոչ մարտական պայմաններում այս տարի զոհվել է առնվազն 60 զինծառայող",
-  "Իսրայելի նոր վարչապետը ԱՄՆ մեկնելիս հերքել է Նեթանյահուի պնդումները և Իրանն անվանել գլխավոր սպառնալիք",
   "Կբարձրանան հեղուկ վառելիքի, թանկարժեք մետաղների վաճառքի, սթրիփ ակումբների գործունեության տուրքերը",
   "ՄԱԿ-ի ԱԽ-ն առաջարկել է ՄԱԿ-ի գլխավոր քարտուղարի ժամանակավոր պաշտոնակատար նշանակել Քեթրին Փոլարդին",
   "🔴🔥 Չեմպիոնների լիգայում «Սլավիայից» կրած սենսացիոն պարտությունից հետո «Բավարիան» հյուր է գնալու «Հոֆենհայմին»: ",
@@ -3301,7 +3299,9 @@
   "Ո՞րն է Հայաստանում հեղուկ գազի գնի կտրուկ բարձրացման պատճառը. փորձագետի գնահատականը",
   "Չեռնոգորիայում մի քանի օրում կոռուպցիայի կասկածանքով երկու նախարար և մեկ քաղաքապետ են ձերբակալվել",
   "1 օր ջուր չի լինելու",
-  "Բացահայտվել է շուրջ 11,5 կիլոգրամ «ափիոն» տեսակի թմրամիջոցի տեղափոխման դեպք"
+  "Բացահայտվել է շուրջ 11,5 կիլոգրամ «ափիոն» տեսակի թմրամիջոցի տեղափոխման դեպք",
+  "Բաքուն կալանքի տակ գտնվող լրագրողի մահվան հետ կապված միջազգային արձագանքը «համակարգված տեղեկատվական արշավ» է որակել",
+  "ՍԴ-ն կասեցրել է ընտրություններին և հանրաքվեներին մասնակցելու իրավունքի հարցով վարույթը"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,13 +3319,8 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {
-  "168.am:https://168.am/?p=2540900": {
-   "score": 5,
-   "since": 1798050246.0834846
-  }
- },
- "last_post": 1798050765.363783,
+ "pending": {},
+ "last_post": 1798051333.7257373,
  "digest_last": {
   "ՀԷՑ": 1798032018.0427835,
   "Վեոլիա Ջուր": 1795366029.3648093
