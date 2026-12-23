@@ -1,19 +1,5 @@
 {
  "seen": [
-  "Factor.am:https://factor.am/?p=1092539",
-  "168.am:https://168.am/?p=2538893",
-  "1in.am:https://www.1in.am/?p=3792494",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261221/ajzenkvoty-trampin-kkhvostana-achqerin-tvoz-chpchel-zlm-110653314.html",
-  "tg:twentyfournews/335801",
-  "tg:RadarARM/83833",
-  "News.am:https://news.am/hy/news/1082592",
-  "Factor.am:https://factor.am/?p=1092542",
-  "168.am:https://168.am/?p=2538900",
-  "1in.am:https://www.1in.am/?p=3792491",
-  "tg:twentyfournews/335799",
-  "Factor.am:https://factor.am/?p=1092593",
-  "tg:twentyfournews/335798",
-  "News.am:https://news.am/hy/video/1082582",
   "Factor.am:https://factor.am/?p=1092581",
   "tg:twentyfournews/335797",
   "News.am:https://news.am/hy/news/1082589",
@@ -2999,13 +2985,23 @@
   "News.am:https://news.am/hy/news/1083201",
   "tg:fastsport_am/2288",
   "1in.am:https://www.1in.am/?p=3793511",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/es-hajastan-em-veradardzel-100-imanalvov-vor-indz-shutvov-kalanavvorelu-en-sedrak-qvocharjan-110756202.html"
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/es-hajastan-em-veradardzel-100-imanalvov-vor-indz-shutvov-kalanavvorelu-en-sedrak-qvocharjan-110756202.html",
+  "tg:twentyfournews/336391",
+  "tg:RadarARM/83941",
+  "News.am:https://news.am/hy/news/1083209",
+  "Aravot.am:https://www.aravot.am/?p=1602332",
+  "168.am:https://168.am/?p=2540800",
+  "1in.am:https://www.1in.am/?p=3793514",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/erkusy-mekum-hanraqven-el-aveli-kparakti-hajastany-pvordzaget-110745128.html",
+  "tg:twentyfournews/336390",
+  "Aravot.am:https://www.aravot.am/?p=1602330",
+  "1in.am:https://www.1in.am/?p=3793542",
+  "tg:shamshyan_com/59081",
+  "tg:twentyfournews/336389",
+  "Armsport.am:https://armsport.am/?p=617008",
+  "Factor.am:https://factor.am/?p=1093673"
  ],
  "titles": [
-  "ՊՆ-ն սահմանափակում է պաշտոնյաների՝ դիրքեր այցելությունները․ Սուրեն Պապիկյանի որոշումը․ «Ժողովուրդ»",
-  "ՀՀ տարածքում կան փակ և դժվարանցանելի ավտոճանապարհներ",
-  "Փաշինյանը Լևոն Զուրաբյանից պահանջում է 6 մլն դրամ փոխհատուցում և հրապարակային ներողություն",
-  "Լարսը բաց է",
   "Իրանը հայտարարել է անօդաչու թռչող սարք խոցելու և Քուվեյթում ամերիկյան ռազմաբազային հարվածելու մասին",
   "Կարեն Գրիգորյանի (50-ի) պաշտոնանկության հարցը դեռ թեժ է ՊՆ-ում․ փոխարինող չեն գտնում․ «Ժողովուրդ»",
   "Թուրքական Կոնիայում բնակելի տուն է մասամբ փլուզվել, կա մեկ զոհ, հաղորդում են տեղական ԶԼՄ-ները։",
@@ -3301,7 +3297,11 @@
   "Իրանը հայտարարել է, որ մեկ օրում ամերիկյան երկու անօդաչու թռչող սարք է խոցել",
   "Ինտերի վնասվածքները. Դիմարկոյի հետազոտությունը հետաձգվել է",
   "Քենիայի առողջապահության նախարարությունը հայտարարել է երկրում էբոլայի բռնկման ավարտի մասին",
-  "Ես Հայաստան եմ վերադարձել՝ 100% իմանալով, որ ինձ շուտով կալանավորելու են․ Սեդրակ Քոչարյան"
+  "Ես Հայաստան եմ վերադարձել՝ 100% իմանալով, որ ինձ շուտով կալանավորելու են․ Սեդրակ Քոչարյան",
+  "Առեղծվածային ու ողբերգական դեպք՝ Գեղարքունիքի մարզում․ Սևանի բնակավայրերից մեկի դաշտամիջյան հատվածում հայտնաբերվել է Գեղարքունիքում հայտնի առևտրի կենտրոններից մեկում տարադրամի փոխանակման կետի աշխատակց",
+  "Հնդկաստանում դպրոցական միկրոավտոբուսը ճզմվել է երկու բեռնատարների արանքում. կա 3 զոհ:",
+  "Transfermarkt-ը թարմացրել է Հունաստանի առաջնության խաղացողների արժեքները",
+  "Ֆինլանդիայում կործանիչները, ենթադրաբար, պայթուցիկով անօդաչու թռչող սարք են խոցել"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3328,16 +3328,16 @@
    "score": 5,
    "since": 1798042938.8309548
   },
-  "Aravot.am:https://www.aravot.am/?p=1602330": {
-   "score": 5,
-   "since": 1798042938.8309548
-  },
   "News.am:https://news.am/hy/news/1083192": {
    "score": 5,
    "since": 1798042938.8309548
+  },
+  "News.am:https://news.am/hy/news/1083195": {
+   "score": 5,
+   "since": 1798044762.665966
   }
  },
- "last_post": 1798044410.004073,
+ "last_post": 1798045259.119314,
  "digest_last": {
   "ՀԷՑ": 1798032018.0427835,
   "Վեոլիա Ջուր": 1795366029.3648093
@@ -3345,5 +3345,5 @@
  "top_used": {
   "2026-12-23": 15
  },
- "last_sport": 1798044082.8420289
+ "last_sport": 1798045107.0772376
 }
