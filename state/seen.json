@@ -1,23 +1,5 @@
 {
  "seen": [
-  "1in.am:https://www.1in.am/?p=3792415",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261220/ajs-kalanqi-npataky-zut-khvoshtangeln-e-levvon-qvocharjan-110646609.html",
-  "tg:twentyfournews/335761",
-  "News.am:https://news.am/hy/news/1082459",
-  "Aravot.am:https://www.aravot.am/?p=1601618",
-  "168.am:https://168.am/?p=2538840",
-  "1in.am:https://www.1in.am/?p=3792300",
-  "tg:twentyfournews/335760",
-  "Armsport.am:https://armsport.am/?p=616817",
-  "News.am:https://news.am/hy/news/1082452",
-  "Aravot.am:https://www.aravot.am/?p=1601617",
-  "168.am:https://168.am/?p=2538837",
-  "1in.am:https://www.1in.am/?p=3792424",
-  "tg:twentyfournews/335759",
-  "News.am:https://news.am/hy/news/1082450",
-  "Aravot.am:https://www.aravot.am/?p=1601615",
-  "168.am:https://168.am/?p=2538835",
-  "1in.am:https://www.1in.am/?p=3792412",
   "tg:twentyfournews/335758",
   "News.am:https://news.am/hy/news/1082449",
   "Aravot.am:https://www.aravot.am/?p=1601613",
@@ -2999,10 +2981,27 @@
   "ena:242e616ec580",
   "ena:137db909bac5",
   "News.am:https://news.am/hy/news/1083161",
-  "News.am:https://news.am/hy/news/1083170"
+  "News.am:https://news.am/hy/news/1083170",
+  "News.am:https://news.am/hy/news/1083178",
+  "Hetq:https://hetq.am/hy/article/186513",
+  "Factor.am:https://factor.am/?p=1093636",
+  "Aravot.am:https://www.aravot.am/?p=1602309",
+  "168.am:https://168.am/?p=2540775",
+  "1in.am:https://www.1in.am/?p=3793526",
+  "tg:twentyfournews/336361",
+  "Hetq:https://hetq.am/hy/article/186512",
+  "Aravot.am:https://www.aravot.am/?p=1602305",
+  "168.am:https://168.am/?p=2540717",
+  "1in.am:https://www.1in.am/?p=3793418",
+  "tg:twentyfournews/336360",
+  "News.am:https://news.am/hy/news/1083175",
+  "Aravot.am:https://www.aravot.am/?p=1602303",
+  "Aravot.am:https://www.aravot.am/?p=1602301",
+  "tg:twentyfournews/336362",
+  "News.am:https://news.am/hy/news/1083165",
+  "Factor.am:https://factor.am/?p=1093606"
  ],
  "titles": [
-  "Եվրասիական զարգացման բանկում մեկնաբանել են վերաֆինանսավորման տոկոսադրույքը բարձրացնելու Հայաստանի որոշումը",
   "Ո՞վ է որոշել, որ վարսավիրը միկրոձեռնարկատեր չէ, իսկ կահույքագործը միկրոձեռնարկատեր է. Հայկ Ֆարմանյան",
   "Ամփոփվել են դեկտեմբերի 13-ին տեղի ունեցած ՏԻՄ ընտրությունների արդյունքները",
   "Swissinfo. Ինչու չկայացավ Հայաստանի և Ադրբեջանի միջև խաղաղության շվեյցարական համաժողովը",
@@ -3301,7 +3300,8 @@
   "ԼԱՐՎԱԾ. Դատավոր Դադոյանը դատախազին նկատողություն հայտարարեց. հաջորդիվ Ծովակ Մնացականյանը կհեռացվի",
   "Լույսի անջատումներ՝ Երևանի Կենտրոն վարչական շրջան, դեկտեմբերի 24-ին; Երևանի Արաբկիր վարչական շրջան, դեկտեմբերի 24-ին; Երևանի Նոր Նորք վարչական շրջան, դեկտեմբերի 24-ին",
   "Եվրոպական հետախուզական ծառայությունները զգուշացրել են, որ 2027 թվականին Ռուսաստանի հիբրիդային պատերազմը «նոր մակարդակի կանցնի»",
-  "Հայաստանը դիտարկվում է որպես Pax Silica նախաձեռնության կարևոր թեկնածու. Դեյվիդ Ալեն"
+  "Հայաստանը դիտարկվում է որպես Pax Silica նախաձեռնության կարևոր թեկնածու. Դեյվիդ Ալեն",
+  "Ուկրաինային անհրաժեշտ է ամուր խաղաղություն, ոչ թե ժամանակավոր զինադադար․ Ռյուտե"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798032354.9508355,
+ "last_post": 1798032911.1106048,
  "digest_last": {
   "ՀԷՑ": 1798032018.0427835,
   "Վեոլիա Ջուր": 1795366029.3648093
