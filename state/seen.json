@@ -1,20 +1,5 @@
 {
  "seen": [
-  "News.am:https://news.am/hy/news/1082436",
-  "1in.am:https://www.1in.am/?p=3792201",
-  "tg:shamshyan_com/58890",
-  "1in.am:https://www.1in.am/?p=3792195",
-  "tg:twentyfournews/335644",
-  "News.am:https://news.am/hy/news/1082438",
-  "Aravot.am:https://www.aravot.am/?p=1601516",
-  "168.am:https://168.am/?p=2538510",
-  "1in.am:https://www.1in.am/?p=3792219",
-  "tg:twentyfournews/335643",
-  "Hetq:https://hetq.am/hy/article/186363",
-  "1in.am:https://www.1in.am/?p=3792204",
-  "tg:shamshyan_com/58892",
-  "Hetq:https://hetq.am/hy/article/186364",
-  "tg:twentyfournews/335650",
   "News.am:https://news.am/hy/news/1082441",
   "Factor.am:https://factor.am/?p=1092483",
   "168.am:https://168.am/?p=2538515",
@@ -2999,10 +2984,24 @@
   "1in.am:https://www.1in.am/?p=3793264",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/rusakan-zvorqery-zangvatsajin-harvats-en-hascrel-ukrainaji-rah-i-dzernarkutjunnerin-rd-pn-110724504.html",
   "tg:shamshyan_com/59039",
-  "tg:twentyfournews/336244"
+  "tg:twentyfournews/336244",
+  "tg:shamshyan_com/59040",
+  "tg:twentyfournews/336248",
+  "News.am:https://news.am/hy/news/1083049",
+  "Hetq:https://hetq.am/hy/article/186495",
+  "168.am:https://168.am/?p=2540404",
+  "tg:twentyfournews/336247",
+  "News.am:https://news.am/hy/news/1083048",
+  "Hetq:https://hetq.am/hy/article/186494",
+  "168.am:https://168.am/?p=2540402",
+  "tg:twentyfournews/336246",
+  "News.am:https://news.am/hy/news/1083047",
+  "168.am:https://168.am/?p=2540397",
+  "News.am:https://news.am/hy/news/1083046",
+  "168.am:https://168.am/?p=2540392",
+  "1in.am:https://www.1in.am/?p=3793261"
  ],
  "titles": [
-  "Բանգլադեշում մահաբեր բախումներից հետո անվտանգության ուժերի հազարավոր աշխատակիցներ են տեղակայվել",
   "⚽ Rayo Vallecano de Madrid 3–2 Málaga CF",
   "Հնդկաստանում կահույքի պահեստում բռնկված հրդեհի հետևանքով 9 մարդ է մահացել",
   "ՆԱՏՕ-ն չի տեսնում նշաններ, որ Ռուսաստանն անհապաղ հարձակման է պատրաստվում",
@@ -3301,7 +3300,8 @@
   "Հրանտ Դինքի սպանության առեղծվածը․ 85 վայրկյան և թուրքական հետախուզության գաղտնի զեկույցը",
   "«Ժողովուրդ». Քաղաքապետարանը երևանցիներից ավելի շատ գումար կհավաքի, որ աշխատավարձ բարձրացնի. հավելյալ 4,9 մլրդ դրամ",
   "Ռուսական զորքերը զանգվածային հարված են հասցրել Ուկրաինայի ՌԱՀ-ի ձեռնարկություններին. ՌԴ ՊՆ",
-  "ԱՄՆ-ն Իրանի դեմ անհապաղ գործողությունների ծրագրեր չունի, հայտարարել է Դոնալդ Թրամփը։"
+  "ԱՄՆ-ն Իրանի դեմ անհապաղ գործողությունների ծրագրեր չունի, հայտարարել է Դոնալդ Թրամփը։",
+  "Կաջակցեմ, եթե Իսրայելը որոշի վերջ տալ «Համասին». Թրամփ"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3325,7 +3325,7 @@
    "since": 1797999064.592154
   }
  },
- "last_post": 1798004713.4517584,
+ "last_post": 1798005486.0478494,
  "digest_last": {
   "ՀԷՑ": 1797945962.781585,
   "Վեոլիա Ջուր": 1795366029.3648093
