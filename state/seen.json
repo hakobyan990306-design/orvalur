@@ -1,27 +1,5 @@
 {
  "seen": [
-  "Hetq:https://hetq.am/hy/article/186423",
-  "168.am:https://168.am/?p=2538520",
-  "1in.am:https://www.1in.am/?p=3792216",
-  "tg:shamshyan_com/58894",
-  "tg:twentyfournews/335651",
-  "News.am:https://news.am/hy/news/1082442",
-  "168.am:https://168.am/?p=2538518",
-  "1in.am:https://www.1in.am/?p=3792222",
-  "tg:shamshyan_com/58895",
-  "Armsport.am:https://armsport.am/?p=616744",
-  "News.am:https://news.am/hy/news/1082453",
-  "tg:shamshyan_com/58897",
-  "News.am:https://news.am/hy/news/1082443",
-  "Aravot.am:https://www.aravot.am/?p=1601517",
-  "168.am:https://168.am/?p=2538522",
-  "1in.am:https://www.1in.am/?p=3792228",
-  "tg:shamshyan_com/58896",
-  "tg:twentyfournews/335653",
-  "News.am:https://news.am/hy/news/1082456",
-  "tg:shamshyan_com/58893",
-  "1in.am:https://www.1in.am/?p=3792255",
-  "tg:twentyfournews/335654",
   "News.am:https://news.am/hy/news/1082445",
   "168.am:https://168.am/?p=2538527",
   "tg:twentyfournews/335656",
@@ -2999,11 +2977,31 @@
   "168.am:https://168.am/?p=2540419",
   "Armsport.am:https://armsport.am/?p=616951",
   "tg:RadarARM/83915",
-  "Factor.am:https://factor.am/?p=1093418"
+  "Factor.am:https://factor.am/?p=1093418",
+  "tg:shamshyan_com/59041",
+  "tg:twentyfournews/336260",
+  "tg:RadarARM/83918",
+  "Factor.am:https://factor.am/?p=1093420",
+  "Aravot.am:https://www.aravot.am/?p=1602170",
+  "168.am:https://168.am/?p=2540421",
+  "1in.am:https://www.1in.am/?p=3793258",
+  "tg:twentyfournews/336259",
+  "tg:RadarARM/83917",
+  "News.am:https://news.am/hy/news/1083053",
+  "Factor.am:https://factor.am/?p=1093421",
+  "tg:twentyfournews/336258",
+  "tg:RadarARM/83916",
+  "News.am:https://news.am/hy/news/1083051",
+  "tg:twentyfournews/336257",
+  "tg:twentyfournews/336256",
+  "tg:twentyfournews/336255",
+  "tg:twentyfournews/336254",
+  "tg:twentyfournews/336253",
+  "tg:twentyfournews/336252",
+  "News.am:https://news.am/hy/news/1083054",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/belgvorvodi-marzum-1-orum-ukrainaji-zu-i-harvatsneri-hetevanqvov-viravvorvel-e-15-mard-110725958.html"
  ],
  "titles": [
-  "Հնդկաստանում կահույքի պահեստում բռնկված հրդեհի հետևանքով 9 մարդ է մահացել",
-  "ՆԱՏՕ-ն չի տեսնում նշաններ, որ Ռուսաստանն անհապաղ հարձակման է պատրաստվում",
   "Թրամփը խոստացել է գաղտնազերծել ընտրակեղծիքների մասին զեկույցը",
   "⚽ Brighton & Hove Albion FC 4–0 Ipswich Town FC",
   "«Համոզված չեմ, որ կգնա արտահերթ ընտրությունների․մի կրակոցով փորձել է երկու նապաստակ խփել». Սերժ Սարգսյան",
@@ -3301,7 +3299,9 @@
   "Ռուսական զորքերը զանգվածային հարված են հասցրել Ուկրաինայի ՌԱՀ-ի ձեռնարկություններին. ՌԴ ՊՆ",
   "ԱՄՆ-ն Իրանի դեմ անհապաղ գործողությունների ծրագրեր չունի, հայտարարել է Դոնալդ Թրամփը։",
   "Կաջակցեմ, եթե Իսրայելը որոշի վերջ տալ «Համասին». Թրամփ",
-  "Ֆլիկը տրանսֆերային խնդրանքով դիմել է Բարսելոնայի ղեկավարությանը"
+  "Ֆլիկը տրանսֆերային խնդրանքով դիմել է Բարսելոնայի ղեկավարությանը",
+  "Փրկարարներն արգելափակումից դուրս են բերել 55 տրանսպորտային միջոց և օգնություն ցույց տվել 107 քաղաքացու",
+  "Բելգորոդի մարզում 1 օրում Ուկրաինայի ԶՈւ-ի հարվածների հետևանքով վիրավորվել է 15 մարդ"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3325,7 +3325,7 @@
    "since": 1797999064.592154
   }
  },
- "last_post": 1798006404.0080588,
+ "last_post": 1798007511.9927123,
  "digest_last": {
   "ՀԷՑ": 1797945962.781585,
   "Վեոլիա Ջուր": 1795366029.3648093
