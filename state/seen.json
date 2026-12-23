@@ -1,17 +1,5 @@
 {
  "seen": [
-  "tg:twentyfournews/335642",
-  "tg:factoram/76347",
-  "Factor.am:https://factor.am/?p=1092481",
-  "168.am:https://168.am/?p=2538508",
-  "tg:twentyfournews/335641",
-  "News.am:https://news.am/hy/news/1082444",
-  "Factor.am:https://factor.am/?p=1092476",
-  "168.am:https://168.am/?p=2538502",
-  "tg:shamshyan_com/58889",
-  "News.am:https://news.am/hy/news/1082434",
-  "1in.am:https://www.1in.am/?p=3792198",
-  "News.am:https://news.am/hy/news/1082433",
   "News.am:https://news.am/hy/news/1082436",
   "1in.am:https://www.1in.am/?p=3792201",
   "tg:shamshyan_com/58890",
@@ -2999,11 +2987,21 @@
   "tg:RadarARM/83913",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/jvorkaefic-hetvo-arshakjan-inch-scenar-e-spasvum-hff-um-110723298.html",
   "tg:twentyfournews/336240",
-  "tg:twentyfournews/336239"
+  "tg:twentyfournews/336239",
+  "tg:twentyfournews/336245",
+  "News.am:https://news.am/hy/video/1083045",
+  "Aravot.am:https://www.aravot.am/?p=1602129",
+  "tg:shamshyan_com/59038",
+  "1in.am:https://www.1in.am/?p=3793189",
+  "tg:twentyfournews/336243",
+  "1in.am:https://www.1in.am/?p=3793248",
+  "1in.am:https://www.1in.am/?p=3793251",
+  "1in.am:https://www.1in.am/?p=3793264",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/rusakan-zvorqery-zangvatsajin-harvats-en-hascrel-ukrainaji-rah-i-dzernarkutjunnerin-rd-pn-110724504.html",
+  "tg:shamshyan_com/59039",
+  "tg:twentyfournews/336244"
  ],
  "titles": [
-  "🟢⏳ Կոնֆերենցիաների լիգայի Լիգայի փուլը մոտեցել է ավարտին.",
-  "Էրդողանը թուրքական կառավարության հետ կքննարկի ռուսական С-400 համակարգերի հարցը",
   "Բանգլադեշում մահաբեր բախումներից հետո անվտանգության ուժերի հազարավոր աշխատակիցներ են տեղակայվել",
   "⚽ Rayo Vallecano de Madrid 3–2 Málaga CF",
   "Հնդկաստանում կահույքի պահեստում բռնկված հրդեհի հետևանքով 9 մարդ է մահացել",
@@ -3301,7 +3299,9 @@
   "«Իրավունք». Վարորդներն ահազանգում են. մինչև տարեվերջ հնարավոր է՝ առհասարակ հեղուկ գազ չլինի",
   "«Ժողովուրդ». Ինչո՞ւ առ այսօր մեղադրյալներ չկան, ո՞վ է պատասխանատու․ Երևանի քաղաքապետարանի ծեծկռտուքի հետքերով",
   "Հրանտ Դինքի սպանության առեղծվածը․ 85 վայրկյան և թուրքական հետախուզության գաղտնի զեկույցը",
-  "«Ժողովուրդ». Քաղաքապետարանը երևանցիներից ավելի շատ գումար կհավաքի, որ աշխատավարձ բարձրացնի. հավելյալ 4,9 մլրդ դրամ"
+  "«Ժողովուրդ». Քաղաքապետարանը երևանցիներից ավելի շատ գումար կհավաքի, որ աշխատավարձ բարձրացնի. հավելյալ 4,9 մլրդ դրամ",
+  "Ռուսական զորքերը զանգվածային հարված են հասցրել Ուկրաինայի ՌԱՀ-ի ձեռնարկություններին. ՌԴ ՊՆ",
+  "ԱՄՆ-ն Իրանի դեմ անհապաղ գործողությունների ծրագրեր չունի, հայտարարել է Դոնալդ Թրամփը։"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3325,7 +3325,7 @@
    "since": 1797999064.592154
   }
  },
- "last_post": 1798003084.7520928,
+ "last_post": 1798004713.4517584,
  "digest_last": {
   "ՀԷՑ": 1797945962.781585,
   "Վեոլիա Ջուր": 1795366029.3648093
