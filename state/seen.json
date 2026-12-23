@@ -1,25 +1,5 @@
 {
  "seen": [
-  "News.am:https://news.am/hy/news/1082498",
-  "tg:factoram/76354",
-  "Armsport.am:https://armsport.am/?p=616781",
-  "tg:shamshyan_com/58928",
-  "tg:twentyfournews/335712",
-  "tg:factoram/76355",
-  "Armsport.am:https://armsport.am/?p=616769",
-  "News.am:https://news.am/hy/news/1082516",
-  "Factor.am:https://factor.am/?p=1092519",
-  "Aravot.am:https://www.aravot.am/?p=1601568",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261220/lsvum-er-inchpes-en-pvordzum-verakendanacnel-qvocharjanin-qkhic-ahazangum-e-tevanjany-110641824.html",
-  "tg:twentyfournews/335711",
-  "tg:RadarARM/83815",
-  "News.am:https://news.am/hy/news/1082515",
-  "Aravot.am:https://www.aravot.am/?p=1601567",
-  "168.am:https://168.am/?p=2538653",
-  "1in.am:https://www.1in.am/?p=3792349",
-  "News.am:https://news.am/hy/news/1082502",
-  "168.am:https://168.am/?p=2537474",
-  "News.am:https://news.am/hy/news/1082499",
   "168.am:https://168.am/?p=2538650",
   "1in.am:https://www.1in.am/?p=3792346",
   "News.am:https://news.am/hy/news/1082511",
@@ -2999,13 +2979,29 @@
   "tg:twentyfournews/336315",
   "tg:twentyfournews/336316",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/iranci-zinvvorakannern-amerikjan-13-rd-mqm-170-atsn-en-vorsacel-110736864.html",
-  "Factor.am:https://factor.am/?p=1093470"
+  "Factor.am:https://factor.am/?p=1093470",
+  "tg:shamshyan_com/59057",
+  "tg:twentyfournews/336320",
+  "News.am:https://news.am/hy/news/1083124",
+  "Aravot.am:https://www.aravot.am/?p=1602244",
+  "168.am:https://168.am/?p=2540640",
+  "1in.am:https://www.1in.am/?p=3793370",
+  "tg:shamshyan_com/59056",
+  "Aravot.am:https://www.aravot.am/?p=1602241",
+  "168.am:https://168.am/?p=2540638",
+  "1in.am:https://www.1in.am/?p=3793367",
+  "tg:twentyfournews/336318",
+  "Aravot.am:https://www.aravot.am/?p=1602242",
+  "tg:twentyfournews/336317",
+  "Aravot.am:https://www.aravot.am/?p=1601918",
+  "168.am:https://168.am/?p=2540619",
+  "tg:RadarARM/83930",
+  "168.am:https://168.am/?p=2540624",
+  "tg:fastsportstv/27307",
+  "tg:twentyfournews/336319",
+  "News.am:https://news.am/hy/news/1083121"
  ],
  "titles": [
-  "Ռոբերտ Քոչարյանը այսօր տեղափոխվել է հիվանդասենյակ. ԱՆ",
-  "Ադրբեջանը հայտարարել է, որ մինչև Սյունիք տանող ճանապարհի շինարարությունն ավարտվել է 97 տոկոսով",
-  "Վթարի պատճառով 4.5 ժամ ջուր չի լինելու Տավուշի մարզի Նոյեմբերյան քաղաքում",
-  "Ֆաբրիցիո Ռոմանոն մանրամասներ է հայտնել Հալանդի ապագայի մասին",
   "Մասիս Մելքոնյանի և Գևորգ Պողոսյանի լիազորությունների կասեցումից հետո դատարանում երկու թափուր տեղ է առաջացել․ ռեզերվային դատավոր չկա ",
   "35 մլրդ դրամի լրացուցիչ միջոցներ ենք նախատեսում պաշտոնյաների աշխատավարձերը բարձրացնելու համար",
   "🟨 Ըստ ուկրաինական ԶԼՄ-ների՝ Դնեպրի հիդրոէլեկտրակայանի տարածքում գտնվող կախովի կամուրջն ամբողջովին ավերվել է ՌԴ հարվածի հետևանքով։",
@@ -3301,7 +3297,11 @@
   "Բենզալցակայանների և հեղուկացված գազի լցակայանների գործունեություն է դադարեցվել",
   "Մալիի հարավում ուղևորատար ավտոբուսի հրդեհի հետևանքով 18 մարդ է զոհվել, 22-ը՝ վիրավորվել:",
   "Իրանցի զինվորականներն ամերիկյան 13-րդ MQM-170 ԱԹՍ–ն են որսացել",
-  "Սերբիայի պաշտպանական գործարանում պայթյունների պատճառը կարող էր լինել ԱԹՍ-ների հարձակումը, որի հետևում ռուսական հետախուզությունն է․ NYT"
+  "Սերբիայի պաշտպանական գործարանում պայթյունների պատճառը կարող էր լինել ԱԹՍ-ների հարձակումը, որի հետևում ռուսական հետախուզությունն է․ NYT",
+  "🟨 Անհայտ անձինք հրդեհել են Բեյրութի կենտրոնում գտնվող գլխավոր տոնածառը․ այն գրեթե ամբողջովին ոչնչացվել է։",
+  "🤩✨ Ավելի քան 9 տարի անց «Ռեալը» ժամանել է Լա Կորունյա` այս տարվա վերջին խաղում հյուրընկալվելու «Դեպորտիվոյին»:",
+  "Անգամ Սեդրակն է լսել ԱԱԾ խցում աղմուկը, նախագահ Քոչարյանի վիճակը կրիտիկական է եղել. Ագնեսա Խամոյան",
+  "Սեփական մեքենայով տեղաշարժվող մարդը կհայտնվի բարդ պայմաններում․ Ավինյան"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3324,30 +3324,22 @@
    "score": 5,
    "since": 1798019180.9091847
   },
-  "tg:fastsportstv/27307": {
-   "score": 5,
-   "since": 1798020101.9033315
-  },
   "Aravot.am:https://www.aravot.am/?p=1602238": {
    "score": 5,
    "since": 1798020101.9033315
   },
-  "1in.am:https://www.1in.am/?p=3793367": {
+  "Armsport.am:https://armsport.am/?p=616993": {
    "score": 5,
-   "since": 1798020101.9033315
-  },
-  "168.am:https://168.am/?p=2540619": {
-   "score": 5,
-   "since": 1798020101.9033315
+   "since": 1798021005.5315127
   }
  },
- "last_post": 1798020711.160269,
+ "last_post": 1798021554.1471689,
  "digest_last": {
   "ՀԷՑ": 1797945962.781585,
   "Վեոլիա Ջուր": 1795366029.3648093
  },
  "top_used": {
-  "2026-12-23": 13
+  "2026-12-23": 14
  },
- "last_sport": 1798019461.4011757
+ "last_sport": 1798021208.4638476
 }
