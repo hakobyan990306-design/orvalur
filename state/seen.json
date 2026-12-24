@@ -1,20 +1,5 @@
 {
  "seen": [
-  "ena:4b4916a1ea8e",
-  "ena:4f2b18bd67f6",
-  "ena:c4f4cf824ec9",
-  "ena:d0dbfb29f487",
-  "Aravot.am:https://www.aravot.am/?p=1601924",
-  "News.am:https://news.am/hy/news/1082825",
-  "tg:shamshyan_com/58999",
-  "tg:twentyfournews/336039",
-  "tg:RadarARM/83872",
-  "Hetq:https://hetq.am/hy/article/186468",
-  "Factor.am:https://factor.am/?p=1093039",
-  "Aravot.am:https://www.aravot.am/?p=1601927",
-  "168.am:https://168.am/?p=2539761",
-  "1in.am:https://www.1in.am/?p=3792879",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261222/menq-chenq-tshanachum-nran-vorpes-hff-nakhagah-faf-y-jvorkaefi-masin-110686920.html",
   "tg:shamshyan_com/58998",
   "tg:RadarARM/83871",
   "News.am:https://news.am/hy/news/1082840",
@@ -2999,10 +2984,24 @@
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261224/grushkvon-hh-despanin-e-nerkajacrel-mvoskvaji-dirqvorvoshumy-erevani-evraintegrman-shurj-agn-110778160.html",
   "Hetq:https://hetq.am/hy/article/186534",
   "168.am:https://168.am/?p=2541429",
-  "168.am:https://168.am/?p=2541260"
+  "168.am:https://168.am/?p=2541260",
+  "tg:RadarARM/83975",
+  "News.am:https://news.am/hy/news/1083415",
+  "Factor.am:https://factor.am/?p=1093903",
+  "168.am:https://168.am/?p=2541484",
+  "tg:twentyfournews/336549",
+  "News.am:https://news.am/hy/news/1083416",
+  "168.am:https://168.am/?p=2541481",
+  "1in.am:https://www.1in.am/?p=3793864",
+  "Hetq:https://hetq.am/hy/article/186467",
+  "News.am:https://news.am/hy/news/1083414",
+  "News.am:https://news.am/hy/news/1083413",
+  "News.am:https://news.am/hy/news/1083409",
+  "Hetq:https://hetq.am/hy/article/186541",
+  "tg:twentyfournews/336550",
+  "Hetq:https://hetq.am/hy/article/186542"
  ],
  "titles": [
-  "Զելենսկին զրուցել է Թրամփի հետ․ Ուկրաինան ակնկալում է փոխանակման շրջանակում ևս 700 մարդու տուն վերադարձնել",
   "Ուկրաինայի ԶՈՒ-ն առաջին անգամ ուկրաինական արտադրության բալիստիկ հրթիռ է կիրառել ռուսական թիրախը խոցելիս․ Զելենսկի",
   "Բելգրադի քաղաքապետին ձերբակալել են 820 հազար եվրո արժողությամբ առանձնատունը թաքցնելու գործով",
   "Թուրքիայում շենքի փլուզման հետևանքով զոհերի թիվը հասել է երկուսի․ յոթ ժամ անց փլատակների տակից փրկել են յոթամյա տղային",
@@ -3301,7 +3300,8 @@
   "Հայաստանում գրանցված աշխատատեղերի նոր ռեկորդ է արձանագրվել",
   "Արտառոց դեպք՝ Երևանում․ «BYD»-ի վարորդը վթարային իրավիճակ ստեղծելուց հետո զենքի նմանվող առարկա է պահել իրեն ազդանշան տված մեկ այլ վարորդի ուղղությամբ․ վերջինիս մայրը կանգնել է նրանց միջև՝ ասելով, որ ո",
   "Դադարեցնել աշխատանքները Ամուլսարի ոսկու հանքում և նոր ՇՄԱԳ իրականացնել. Բեռնի կոնվենցիայի մշտական կոմիտեի կոչը ՀՀ կառավարությանը",
-  "Գուտերեշը հայտարարել է, որ Եմենի Թաիզ քաղաքում 1 միլիոն մարդ հայտնվել է մարտական ​​գործողությունների թակարդում"
+  "Գուտերեշը հայտարարել է, որ Եմենի Թաիզ քաղաքում 1 միլիոն մարդ հայտնվել է մարտական ​​գործողությունների թակարդում",
+  "Անհայտ կորած քաղաքացիական անձանց ընտանիքները միանվագ կստանան 3 միլիոն 600 հազար դրամ, որից հետո աջակցությունը կդադարեցվի"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,8 +3319,21 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {},
- "last_post": 1798117462.0204685,
+ "pending": {
+  "1in.am:https://www.1in.am/?p=3793812": {
+   "score": 5,
+   "since": 1798117935.1041713
+  },
+  "Factor.am:https://factor.am/?p=1093882": {
+   "score": 5,
+   "since": 1798117935.1041713
+  },
+  "News.am:https://news.am/hy/news/1083411": {
+   "score": 5,
+   "since": 1798117935.1041713
+  }
+ },
+ "last_post": 1798117948.0812502,
  "digest_last": {
   "ՀԷՑ": 1798032018.0427835,
   "Վեոլիա Ջուր": 1795366029.3648093
