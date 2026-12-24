@@ -1,19 +1,5 @@
 {
  "seen": [
-  "News.am:https://news.am/hy/news/1082897",
-  "Factor.am:https://factor.am/?p=1093129",
-  "Armsport.am:https://armsport.am/?p=616915",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261222/aph-erkrneri-arajnvordnery-2-3-zham-zrucel-en-voch-pashtvonakan-mijavajrum-peskvov-110696180.html",
-  "1in.am:https://www.1in.am/?p=3792985",
-  "tg:twentyfournews/336103",
-  "tg:RadarARM/83883",
-  "tg:factoram/76398",
-  "News.am:https://news.am/hy/video/1082902",
-  "Aravot.am:https://www.aravot.am/?p=1602008",
-  "168.am:https://168.am/?p=2539959",
-  "tg:twentyfournews/336102",
-  "Factor.am:https://factor.am/?p=1093168",
-  "Aravot.am:https://www.aravot.am/?p=1602010",
   "168.am:https://168.am/?p=2539912",
   "tg:twentyfournews/336101",
   "tg:factoram/76396",
@@ -2999,10 +2985,23 @@
   "Armsport.am:https://armsport.am/?p=617076",
   "News.am:https://news.am/hy/news/1083479",
   "Factor.am:https://factor.am/?p=1094004",
-  "168.am:https://168.am/?p=2541471"
+  "168.am:https://168.am/?p=2541471",
+  "tg:twentyfournews/336608",
+  "tg:RadarARM/83987",
+  "Factor.am:https://factor.am/?p=1094013",
+  "Aravot.am:https://www.aravot.am/?p=1602582",
+  "168.am:https://168.am/?p=2541545",
+  "1in.am:https://www.1in.am/?p=3793899",
+  "tg:twentyfournews/336606",
+  "News.am:https://news.am/hy/news/1083474",
+  "168.am:https://168.am/?p=2541636",
+  "1in.am:https://www.1in.am/?p=3793975",
+  "168.am:https://168.am/?p=2541631",
+  "1in.am:https://www.1in.am/?p=3793890",
+  "News.am:https://news.am/hy/news/1083480",
+  "1in.am:https://www.1in.am/?p=3793851"
  ],
  "titles": [
-  "Երևանի մուտքերից մինչև մետրո՝ «էքսպրես» ավտոբուսներով. Ավինյանը նոր ծրագիր ներկայացրեց",
   "Երևանի դպրոցների օտարալեզու դասարանները պետք է դառնան ադապտացիոն. Ավինյան",
   "SpaceX-ի հրթիռն առաջին անգամ ամբողջությամբ անվնաս վերադարձել է Երկիր",
   "Հնդկաստանի ածխահանքում տեղի ունեցած պայթյունի հետևանքով տուժել է 26 մարդ, 8-ը ծայրահեղ ծանր վիճակում են",
@@ -3301,7 +3300,8 @@
   "BBC Sport-ը ներկայացրել է 2027 թվականի Ոսկե գնդակի հավակնորդների ցուցակը",
   "Հունվարի 1-ից հազարավոր քաղաքացիներ չեն կարող օգտվել մի շարք ծառայություններից. ՍԴ-ի կողմից անվավեր ճանաչված դրույթը «վերականգնվել է»",
   "Երևանի և 8 մարզի մի շարք հասցեներում էլեկտրաէներգիայի անջատումներ կլինեն",
-  "55-ամյա բնակչի տանը թմրամիջոց է հայտնաբերվել. 11 անձ ձերբակալվել է"
+  "55-ամյա բնակչի տանը թմրամիջոց է հայտնաբերվել. 11 անձ ձերբակալվել է",
+  "Պուտինը հայտարարել է Ուկրաինայի ավելի շատ տարածքներ գրավելու ծրագրերի մասին և Զելենսկուց պահանջել ապացուցել իր «լեգիտիմությունը»"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,17 +3319,8 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {
-  "1in.am:https://www.1in.am/?p=3793890": {
-   "score": 5,
-   "since": 1798136200.8247175
-  },
-  "1in.am:https://www.1in.am/?p=3793851": {
-   "score": 6,
-   "since": 1798136200.8247175
-  }
- },
- "last_post": 1798136782.9328399,
+ "pending": {},
+ "last_post": 1798137153.208707,
  "digest_last": {
   "ՀԷՑ": 1798118856.1458707,
   "Վեոլիա Ջուր": 1795366029.3648093
