@@ -1,28 +1,5 @@
 {
  "seen": [
-  "tg:RadarARM/83868",
-  "News.am:https://news.am/hy/news/1082810",
-  "tg:twentyfournews/336020",
-  "tg:RadarARM/83867",
-  "Factor.am:https://factor.am/?p=1093026",
-  "168.am:https://168.am/?p=2539691",
-  "tg:twentyfournews/336019",
-  "News.am:https://news.am/hy/video/1082808",
-  "168.am:https://168.am/?p=2539680",
-  "News.am:https://news.am/hy/news/1082809",
-  "1in.am:https://www.1in.am/?p=3792868",
-  "News.am:https://news.am/hy/news/1082807",
-  "Factor.am:https://factor.am/?p=1093028",
-  "168.am:https://168.am/?p=2539694",
-  "tg:shamshyan_com/58993",
-  "tg:twentyfournews/336024",
-  "Hetq:https://hetq.am/hy/article/186466",
-  "Factor.am:https://factor.am/?p=1093031",
-  "Aravot.am:https://www.aravot.am/?p=1601914",
-  "168.am:https://168.am/?p=2539676",
-  "1in.am:https://www.1in.am/?p=3792875",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261222/hff-nakhagahi-yntrutjuny-vorvosh-ishkhanakanneri-shrjanum-khutshap-e-arajacrel-zhvoghvovurd-110685317.html",
-  "tg:shamshyan_com/58992",
   "tg:twentyfournews/336023",
   "News.am:https://news.am/hy/news/1082815",
   "168.am:https://168.am/?p=2539685",
@@ -2999,11 +2976,32 @@
   "Aravot.am:https://www.aravot.am/?p=1602491",
   "tg:RadarARM/83971",
   "168.am:https://168.am/?p=2541408",
-  "tg:twentyfournews/336537"
+  "tg:twentyfournews/336537",
+  "tg:shamshyan_com/59119",
+  "tg:factoram/76455",
+  "Factor.am:https://factor.am/?p=1093899",
+  "Aravot.am:https://www.aravot.am/?p=1602493",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261224/hajastani-nerkajis-qaghaqakan-kursi-verjnakety-brnapetutjunn-e-ara-ajvazjan-110779762.html",
+  "tg:factoram/76454",
+  "News.am:https://news.am/hy/video/1083399",
+  "Hetq:https://hetq.am/hy/article/186465",
+  "Aravot.am:https://www.aravot.am/?p=1602492",
+  "168.am:https://168.am/?p=2541427",
+  "1in.am:https://www.1in.am/?p=3793887",
+  "tg:shamshyan_com/59117",
+  "News.am:https://news.am/hy/video/1083398",
+  "168.am:https://168.am/?p=2541425",
+  "tg:shamshyan_com/59111",
+  "tg:twentyfournews/336538",
+  "168.am:https://168.am/?p=2541423",
+  "tg:shamshyan_com/59106",
+  "News.am:https://news.am/hy/video/1083397",
+  "168.am:https://168.am/?p=2541420",
+  "News.am:https://news.am/hy/news/1083393",
+  "tg:twentyfournews/336541",
+  "168.am:https://168.am/?p=2541271"
  ],
  "titles": [
-  "Մայր Աթոռը դատապարտել է ԱԺ քննիչ հանձնաժողովի՝ եկեղեցու հասցեին հնչեցրած մեղադրանքները",
-  "Չինաստանը տիեզերքից հրթիռ է արձակել՝ անակնկալի բերելով ԱՄՆ-ին",
   "Պիերո Աուզիլիոն մերժել է «Մանչեսթեր Յունայթեդը»՝ «Տոտենհեմի» համար",
   "Իշխանությունը թող բացահայտի՝ ՌԴ-ի սպառնալիքը ինչ է, պայթյուննե՞ր է անելու, գա՞զն է թանկացնելու․ Դավիթ Պետրոսյան",
   "🟨 Խոսել եմ նախագահ Թրամփի հետ։ Կան լավ գաղափարներ, կփորձենք կյանքի կոչել։",
@@ -3301,7 +3299,9 @@
   "Ուսուցիչների կամավոր ատեստավորման սահմանված դեպքերում կկիրառվի 300 հազար դրամ դրույքաչափ",
   "🟨 Արարատ Միրզոյանը կարող է գալ Բաքու։ «3+3» ձևաչափով հանդիպումը տեղի կունենա Բաքվում՝ հաջորդ տարվա սկզբին։ ",
   "Պուտինը, Փաշինյանը և խաղի կանոնները․ սա ձեզ համար Մադուրոյին առևանգելը չէ. Մարկեդոնով",
-  "Գագիկ Խաչատրյանին պատգարակով բերեցին դատարան, ընթանում է դատական նիստը"
+  "Գագիկ Խաչատրյանին պատգարակով բերեցին դատարան, ընթանում է դատական նիստը",
+  "Ովքեր են «Վանքի Յուրայի» սպանության գործով ձերբակալվածները․ դատարանը որոշում ունի",
+  "Պակիստանում ահաբեկչական հարձակման հետևանքով առնվազն 14 մարդ է զոհվել"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3329,11 +3329,11 @@
    "since": 1798113370.7831478
   },
   "tg:RadarARM/83969": {
-   "score": 5,
+   "score": 6,
    "since": 1798113370.7831478
   },
   "168.am:https://168.am/?p=2541260": {
-   "score": 5,
+   "score": 6,
    "since": 1798113370.7831478
   },
   "Hetq:https://hetq.am/hy/article/186463": {
@@ -3343,15 +3343,55 @@
   "Factor.am:https://factor.am/?p=1093864": {
    "score": 5,
    "since": 1798114285.6423886
+  },
+  "Armsport.am:https://armsport.am/?p=617046": {
+   "score": 6,
+   "since": 1798115202.9591875
+  },
+  "News.am:https://news.am/hy/news/1083400": {
+   "score": 6,
+   "since": 1798115202.9591875
+  },
+  "Hetq:https://hetq.am/hy/article/186534": {
+   "score": 6,
+   "since": 1798115202.9591875
+  },
+  "1in.am:https://www.1in.am/?p=3793858": {
+   "score": 5,
+   "since": 1798115202.9591875
+  },
+  "tg:shamshyan_com/59118": {
+   "score": 5,
+   "since": 1798115202.9591875
+  },
+  "tg:twentyfournews/336540": {
+   "score": 5,
+   "since": 1798115202.9591875
+  },
+  "tg:twentyfournews/336539": {
+   "score": 7,
+   "since": 1798115202.9591875
+  },
+  "News.am:https://news.am/hy/news/1083395": {
+   "score": 6,
+   "since": 1798115202.9591875
+  },
+  "News.am:https://news.am/hy/news/1083394": {
+   "score": 5,
+   "since": 1798115202.9591875
+  },
+  "News.am:https://news.am/hy/news/1083396": {
+   "score": 6,
+   "since": 1798115202.9591875
   }
  },
- "last_post": 1798114914.8135788,
+ "last_post": 1798115355.4060738,
  "digest_last": {
   "ՀԷՑ": 1798032018.0427835,
   "Վեոլիա Ջուր": 1795366029.3648093
  },
  "top_used": {
-  "2026-12-24": 14
+  "2026-12-24": 15
  },
  "last_sport": 1798112484.033598
 }
