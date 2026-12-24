@@ -1,24 +1,5 @@
 {
  "seen": [
-  "tg:fastsport_am/2276",
-  "tg:twentyfournews/336082",
-  "Hetq:https://hetq.am/hy/article/186410",
-  "Aravot.am:https://www.aravot.am/?p=1601975",
-  "168.am:https://168.am/?p=2539898",
-  "tg:fastsport_am/2275",
-  "tg:twentyfournews/336081",
-  "168.am:https://168.am/?p=2539895",
-  "tg:twentyfournews/336080",
-  "168.am:https://168.am/?p=2539891",
-  "tg:twentyfournews/336076",
-  "168.am:https://168.am/?p=2539888",
-  "168.am:https://168.am/?p=2539881",
-  "tg:factoram/76393",
-  "Hetq:https://hetq.am/hy/article/186408",
-  "Aravot.am:https://www.aravot.am/?p=1601981",
-  "tg:fastsport_am/2278",
-  "tg:RadarARM/83880",
-  "tg:twentyfournews/336088",
   "tg:mil_armenia/20022",
   "News.am:https://news.am/hy/news/1082886",
   "Factor.am:https://factor.am/?p=1093058",
@@ -2999,12 +2980,28 @@
   "tg:shamshyan_com/59133",
   "tg:fastsportstv/27289",
   "News.am:https://news.am/hy/news/1083464",
-  "Factor.am:https://factor.am/?p=1093974"
+  "Factor.am:https://factor.am/?p=1093974",
+  "tg:shamshyan_com/59134",
+  "tg:twentyfournews/336592",
+  "tg:RadarARM/83983",
+  "News.am:https://news.am/hy/video/1083466",
+  "Hetq:https://hetq.am/hy/article/186471",
+  "Factor.am:https://factor.am/?p=1093995",
+  "Aravot.am:https://www.aravot.am/?p=1602571",
+  "168.am:https://168.am/?p=2541595",
+  "1in.am:https://www.1in.am/?p=3793968",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261224/rusastany-ukrainaji-het-haverzhakan-khaghaghutjun-e-uzum-putin-110790961.html",
+  "tg:twentyfournews/336590",
+  "Aravot.am:https://www.aravot.am/?p=1602564",
+  "168.am:https://168.am/?p=2541445",
+  "1in.am:https://www.1in.am/?p=3793875",
+  "1in.am:https://www.1in.am/?p=3793869",
+  "News.am:https://news.am/hy/news/1083456",
+  "Armsport.am:https://armsport.am/?p=617040",
+  "Armsport.am:https://armsport.am/?p=617069",
+  "Hetq:https://hetq.am/hy/article/186470"
  ],
  "titles": [
-  "Ռուսական զորքերը զանգվածային հարված են հասցրել Ուկրաինայի ՌԱՀ-ի ձեռնարկություններին. ՌԴ ՊՆ",
-  "ԱՄՆ-ն Իրանի դեմ անհապաղ գործողությունների ծրագրեր չունի, հայտարարել է Դոնալդ Թրամփը։",
-  "Կաջակցեմ, եթե Իսրայելը որոշի վերջ տալ «Համասին». Թրամփ",
   "Ֆլիկը տրանսֆերային խնդրանքով դիմել է Բարսելոնայի ղեկավարությանը",
   "Փրկարարներն արգելափակումից դուրս են բերել 55 տրանսպորտային միջոց և օգնություն ցույց տվել 107 քաղաքացու",
   "Բելգորոդի մարզում 1 օրում Ուկրաինայի ԶՈւ-ի հարվածների հետևանքով վիրավորվել է 15 մարդ",
@@ -3301,7 +3298,10 @@
   "Զելենսկին հայտնել է ռուսական կողմից հրադադարի խախտումների մասին՝ չնայած ընդհանուր իրավիճակը հանգիստ է",
   "Ավտովթար՝ Կոտայքի մարզում․ Եղվարդ-Նոր Գեղի ավտոճանապարհին «BMW»-ն դուրս է եկել ճանապարհի երթևեկելի գոտուց, բախվել գազատար խողովակներին, կոտրել դրանք և հայտնվել ապառաժ քարերի վրա․ ՖՈՏՈՌԵՊՈՐՏԱԺ",
   "⚪👑 Այս տարվա վերջին տնային խաղում Մադրիդի «Ռեալը» հյուրընկալելու է «Օսասունային», որին «Սանտիագո Բեռնաբեուում» վերջին անգամ պարտվել է 2004 թվականին:",
-  "Թուրքիայում ՀՀ սահման տանող ճանապարհին շարունակվում են շինարարական աշխատանքները"
+  "Թուրքիայում ՀՀ սահման տանող ճանապարհին շարունակվում են շինարարական աշխատանքները",
+  "Դամասկոսում տաքսի են պայթեցրել, երկու մարդ է զոհվել",
+  "Diario SPORT. Բարսելոնայի պաշտպանը նոր ակումբ է ընտրել",
+  "Տրանսպորտի շաբաթական փաթեթի արժեքը կնվազի, իսկ թանգարանների մուտքի վճարը կկրկնապատկվի"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,13 +3319,8 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {
-  "Armsport.am:https://armsport.am/?p=617069": {
-   "score": 5,
-   "since": 1798128910.5404532
-  }
- },
- "last_post": 1798130208.6525593,
+ "pending": {},
+ "last_post": 1798131006.166096,
  "digest_last": {
   "ՀԷՑ": 1798118856.1458707,
   "Վեոլիա Ջուր": 1795366029.3648093
@@ -3333,5 +3328,5 @@
  "top_used": {
   "2026-12-24": 15
  },
- "last_sport": 1798129992.6699615
+ "last_sport": 1798130864.4320126
 }
