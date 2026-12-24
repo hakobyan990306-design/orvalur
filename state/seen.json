@@ -1,18 +1,5 @@
 {
  "seen": [
-  "tg:mil_armenia/20022",
-  "News.am:https://news.am/hy/news/1082886",
-  "Factor.am:https://factor.am/?p=1093058",
-  "Aravot.am:https://www.aravot.am/?p=1601988",
-  "168.am:https://168.am/?p=2539923",
-  "1in.am:https://www.1in.am/?p=3792961",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261222/ghazakhstanjan-shurj-10-ynkerutjun-qnnarkum-e-tripp-nakhagtsin-mianalu-tarberaky-110692036.html",
-  "tg:twentyfournews/336087",
-  "News.am:https://news.am/hy/news/1082890",
-  "Factor.am:https://factor.am/?p=1093119",
-  "Aravot.am:https://www.aravot.am/?p=1601984",
-  "168.am:https://168.am/?p=2539920",
-  "tg:twentyfournews/336086",
   "News.am:https://news.am/hy/video/1082887",
   "Factor.am:https://factor.am/?p=1093151",
   "Aravot.am:https://www.aravot.am/?p=1601985",
@@ -2999,11 +2986,22 @@
   "News.am:https://news.am/hy/news/1083456",
   "Armsport.am:https://armsport.am/?p=617040",
   "Armsport.am:https://armsport.am/?p=617069",
-  "Hetq:https://hetq.am/hy/article/186470"
+  "Hetq:https://hetq.am/hy/article/186470",
+  "tg:shamshyan_com/59137",
+  "News.am:https://news.am/hy/news/1083458",
+  "Hetq:https://hetq.am/hy/article/186545",
+  "Factor.am:https://factor.am/?p=1093946",
+  "168.am:https://168.am/?p=2541610",
+  "1in.am:https://www.1in.am/?p=3793848",
+  "tg:shamshyan_com/59135",
+  "tg:twentyfournews/336593",
+  "168.am:https://168.am/?p=2541607",
+  "168.am:https://168.am/?p=2541318",
+  "168.am:https://168.am/?p=2541612",
+  "tg:twentyfournews/336594",
+  "1in.am:https://www.1in.am/?p=3793759"
  ],
  "titles": [
-  "Ֆլիկը տրանսֆերային խնդրանքով դիմել է Բարսելոնայի ղեկավարությանը",
-  "Փրկարարներն արգելափակումից դուրս են բերել 55 տրանսպորտային միջոց և օգնություն ցույց տվել 107 քաղաքացու",
   "Բելգորոդի մարզում 1 օրում Ուկրաինայի ԶՈւ-ի հարվածների հետևանքով վիրավորվել է 15 մարդ",
   "Արտառոց դեպք՝ Լոռու մարզում․ դպրոցներից մեկում 12 և 14 տարեկան քույրերը վիճաբանել են 12-ամյա համադասարանցու հետ, միջամտել են նաև այլ աշակերտներ և ոտքերով ու ձեռքերով հարվածներ են հասցրել նրան",
   "Արարատում վեճի ժամանակ տղամարդը սպառնացել է կրակել․ հայր ու որդի ձերբակալվել են, վեճը կանխվել է",
@@ -3301,7 +3299,9 @@
   "Թուրքիայում ՀՀ սահման տանող ճանապարհին շարունակվում են շինարարական աշխատանքները",
   "Դամասկոսում տաքսի են պայթեցրել, երկու մարդ է զոհվել",
   "Diario SPORT. Բարսելոնայի պաշտպանը նոր ակումբ է ընտրել",
-  "Տրանսպորտի շաբաթական փաթեթի արժեքը կնվազի, իսկ թանգարանների մուտքի վճարը կկրկնապատկվի"
+  "Տրանսպորտի շաբաթական փաթեթի արժեքը կնվազի, իսկ թանգարանների մուտքի վճարը կկրկնապատկվի",
+  "Դեկտեմբերի 24-ի դրությամբ ՀՀ պետական բյուջեի հարկային մուտքերը գերազանցել են 3 տրլն դրամը",
+  "Փաշինյանը հայտարարում է՝ ուսման վարձի պատճառով ոչ մի առաջադիմող ուսանող չպետք է զրկվի կրթությունից"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798131006.166096,
+ "last_post": 1798131776.3891144,
  "digest_last": {
   "ՀԷՑ": 1798118856.1458707,
   "Վեոլիա Ջուր": 1795366029.3648093
