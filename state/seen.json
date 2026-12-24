@@ -1,18 +1,5 @@
 {
  "seen": [
-  "News.am:https://news.am/hy/news/1082891",
-  "Aravot.am:https://www.aravot.am/?p=1601991",
-  "168.am:https://168.am/?p=2539926",
-  "1in.am:https://www.1in.am/?p=3793020",
-  "tg:twentyfournews/336089",
-  "News.am:https://news.am/hy/news/1082823",
-  "1in.am:https://www.1in.am/?p=3793017",
-  "tg:twentyfournews/336090",
-  "News.am:https://news.am/hy/news/1082892",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261222/rd-zun-verahskvoghutjun-e-hastatel-starvokvosjanvovskvoje-ev-malakhvovvo-bnakavajreri-nkatmamb-110692719.html",
-  "tg:twentyfournews/336094",
-  "News.am:https://news.am/hy/video/1082895",
-  "Factor.am:https://factor.am/?p=1093133",
   "Aravot.am:https://www.aravot.am/?p=1601998",
   "168.am:https://168.am/?p=2539938",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261222/mankaparteznerum-kgvortsen-vtsharvovi-tsarajutjunner-tangaranneri-tvomsery-krknaki-ktankanan-110695057.html",
@@ -2999,12 +2986,22 @@
   "News.am:https://news.am/hy/news/1083472",
   "tg:shamshyan_com/59138",
   "168.am:https://168.am/?p=2541618",
-  "News.am:https://news.am/hy/news/1083471"
+  "News.am:https://news.am/hy/news/1083471",
+  "tg:factoram/76459",
+  "Armsport.am:https://armsport.am/?p=617080",
+  "News.am:https://news.am/hy/news/1083465",
+  "Factor.am:https://factor.am/?p=1093998",
+  "1in.am:https://www.1in.am/?p=3793735",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261224/patmakan-haghtanak-anahit-arvojany-nvatshel-e-ibo-varkatsvov-ashkharhi-chempivoni-titghvosy-110792353.html",
+  "tg:twentyfournews/336599",
+  "168.am:https://168.am/?p=2541621",
+  "168.am:https://168.am/?p=2540807",
+  "tg:twentyfournews/336601",
+  "1in.am:https://www.1in.am/?p=3793884",
+  "Aravot.am:https://www.aravot.am/?p=1602578",
+  "168.am:https://168.am/?p=2541452"
  ],
  "titles": [
-  "🟨 Նուբարաշենի աղբավայրի մասով ամբողջապես փոխել ենք եղած իրավիճակը։ Խնդիրները, որ առաջանում էին նախորդ տարներին՝ մեծ ծավալի հրդեհները, 2026թ. չունեցանք։ ",
-  "💣💥 ԱՊԼ-ի 16-րդ տուրի կենտրոնական խաղում «Արսենալը» հյուրընկալելու է «Մանչեսթեր Յունայթեդին», որը հաղթանակով է ավարտել «Էմիրեյթս» կատարած նախորդ այցը:",
-  "Կիվուն բացատրել է Ինտերի պարտությունը Իտալիայի Սուպերգավաթի եզրափակիչում",
   "Չինաստանում 3 մարդ ուղտերի MERS վիրուսով է վարակվել, մեկը մահացել է․ վարակի տարածման մեխանիզմը դեռ պարզ չէ",
   "Ամերիկյան կործանիչը հարվածել է Իրանի ծովային շրջափակումը խախտած նավին",
   "Թրամփը մոտ ժամանակներս Կուբայում ռազմական գործողություն իրականացնելու անհրաժեշտություն չի տեսնում",
@@ -3301,7 +3298,10 @@
   "Այս տարի ևս ԶՈՒ ամբողջ անձնակազմը կստանա պարգևավճար. ՊՆ խոսնակ",
   "Ավտովթար՝ Արագածոտնի մարզում․ Ուշիի ոլորաններում բախվել են «Աշտարակ» բժշկական կենտրոնի շտապօգնության ավտոմեքենան և «Opel Zafira»-ն․ բուժքույրը հետազոտման նպատակով դիմել է հիվանդանոց, ապա մեկնել նոր կա",
   "Պուտին․ Ռուսաստանը կշարունակի առաջխաղացումը Դոնբասում և Նովոռոսիայում",
-  "Թուրքիան և Իրաքը 17 միլիարդ դոլարի տրանսպորտային միջանցքի ֆինանսավորման համաձայնագիր են ստորագրել"
+  "Թուրքիան և Իրաքը 17 միլիարդ դոլարի տրանսպորտային միջանցքի ֆինանսավորման համաձայնագիր են ստորագրել",
+  "Պատմական հաղթանակ հայկական բռնցքամարտի համար. Անահիտ Արոյանը նվաճել է IBO վարկածով աշխարհի չեմպիոնի տիտղոսը:",
+  "Մեր պատկերասրահում պահվող Դոնատելլոյի գլուխգործոցը «կհյուրընկալվի» Իտալիայում",
+  "Մոսկվայի ուղերձը Երևանին՝ Փաշինյանի պետերբուրգյան այցից անմիջապես հետո"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798133866.6209934,
+ "last_post": 1798134735.4947622,
  "digest_last": {
   "ՀԷՑ": 1798118856.1458707,
   "Վեոլիա Ջուր": 1795366029.3648093
