@@ -1,16 +1,5 @@
 {
  "seen": [
-  "1in.am:https://www.1in.am/?p=3792940",
-  "News.am:https://news.am/hy/video/1082858",
-  "News.am:https://news.am/hy/news/1082860",
-  "tg:fastsportstv/27289",
-  "1in.am:https://www.1in.am/?p=3792927",
-  "168.am:https://168.am/?p=2539709",
-  "tg:twentyfournews/336067",
-  "News.am:https://news.am/hy/video/1082872",
-  "Hetq:https://hetq.am/hy/article/186409",
-  "Factor.am:https://factor.am/?p=1093095",
-  "Aravot.am:https://www.aravot.am/?p=1601950",
   "1in.am:https://www.1in.am/?p=3792952",
   "tg:shamshyan_com/59004",
   "tg:twentyfournews/336066",
@@ -2999,11 +2988,20 @@
   "Factor.am:https://factor.am/?p=1093951",
   "News.am:https://news.am/hy/news/1083441",
   "1in.am:https://www.1in.am/?p=3793827",
-  "News.am:https://news.am/hy/news/1083448"
+  "News.am:https://news.am/hy/news/1083448",
+  "tg:shamshyan_com/59126",
+  "tg:twentyfournews/336572",
+  "News.am:https://news.am/hy/video/1083450",
+  "Aravot.am:https://www.aravot.am/?p=1602541",
+  "168.am:https://168.am/?p=2541310",
+  "1in.am:https://www.1in.am/?p=3793830",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261224/avtvopahestamaser-en-vatsharel-aranc-hdm-ktrvon-tramadrelu-pek-110785616.html",
+  "News.am:https://news.am/hy/news/1083444",
+  "Aravot.am:https://www.aravot.am/?p=1602544",
+  "Factor.am:https://factor.am/?p=1093924",
+  "tg:twentyfournews/336571"
  ],
  "titles": [
-  "ԿԳՄՍՆ-ից 52,3 մլն դրամի «քեշբեք» կոմերցիոն ֆիլմերին՝ իշխանական պատգամավորի ամուսնու տնօրինած հիմնադրամի միջոցով",
-  "🎥 Իտալիայի Սուպերգավաթ. Լացիոն Միլանում հաղթեց Ինտերին՝ 6-րդ անգամ նվաճելով տիտղոսը",
   "Լույս չի լինելու",
   "ԱՄՆ Պետդեպարտամենտը նախազգուշացրել է Մերձավոր Արևելքում գտնվող ամերիկացիներին",
   "Ձերբակալվել է թմրամիջոց իրացրած տղամարդը",
@@ -3301,7 +3299,9 @@
   "Վերաքննիչ դատարանը մերժել է Ալեն Սիմոնյանի բողոքը. Գեղամ Մանուկյանի խոսքերը զրպարտություն չեն համարվել",
   "ԿԺԴՀ-ն 2026 թվականին գրեթե ամբողջությամբ դադարեցրել է Ռուսաստանին զենքի մատակարարումները. Bloomberg",
   "ԱՄՆ-ն ու Չինաստանը ևս վեց ամսով երկարաձգել են առևտրային «հրադադարը»",
-  "7 ծառայող հեռացվել է ՆԳՆ–ից"
+  "7 ծառայող հեռացվել է ՆԳՆ–ից",
+  "Հայաստանն Ադրբեջան է մատակարարել գրեթե 100,000 դոլարի ալյումինե արտադրանք",
+  "Ուկրաինան Համաշխարհային բանկից ստացել է մոտ 1,2 միլիարդ դոլար"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798123845.6681566,
+ "last_post": 1798124533.0032322,
  "digest_last": {
   "ՀԷՑ": 1798118856.1458707,
   "Վեոլիա Ջուր": 1795366029.3648093
