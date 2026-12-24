@@ -1,19 +1,5 @@
 {
  "seen": [
-  "News.am:https://news.am/hy/news/1082642",
-  "Factor.am:https://factor.am/?p=1092648",
-  "News.am:https://news.am/hy/news/1082641",
-  "News.am:https://news.am/hy/news/1082640",
-  "News.am:https://news.am/hy/news/1082639",
-  "News.am:https://news.am/hy/news/1082632",
-  "News.am:https://news.am/hy/news/1082634",
-  "Armsport.am:https://armsport.am/?p=616837",
-  "tg:twentyfournews/335853",
-  "News.am:https://news.am/hy/news/1082638",
-  "tg:twentyfournews/335845",
-  "tg:twentyfournews/335858",
-  "Armsport.am:https://armsport.am/?p=616856",
-  "Factor.am:https://factor.am/?p=1092727",
   "Aravot.am:https://www.aravot.am/?p=1601719",
   "168.am:https://168.am/?p=2539123",
   "1in.am:https://www.1in.am/?p=3792580",
@@ -2999,10 +2985,23 @@
   "tg:twentyfournews/336424",
   "News.am:https://news.am/hy/news/1083252",
   "News.am:https://news.am/hy/news/1083258",
-  "News.am:https://news.am/hy/news/1083257"
+  "News.am:https://news.am/hy/news/1083257",
+  "tg:twentyfournews/336428",
+  "tg:RadarARM/83950",
+  "News.am:https://news.am/hy/news/1083268",
+  "Aravot.am:https://www.aravot.am/?p=1602379",
+  "1in.am:https://www.1in.am/?p=3793564",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261224/gripi-ev-virusneri-inch-tesakner-en-shrjanarvum-hajastanum-110744555.html",
+  "tg:twentyfournews/336427",
+  "tg:RadarARM/83949",
+  "News.am:https://news.am/hy/news/1083253",
+  "1in.am:https://www.1in.am/?p=3793585",
+  "tg:twentyfournews/336426",
+  "News.am:https://news.am/hy/news/1083267",
+  "News.am:https://news.am/hy/news/1083260",
+  "News.am:https://news.am/hy/news/1083259"
  ],
  "titles": [
-  "Ռոբերտ Քոչարյանին տարել են կալանքի և կալանքից վերադարձրել են վերակենդանացման բաժանմունք. Տաթևիկ Սողոյան",
   "⚪👑 Այս տարվա վերջին տնային խաղում Մադրիդի «Ռեալը» հյուրընկալելու է «Օսասունային», որին «Սանտիագո Բեռնաբեուում» վերջին անգամ պարտվել է 2004 թվականին:",
   "Մերցն Ուկրաինայում խաղաղության ձեռքբերումը հնարավոր է համարում 2027 թվականի գարնանը",
   "Սուրբ Ծննդին ընդառաջ Եվրամիության գազի պահեստները կիսադատարկ են",
@@ -3301,7 +3300,8 @@
   "Անակնկա՞լ The Guardian-ից․ Վիտինյան, Ռաֆինյան և Ռայսը դուրս են մնացել տարվա թոփ-10-ից",
   "Սրվում են թուրք-ադրբեջանական հարաբերությունները. «Փաստ»",
   "Բրազիլիան դատապարտել է Կուբայի դեմ ուժի հնարավոր կիրառման վերաբերյալ ԱՄՆ-ի հայտարարությունները",
-  "Թրամփը Ռուսաստանի և Ուկրաինայի միջև Սուրբ Ծննդյան զինադադարը խաղաղությանն ուղղված կարևոր քայլ է անվանել"
+  "Թրամփը Ռուսաստանի և Ուկրաինայի միջև Սուրբ Ծննդյան զինադադարը խաղաղությանն ուղղված կարևոր քայլ է անվանել",
+  "ԱՄՆ-ն ու Չինաստանը երկարաձգել են առևտրային զինադադարը մինչև 2027–ի հուլիսի 10-ը"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798088057.010425,
+ "last_post": 1798088648.0922217,
  "digest_last": {
   "ՀԷՑ": 1798032018.0427835,
   "Վեոլիա Ջուր": 1795366029.3648093
