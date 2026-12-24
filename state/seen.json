@@ -1,21 +1,5 @@
 {
  "seen": [
-  "Aravot.am:https://www.aravot.am/?p=1601998",
-  "168.am:https://168.am/?p=2539938",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261222/mankaparteznerum-kgvortsen-vtsharvovi-tsarajutjunner-tangaranneri-tvomsery-krknaki-ktankanan-110695057.html",
-  "News.am:https://news.am/hy/news/1082893",
-  "Aravot.am:https://www.aravot.am/?p=1602000",
-  "168.am:https://168.am/?p=2539933",
-  "Aravot.am:https://www.aravot.am/?p=1601995",
-  "Aravot.am:https://www.aravot.am/?p=1601996",
-  "tg:twentyfournews/336093",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261222/hh-bankeri-shahabazhinneri-harkumy-hetadzgvec-ynddimutjuny-dem-e-nvor-kargavvorumnerin--110694899.html",
-  "tg:twentyfournews/336097",
-  "tg:RadarARM/83882",
-  "News.am:https://news.am/hy/video/1082900",
-  "Aravot.am:https://www.aravot.am/?p=1602004",
-  "168.am:https://168.am/?p=2539725",
-  "1in.am:https://www.1in.am/?p=3792930",
   "tg:twentyfournews/336096",
   "News.am:https://news.am/hy/video/1082898",
   "Aravot.am:https://www.aravot.am/?p=1602005",
@@ -2999,12 +2983,25 @@
   "tg:twentyfournews/336601",
   "1in.am:https://www.1in.am/?p=3793884",
   "Aravot.am:https://www.aravot.am/?p=1602578",
-  "168.am:https://168.am/?p=2541452"
+  "168.am:https://168.am/?p=2541452",
+  "tg:shamshyan_com/59140",
+  "tg:twentyfournews/336604",
+  "tg:RadarARM/83984",
+  "News.am:https://news.am/hy/video/1083476",
+  "Hetq:https://hetq.am/hy/article/186546",
+  "Factor.am:https://factor.am/?p=1094009",
+  "168.am:https://168.am/?p=2541625",
+  "tg:shamshyan_com/59139",
+  "tg:twentyfournews/336603",
+  "Factor.am:https://factor.am/?p=1093984",
+  "Aravot.am:https://www.aravot.am/?p=1602576",
+  "tg:twentyfournews/336602",
+  "1in.am:https://www.1in.am/?p=3793742",
+  "Aravot.am:https://www.aravot.am/?p=1602580",
+  "News.am:https://news.am/hy/news/1083467",
+  "168.am:https://168.am/?p=2541624"
  ],
  "titles": [
-  "Չինաստանում 3 մարդ ուղտերի MERS վիրուսով է վարակվել, մեկը մահացել է․ վարակի տարածման մեխանիզմը դեռ պարզ չէ",
-  "Ամերիկյան կործանիչը հարվածել է Իրանի ծովային շրջափակումը խախտած նավին",
-  "Թրամփը մոտ ժամանակներս Կուբայում ռազմական գործողություն իրականացնելու անհրաժեշտություն չի տեսնում",
   "Ադրբեջանի բանտային հիվանդանոցում մահացել է Meydan TV-ի գործով անցնող ընդդիմադիր լրագրող Նաթիգ Ջավադլին",
   "Նավթի գներն աճել են",
   "Քրեական ոստիկանները հայտնաբերեցին սպանության փորձի և խուլիգանության մեղադրանքներով հետախուզվողին",
@@ -3301,7 +3298,10 @@
   "Թուրքիան և Իրաքը 17 միլիարդ դոլարի տրանսպորտային միջանցքի ֆինանսավորման համաձայնագիր են ստորագրել",
   "Պատմական հաղթանակ հայկական բռնցքամարտի համար. Անահիտ Արոյանը նվաճել է IBO վարկածով աշխարհի չեմպիոնի տիտղոսը:",
   "Մեր պատկերասրահում պահվող Դոնատելլոյի գլուխգործոցը «կհյուրընկալվի» Իտալիայում",
-  "Մոսկվայի ուղերձը Երևանին՝ Փաշինյանի պետերբուրգյան այցից անմիջապես հետո"
+  "Մոսկվայի ուղերձը Երևանին՝ Փաշինյանի պետերբուրգյան այցից անմիջապես հետո",
+  "ՄԱԿ-ում ներկայացրել են աշխարհում ճանապարհատրանսպորտային պատահարներից մահացության ցուցանիշները",
+  "Երվանդ Քոչարի հայտնաբերած Կուրբեի գլուխգործոցը «վերադարձել» է Հայաստանի ազգային պատկերասրահ. Մարինա Հակոբյան",
+  "ԱՄՆ-ի սպառնալիքների պայմաններում երկխոսությունն արդյունք չի տա. Փեզեշքիան"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798134735.4947622,
+ "last_post": 1798135594.6407306,
  "digest_last": {
   "ՀԷՑ": 1798118856.1458707,
   "Վեոլիա Ջուր": 1795366029.3648093
