@@ -1,24 +1,5 @@
 {
  "seen": [
-  "ena:3c8fd4506c40",
-  "ena:65883a3ecbe8",
-  "ena:9636253ab275",
-  "ena:7f29ba3da2b5",
-  "ena:466370b42b34",
-  "ena:c782f87b5477",
-  "ena:2ec6caa85712",
-  "ena:e7945426e6eb",
-  "ena:1bdb122aa9b3",
-  "tg:shamshyan_com/58989",
-  "tg:fastsport_am/2273",
-  "tg:twentyfournews/336001",
-  "tg:RadarARM/83860",
-  "tg:factoram/76388",
-  "Armsport.am:https://armsport.am/?p=616898",
-  "News.am:https://news.am/hy/news/1082781",
-  "Hetq:https://hetq.am/hy/article/186461",
-  "Factor.am:https://factor.am/?p=1093001",
-  "Aravot.am:https://www.aravot.am/?p=1601911",
   "168.am:https://168.am/?p=2539663",
   "1in.am:https://www.1in.am/?p=3792703",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261221/sjuniqvov-ancnvogh-mijancqi-antrampvolvogia-isk-vortegh-en-hajastani-shahery-110669158.html",
@@ -2999,11 +2980,28 @@
   "168.am:https://168.am/?p=2541232",
   "Hetq:https://hetq.am/hy/article/186450",
   "News.am:https://news.am/hy/news/1083346",
-  "Aravot.am:https://www.aravot.am/?p=1602443"
+  "Aravot.am:https://www.aravot.am/?p=1602443",
+  "tg:twentyfournews/336507",
+  "News.am:https://news.am/hy/news/1083326",
+  "Hetq:https://hetq.am/hy/article/186529",
+  "Factor.am:https://factor.am/?p=1093841",
+  "Aravot.am:https://www.aravot.am/?p=1602452",
+  "168.am:https://168.am/?p=2541268",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261224/kesgisheric-i-ver-ukrainaji-zinuzhy-346-angam-khakhtel-e-hradadary-rd-pn-110772903.html",
+  "tg:twentyfournews/336506",
+  "News.am:https://news.am/hy/news/1083348",
+  "Aravot.am:https://www.aravot.am/?p=1602449",
+  "168.am:https://168.am/?p=2541263",
+  "tg:twentyfournews/336505",
+  "168.am:https://168.am/?p=2541257",
+  "News.am:https://news.am/hy/video/1083349",
+  "168.am:https://168.am/?p=2541246",
+  "News.am:https://news.am/hy/video/1083350",
+  "1in.am:https://www.1in.am/?p=3793695",
+  "Aravot.am:https://www.aravot.am/?p=1602448",
+  "1in.am:https://www.1in.am/?p=3793732"
  ],
  "titles": [
-  "Ալոնսոն պատասխանել է Նևիլին, որը Չելսիի ֆուտբոլիստներին անվանել էր միամիտ և անհասուն",
-  "Լույսի անջատումներ՝ Երևանի Կենտրոն վարչական շրջան, դեկտեմբերի 23-ին; Երևանի Արաբկիր վարչական շրջան, դեկտեմբերի 23-ին; Երևանի Քանաքեռ-Զեյթուն վարչական շրջան, դեկտեմբերի 23-ին",
   "Այսօր կայանալիք Թրամփի և Իսրայելի նոր վարչապետի առաջին հանդիպմանը կքննարկվեն Իրանի, Գազայի, Սիրիայի և Լիբանանի շուրջ ստեղծված իրավիճակն ու ԱՄՆ ռազմական աջակցությունը",
   "2027թ.-ից էլեկտրական մեքենաների կայանումը Երևանի «կարմիր գծերում» կդառնա վճարովի",
   "103 տարեկանում Կրասնոդարում մահացել է Ստալինգրադի ճակատամարտի վերջին մասնակիցը՝ Հայկազ Հովսեփյանը",
@@ -3301,7 +3299,9 @@
   "Կանադան կանչել է Ռուսաստանի դեսպանին՝ Կիևում դիվանագետների բնակության շենքին հարվածից հետո",
   "Եթե ԵԱՏՄ սահմանափակումների հարցը մինչև հունվարի կեսը չլուծվի, ՀՀ-ն դատարան կդիմի․ Պապոյան",
   "Երկրաշարժ Վան քաղաքից 55 կմ հյուսիս-արևելք",
-  "Արգիշտիխինիլիի պեղումների ժամանակ հայտնաբերել են 2700 տարվա վաղեմության ուրարտական հացատուն և թոնիր հիշեցնող վառարաններ"
+  "Արգիշտիխինիլիի պեղումների ժամանակ հայտնաբերել են 2700 տարվա վաղեմության ուրարտական հացատուն և թոնիր հիշեցնող վառարաններ",
+  "«Եկեք նայենք հետ՝ ինչ-որ մեկի ոտքերի՞ն են ԵԱՏՄ այդ սահմանափակումները»․ Նիկոլ Փաշինյան",
+  "Աֆղանստանը հայտարարել է Պակիստանին ավիահարվածներ հասցնելու մասին. Իսլամաբադը հերքել է այս պնդումը"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3325,7 +3325,7 @@
    "since": 1798100527.7075317
   }
  },
- "last_post": 1798107215.7658677,
+ "last_post": 1798108066.1247125,
  "digest_last": {
   "ՀԷՑ": 1798032018.0427835,
   "Վեոլիա Ջուր": 1795366029.3648093
