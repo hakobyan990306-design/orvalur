@@ -1,22 +1,5 @@
 {
  "seen": [
-  "News.am:https://news.am/hy/news/1082974",
-  "tg:twentyfournews/336182",
-  "tg:RadarARM/83899",
-  "tg:fastsportstv/27304",
-  "News.am:https://news.am/hy/news/1082980",
-  "Aravot.am:https://www.aravot.am/?p=1602119",
-  "168.am:https://168.am/?p=2540284",
-  "1in.am:https://www.1in.am/?p=3793209",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261222/skzbunqajin-qnnarkum-e-hasunacel-lukashenkvon-navti-u-gazi-miasnakan-shukaji-masin-110715583.html",
-  "tg:twentyfournews/336181",
-  "tg:fastsportstv/27294",
-  "Aravot.am:https://www.aravot.am/?p=1602116",
-  "168.am:https://168.am/?p=2540086",
-  "1in.am:https://www.1in.am/?p=3793136",
-  "tg:twentyfournews/336180",
-  "tg:twentyfournews/336179",
-  "Factor.am:https://factor.am/?p=1093203",
   "News.am:https://news.am/hy/news/1082977",
   "Factor.am:https://factor.am/?p=1093343",
   "tg:shamshyan_com/59027",
@@ -2999,10 +2982,26 @@
   "tg:shamshyan_com/59159",
   "News.am:https://news.am/hy/news/1083566",
   "Hetq:https://hetq.am/hy/article/186487",
-  "168.am:https://168.am/?p=2541886"
+  "168.am:https://168.am/?p=2541886",
+  "tg:shamshyan_com/59162",
+  "tg:twentyfournews/336691",
+  "tg:fastsportstv/27302",
+  "News.am:https://news.am/hy/news/1083567",
+  "Factor.am:https://factor.am/?p=1094119",
+  "Aravot.am:https://www.aravot.am/?p=1602686",
+  "168.am:https://168.am/?p=2541897",
+  "1in.am:https://www.1in.am/?p=3794148",
+  "tg:twentyfournews/336690",
+  "tg:fastsportstv/27290",
+  "News.am:https://news.am/hy/news/1083576",
+  "Aravot.am:https://www.aravot.am/?p=1602684",
+  "168.am:https://168.am/?p=2541894",
+  "News.am:https://news.am/hy/news/1083575",
+  "168.am:https://168.am/?p=2541891",
+  "168.am:https://168.am/?p=2541877",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261225/pluzum-cheljabinski-marzi-hanqahvorum-erku-hanqapvor-e-mahacel-110807622.html"
  ],
  "titles": [
-  "Հորմուզի շրջանում ականների վրա պայթած լցանավերի թիվը հասել է 6-ի. Իրանի ռազմածովային ուժեր",
   "Վաղինակ Վարդանովը հանդիպել է Արցախի ԱԱԾ զոհված հատուկ ջոկատայինների ընտանիքի անդամների հետ",
   "Նեմանյա Մատիչը հայտնել է, որ պատրաստվում էր փոխել հավաքականը",
   "Դրոնով ու տեսախցիկով հետևելու են ավտովթարի մասնակիցներին․ ինչ փոփոխություն է քննարկվում ԱՊՊԱ-ում. ՏԵՍԱՆՅՈՒԹ",
@@ -3301,7 +3300,8 @@
   "Վարդաբլուր գյուղում 39-ամյա տղայի սպանության գործը ուղարկվեց դատարան․ ով է մեղադրյալը",
   "Axios. Ուիթքոֆը փակ բանակցություններ է վարել «Թալիբան» շարժման ներկայացուցիչների հետ",
   "Առողջության ապահովագրության ռեգիստրում կներառվեն նաև նվազագույն բժշկական ծառայություններից օգտվողների տվյալները",
-  "Վրաստանը սահմանում է գազի սպառման սահմանափակումներ և բարձրացնում է սակագները"
+  "Վրաստանը սահմանում է գազի սպառման սահմանափակումներ և բարձրացնում է սակագները",
+  "Փլուզում Չելյաբինսկի մարզի հանքահորում. երկու հանքափոր է մահացել"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798194306.3802295,
+ "last_post": 1798194732.0389495,
  "digest_last": {
   "ՀԷՑ": 1798118856.1458707,
   "Վեոլիա Ջուր": 1795366029.3648093
