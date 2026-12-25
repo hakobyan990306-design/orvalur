@@ -1,20 +1,5 @@
 {
  "seen": [
-  "Aravot.am:https://www.aravot.am/?p=1602077",
-  "168.am:https://168.am/?p=2540069",
-  "1in.am:https://www.1in.am/?p=3793103",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261222/mvoskvajum-meknarkel-e-andrej-stenini-anvan-fvotvolragrutjan-13-rd-mijazgajin-mrcujty-110703683.html",
-  "tg:twentyfournews/336143",
-  "News.am:https://news.am/hy/video/1082937",
-  "Aravot.am:https://www.aravot.am/?p=1602075",
-  "168.am:https://168.am/?p=2540063",
-  "tg:twentyfournews/336142",
-  "Aravot.am:https://www.aravot.am/?p=1602068",
-  "News.am:https://news.am/hy/news/1082812",
-  "tg:twentyfournews/336147",
-  "News.am:https://news.am/hy/news/1082953",
-  "Hetq:https://hetq.am/hy/article/186475",
-  "Factor.am:https://factor.am/?p=1093295",
   "Aravot.am:https://www.aravot.am/?p=1602087",
   "168.am:https://168.am/?p=2540135",
   "1in.am:https://www.1in.am/?p=3793106",
@@ -2999,12 +2984,24 @@
   "tg:twentyfournews/336651",
   "Aravot.am:https://www.aravot.am/?p=1602631",
   "1in.am:https://www.1in.am/?p=3793991",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261225/amn-um-aveli-qan-211-hazar-sparvogh-surb-tsnundy-dimavvorel-e-aranc-elektrakanutjan-110797975.html"
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261225/amn-um-aveli-qan-211-hazar-sparvogh-surb-tsnundy-dimavvorel-e-aranc-elektrakanutjan-110797975.html",
+  "News.am:https://news.am/hy/news/1083531",
+  "Hetq:https://hetq.am/hy/article/186554",
+  "Factor.am:https://factor.am/?p=1094060",
+  "Aravot.am:https://www.aravot.am/?p=1602632",
+  "168.am:https://168.am/?p=2541740",
+  "1in.am:https://www.1in.am/?p=3794062",
+  "Factor.am:https://factor.am/?p=1094053",
+  "168.am:https://168.am/?p=2541673",
+  "1in.am:https://www.1in.am/?p=3794068",
+  "168.am:https://168.am/?p=2541728",
+  "News.am:https://news.am/hy/news/1083532",
+  "tg:twentyfournews/336652",
+  "tg:twentyfournews/336655",
+  "News.am:https://news.am/hy/news/1083533",
+  "News.am:https://news.am/hy/news/1083529"
  ],
  "titles": [
-  "🟨 Արցախի պողոտայում հայտնաբերված վիրավոր արագիլի ձախ թևում փամփուշտի պարկուճ է հայտնաբերվել։ Թռչնի վիճակը բավարար է։",
-  "🟢⏳ Կոնֆերենցիաների լիգայի Լիգայի փուլը մոտեցել է ավարտին.",
-  "Ռոբերտ Քոչարյանը տեղափոխվել է «Էրեբունի» ԲԿ",
   "Չինաստանի իշխանությունը կարող է խիստ սահմանափակել հազվագյուտ մետաղների արտահանումը. ԶԼՄ",
   "Գլխավոր դատախազը բավարարել է միջնորդությունը. մեղադրվող անձը հանձնվել է Գերմանիայի իրավասու մարմիններին",
   "Կասեցվել է Երևանում գործող հացաբուլկեղենի արտադրամասի արտադրական գործունեությունը",
@@ -3301,7 +3298,10 @@
   "Վինիսիուսը չի կողմնորոշվել Մեսսիի և Ռոնալդուի միջև, սակայն նշել է իր ամենաբարդ մրցակցին",
   "«Արևմտյան Ադրբեջան» թեզը չհերքելը ՀՀ-ին դարձնում է ագրեսոր ու ցեղասպան երկիր. Գառնիկ Դավթյան",
   "Վանքի Յուրայի սպանությունը. 33 տարվա չբացահայտված պատմություն",
-  "ԱՄՆ-ում ավելի քան 211 հազար սպառող Սուրբ ծնունդը դիմավորել է առանց էլեկտրականության"
+  "ԱՄՆ-ում ավելի քան 211 հազար սպառող Սուրբ ծնունդը դիմավորել է առանց էլեկտրականության",
+  "Հունվարի 1-ից ԱԲՆ-ի ծառայություններից հնարավոր կլինի օգտվել միայն «ԵսԵմ» համակարգի միջոցով",
+  "Թրամփը հույս ունի, որ Ռուսաստանի և Ուկրաինայի միջև հրադադարը կերկարաձգվի",
+  "ԹՐԻՓՓ-ով նախատեսվում է 120 մլն եվրոյի ներդրում ՀՀ քաղաքների զբոսաշրջային կլաստերների զարգացման համար. Պապոյան"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,20 +3320,16 @@
   "Sputnik Արմենիա"
  ],
  "pending": {
-  "News.am:https://news.am/hy/news/1083529": {
+  "tg:twentyfournews/336654": {
    "score": 5,
-   "since": 1798183736.4603734
+   "since": 1798184643.0589082
   },
-  "168.am:https://168.am/?p=2541728": {
+  "tg:twentyfournews/336653": {
    "score": 5,
-   "since": 1798183736.4603734
-  },
-  "News.am:https://news.am/hy/news/1083532": {
-   "score": 6,
-   "since": 1798183736.4603734
+   "since": 1798184643.0589082
   }
  },
- "last_post": 1798184246.3108437,
+ "last_post": 1798185112.481709,
  "digest_last": {
   "ՀԷՑ": 1798118856.1458707,
   "Վեոլիա Ջուր": 1795366029.3648093
