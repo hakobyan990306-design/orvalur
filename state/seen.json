@@ -1,19 +1,5 @@
 {
  "seen": [
-  "tg:RadarARM/83917",
-  "News.am:https://news.am/hy/news/1083053",
-  "Factor.am:https://factor.am/?p=1093421",
-  "tg:twentyfournews/336258",
-  "tg:RadarARM/83916",
-  "News.am:https://news.am/hy/news/1083051",
-  "tg:twentyfournews/336257",
-  "tg:twentyfournews/336256",
-  "tg:twentyfournews/336255",
-  "tg:twentyfournews/336254",
-  "tg:twentyfournews/336253",
-  "tg:twentyfournews/336252",
-  "News.am:https://news.am/hy/news/1083054",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/belgvorvodi-marzum-1-orum-ukrainaji-zu-i-harvatsneri-hetevanqvov-viravvorvel-e-15-mard-110725958.html",
   "tg:RadarARM/83920",
   "News.am:https://news.am/hy/news/1083055",
   "Hetq:https://hetq.am/hy/article/186423",
@@ -2999,11 +2985,23 @@
   "168.am:https://168.am/?p=2542028",
   "1in.am:https://www.1in.am/?p=3794301",
   "168.am:https://168.am/?p=2542106",
-  "News.am:https://news.am/hy/news/1083666"
+  "News.am:https://news.am/hy/news/1083666",
+  "tg:shamshyan_com/59184",
+  "tg:twentyfournews/336750",
+  "News.am:https://news.am/hy/video/1083667",
+  "Hetq:https://hetq.am/hy/article/186569",
+  "168.am:https://168.am/?p=2542112",
+  "1in.am:https://www.1in.am/?p=3794273",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261225/aporini-vors-sevana-ltshum-pareknern-aveli-qan-12-tvonna-dzuk-en-hajtnaberel-110818402.html",
+  "tg:shamshyan_com/59183",
+  "News.am:https://news.am/hy/news/1083659",
+  "Hetq:https://hetq.am/hy/article/186568",
+  "tg:shamshyan_com/59182",
+  "tg:shamshyan_com/59181",
+  "Factor.am:https://factor.am/?p=1094122",
+  "Aravot.am:https://www.aravot.am/?p=1602774"
  ],
  "titles": [
-  "ԱՄՆ-ն ու Չինաստանը երկարաձգել են առևտրային զինադադարը մինչև 2027–ի հուլիսի 10-ը",
-  "Իրանի բանակը հայտնել է, որ ևս 4 նավթատար նավ Հորմուզի նեղուցի մոտ ականների են բախվել․ երկու օրում միջադեպերի թիվը հասել է 11-ի",
   "«Հրապարակ»․ Ազարյանը դեռ չի որոշել. Փաշինյանն ուզում է Դատավորների միությունն էլ ենթարկեցնել իրեն",
   "Ռոբերտ և Սեդրակ Քոչարյանների կալանքը երկարաձգվել է 1 ամսով",
   "Աննա Հակոբյանը հարցաքննվել է մահափորձի գործով և ճանաչվել տուժող. քննիչները լուրջ խնդրի առաջ են. «Ժողովուրդ»",
@@ -3301,7 +3299,9 @@
   "Վճռաբեկի նախկին նախագահ Արման Մկրտումյանին դատախազություն են հրավիրել․ ինչ է կատարվում նրա շուրջ",
   "Ո՛չ Յամալը․ Ռաֆինյան նշել է Բարսելոնայի այն խաղացողին, որն իրեն ամենաշատն է զարմացրել",
   "Պուտինը 286 հազար մարդու պարտադիր զինվորական ծառայության է զորակոչել",
-  "Ղազախստանն ադրբեջանական ինքնաթիռի կործանման հետաքննության վերջնական հաշվետվության նախագիծ է պատրաստել"
+  "Ղազախստանն ադրբեջանական ինքնաթիռի կործանման հետաքննության վերջնական հաշվետվության նախագիծ է պատրաստել",
+  "Թուրքիան սահմանի բացմանն է պատրաստվում․ ԹՐԻՓՓ-ի հռչակագրում ֆիքսված է ճանապարհները բացելու հանձնառությունը․ Վահան Կոստանյան․ ՏԵՍԱՆՅՈՒԹ",
+  "Տիգրան Ավինյանը պարգևատրել է միջազգային ասպարեզում հաջողություններ գրանցած մարզիկներին"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798213968.0797658,
+ "last_post": 1798215101.101087,
  "digest_last": {
   "ՀԷՑ": 1798204849.3570201,
   "Վեոլիա Ջուր": 1795366029.3648093
