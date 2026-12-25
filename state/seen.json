@@ -1,26 +1,5 @@
 {
  "seen": [
-  "News.am:https://news.am/hy/news/1082876",
-  "News.am:https://news.am/hy/news/1082874",
-  "News.am:https://news.am/hy/news/1083023",
-  "News.am:https://news.am/hy/news/1083020",
-  "News.am:https://news.am/hy/news/1083018",
-  "News.am:https://news.am/hy/news/1083017",
-  "News.am:https://news.am/hy/news/1083022",
-  "News.am:https://news.am/hy/news/1083012",
-  "News.am:https://news.am/hy/news/1083021",
-  "News.am:https://news.am/hy/news/1083011",
-  "News.am:https://news.am/hy/news/1083008",
-  "News.am:https://news.am/hy/news/1083019",
-  "News.am:https://news.am/hy/news/1083007",
-  "News.am:https://news.am/hy/news/1083016",
-  "News.am:https://news.am/hy/news/1083006",
-  "News.am:https://news.am/hy/news/1083015",
-  "News.am:https://news.am/hy/news/1083014",
-  "News.am:https://news.am/hy/news/1083013",
-  "News.am:https://news.am/hy/news/1083003",
-  "168.am:https://168.am/?p=2539384",
-  "168.am:https://168.am/?p=2540371",
   "168.am:https://168.am/?p=2540288",
   "168.am:https://168.am/?p=2540130",
   "168.am:https://168.am/?p=2540373",
@@ -2999,13 +2978,30 @@
   "1in.am:https://www.1in.am/?p=3794173",
   "tg:twentyfournews/336717",
   "tg:twentyfournews/336716",
-  "Hetq:https://hetq.am/hy/article/186490"
+  "Hetq:https://hetq.am/hy/article/186490",
+  "tg:shamshyan_com/59171",
+  "tg:twentyfournews/336722",
+  "Hetq:https://hetq.am/hy/article/186558",
+  "Factor.am:https://factor.am/?p=1094127",
+  "Aravot.am:https://www.aravot.am/?p=1602722",
+  "168.am:https://168.am/?p=2541977",
+  "1in.am:https://www.1in.am/?p=3794179",
+  "tg:shamshyan_com/59170",
+  "tg:twentyfournews/336721",
+  "News.am:https://news.am/hy/news/1083618",
+  "Aravot.am:https://www.aravot.am/?p=1602719",
+  "168.am:https://168.am/?p=2542024",
+  "tg:shamshyan_com/59169",
+  "tg:twentyfournews/336720",
+  "News.am:https://news.am/hy/news/1083617",
+  "News.am:https://news.am/hy/news/1083616",
+  "News.am:https://news.am/hy/news/1083615",
+  "tg:RadarARM/84016",
+  "News.am:https://news.am/hy/news/1083613",
+  "1in.am:https://www.1in.am/?p=3794210",
+  "Aravot.am:https://www.aravot.am/?p=1602717"
  ],
  "titles": [
-  "ՌԴ-ում ձերբակալվել է ադրբեջանական սփյուռքի ղեկավարներից մեկը",
-  "Գավաթակիրների գավաթի վերադա՞րձ, թե՞ անհեթեթություն․ ՈՒԵՖԱ-ն պատասխանել է ֆրանսիական մամուլին",
-  "Իսրայելը ԱԹՍ-ներով հարված է հասցրել Լիբանանին",
-  "Marca. Իսպանիայի հավաքականի պաշտպանը կարող է տեղափոխվել Ինտեր",
   "Չինաստանում MERS-CoV-ով վարակման 3 դեպք է հաստատվել. կա մահ",
   "Էնրիկեն բացատրել է ՊՍԺ-ի դիրքորոշումը Դուեի և Կվարացխելիայի բացակայության ֆոնին",
   "Հայաստանը մշակում է արհեստական բանականության զարգացման ազգային հայեցակարգ",
@@ -3301,7 +3297,11 @@
   "Ամենայն հայոց կաթողիկոսի գործով դատը չկայացավ. դատախազները չէին եկել",
   "Մոսկվան վերանայում է հայկական արտագնա աշխատանքի պայմանները",
   "Զոհրաբյանը՝ Վեհափառի գործով դատախազներին․ «Իրենց հեռացման հարցը կարող է դրվել, անհարգալից են»",
-  "Քոչարյանը բժշկական հաստատությունում մերձավոր ազգականի խնամքի ներքո գտնվելու թույլտվություն է ստացել"
+  "Քոչարյանը բժշկական հաստատությունում մերձավոր ազգականի խնամքի ներքո գտնվելու թույլտվություն է ստացել",
+  "🟨 Հնդկաստանում վայրի փիղը տրորել ու սպանել է ռեպորտաժ պատրաստող լրագրողին։",
+  "Իրանը հատուկ կարգ է սահմանել Հորմուզի նեղուցով չինական նավերի անցման համար",
+  "Եթե ԱՄՆ-ը ընդունի պայմանները, պատերազմը կավարտվի. Արաղչի",
+  "Անհետ կորածների հարազատները ԱԺ հանձնաժողովի անդամների հետ քննարկել են որոնողական աշխատանքների բարելավման հարցը"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,8 +3319,13 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {},
- "last_post": 1798203448.40953,
+ "pending": {
+  "168.am:https://168.am/?p=2542021": {
+   "score": 6,
+   "since": 1798203925.7864833
+  }
+ },
+ "last_post": 1798204481.1837342,
  "digest_last": {
   "ՀԷՑ": 1798118856.1458707,
   "Վեոլիա Ջուր": 1795366029.3648093
