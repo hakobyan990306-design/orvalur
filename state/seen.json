@@ -1,22 +1,5 @@
 {
  "seen": [
-  "168.am:https://168.am/?p=2540095",
-  "tg:twentyfournews/336134",
-  "News.am:https://news.am/hy/news/1082931",
-  "Aravot.am:https://www.aravot.am/?p=1602053",
-  "tg:twentyfournews/336133",
-  "News.am:https://news.am/hy/news/1082937",
-  "Factor.am:https://factor.am/?p=1093228",
-  "Aravot.am:https://www.aravot.am/?p=1602052",
-  "Factor.am:https://factor.am/?p=1093272",
-  "tg:twentyfournews/336141",
-  "tg:factoram/76404",
-  "News.am:https://news.am/hy/news/1082944",
-  "Factor.am:https://factor.am/?p=1093215",
-  "Aravot.am:https://www.aravot.am/?p=1602074",
-  "168.am:https://168.am/?p=2540114",
-  "1in.am:https://www.1in.am/?p=3793079",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261222/hec-ic-havelagrumneri-mijvocvov-hapshtakvel-e-288-mln-dram-3-andz-dzerbakalvel-e--110703278.html",
   "tg:twentyfournews/336140",
   "News.am:https://news.am/hy/news/1082945",
   "Factor.am:https://factor.am/?p=1093222",
@@ -2999,11 +2982,26 @@
   "News.am:https://news.am/hy/news/1083523",
   "168.am:https://168.am/?p=2541699",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261225/erkir-median-heranum-e-eteric-hraparak-110797038.html",
-  "1in.am:https://www.1in.am/?p=3794050"
+  "1in.am:https://www.1in.am/?p=3794050",
+  "tg:shamshyan_com/59149",
+  "tg:twentyfournews/336646",
+  "tg:mil_armenia/20032",
+  "tg:fastsportstv/27293",
+  "News.am:https://news.am/hy/news/1083526",
+  "168.am:https://168.am/?p=2541711",
+  "1in.am:https://www.1in.am/?p=3794053",
+  "tg:shamshyan_com/59148",
+  "tg:twentyfournews/336645",
+  "News.am:https://news.am/hy/news/1083524",
+  "Aravot.am:https://www.aravot.am/?p=1602620",
+  "168.am:https://168.am/?p=2541692",
+  "168.am:https://168.am/?p=2541707",
+  "News.am:https://news.am/hy/video/1083487",
+  "Aravot.am:https://www.aravot.am/?p=1602619",
+  "News.am:https://news.am/hy/video/1083525",
+  "Aravot.am:https://www.aravot.am/?p=1602618"
  ],
  "titles": [
-  "Գերմանիան պատրաստ է ռազմական ներդրում կատարել Կիևի համար անվտանգության երաշխիքների ապահովման գործում",
-  "Զելենսկին Թրամփի հետ քննարկել է ՌԴ-ի հետ հրադադարը, գերիների փոխանակումը և ՀՕՊ համակարգերի մատակարարումները",
   "Հայաստանից ցորենի արտահանման արգելքը կերկարաձգվի",
   "Սեյրան Օհանյանի նկատմամբ ևս մեկ քրեական հետապնդում է հարուցվել՝ զինծառայողի բնակարանային արտոնության գործով",
   "Արայիկ Հարությունյանի թեկնածությունն առաջադրվել է ՀԱՕԿ նախագահի պաշտոնում",
@@ -3301,7 +3299,9 @@
   "Թող այս Սուրբծննդյան խաղաղությունն այսօր ամրապնդվի և տարածվի ամբողջ աշխարհով մեկ. Հռոմի պապ",
   "Արտառոց ու ողբերգական դեպք՝ Երևանում. բնակարաններից մեկում հայտնաբերվել է ըստ դատաբժշկի մեկ ամիս առաջ մահացած երիտասարդ տղայի մարմինը. մայրը թույլ չի տվել ոստիկաններին ու բժիշկներին մտնել տուն՝ ասելով",
   "Վթարի պատճառով 24 ժամ ջուր չի լինելու Արարատի մարզում",
-  "Նավթի գներն աճել են – 24/12/26"
+  "Նավթի գներն աճել են – 24/12/26",
+  "Ի՞նչ է նշանակում հայ ժողովրդի իղձեր. չկա ոչ մի տեղ ձևակերպված. Փաշինյանն արդարացնում է Սահմանադրության նախագծից այդ ձեւակերպումը հանելը",
+  "Դեկտեմբերին Ռուսաստան Փաշինյանի երեք այցերից հետո էլ ՀՀ տնտեսվարողները շարունակում են անորոշության մեջ մնալ․ «Ժողովուրդ»"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798181419.3257637,
+ "last_post": 1798182102.7062614,
  "digest_last": {
   "ՀԷՑ": 1798118856.1458707,
   "Վեոլիա Ջուր": 1795366029.3648093
