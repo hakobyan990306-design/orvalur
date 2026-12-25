@@ -1,26 +1,5 @@
 {
  "seen": [
-  "ena:49893b71eeb2",
-  "ena:15bc6a7bd36f",
-  "tg:twentyfournews/336145",
-  "168.am:https://168.am/?p=2540127",
-  "Hetq:https://hetq.am/hy/article/186415",
-  "tg:RadarARM/83894",
-  "tg:fastsportstv/27300",
-  "News.am:https://news.am/hy/news/1082957",
-  "Factor.am:https://factor.am/?p=1093275",
-  "Aravot.am:https://www.aravot.am/?p=1602103",
-  "168.am:https://168.am/?p=2540170",
-  "Factor.am:https://factor.am/?p=1093281",
-  "Aravot.am:https://www.aravot.am/?p=1602100",
-  "tg:twentyfournews/336148",
-  "News.am:https://news.am/hy/news/1082959",
-  "Aravot.am:https://www.aravot.am/?p=1602092",
-  "168.am:https://168.am/?p=2540164",
-  "News.am:https://news.am/hy/news/1082956",
-  "Aravot.am:https://www.aravot.am/?p=1602093",
-  "News.am:https://news.am/hy/video/1082932",
-  "1in.am:https://www.1in.am/?p=3793121",
   "tg:twentyfournews/336149",
   "News.am:https://news.am/hy/news/1082947",
   "tg:twentyfournews/336150",
@@ -2999,13 +2978,30 @@
   "ena:9eabf5fc5686",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261225/hrdeh-samaraji-shenqeric-mekum-ereq-erekha-e-mahacel-110801603.html",
   "tg:twentyfournews/336657",
-  "Factor.am:https://factor.am/?p=1094045"
+  "Factor.am:https://factor.am/?p=1094045",
+  "tg:twentyfournews/336666",
+  "Factor.am:https://factor.am/?p=1094035",
+  "Aravot.am:https://www.aravot.am/?p=1602641",
+  "1in.am:https://www.1in.am/?p=3794077",
+  "tg:twentyfournews/336665",
+  "News.am:https://news.am/hy/news/1083546",
+  "Aravot.am:https://www.aravot.am/?p=1602642",
+  "168.am:https://168.am/?p=2541758",
+  "1in.am:https://www.1in.am/?p=3794059",
+  "tg:twentyfournews/336664",
+  "News.am:https://news.am/hy/news/1083536",
+  "Aravot.am:https://www.aravot.am/?p=1602605",
+  "168.am:https://168.am/?p=2541722",
+  "tg:twentyfournews/336663",
+  "News.am:https://news.am/hy/news/1083534",
+  "tg:twentyfournews/336656",
+  "tg:twentyfournews/336654",
+  "News.am:https://news.am/hy/news/1083545",
+  "Factor.am:https://factor.am/?p=1094049",
+  "168.am:https://168.am/?p=2541726",
+  "News.am:https://news.am/hy/news/1083537"
  ],
  "titles": [
-  "Արտակարգ դեպք՝ Երևանում․ 26-ամյա աղջիկը պատուհանից վայր է ընկել ու բազմաթիվ ծանր վնասվածքներով տեղափոխվել «Աստղիկ» բժշկական կենտրոն․ բժիշկները պայքարում են նրա կյանքի համար",
-  "Հայաստանում արձանագրվել է սուր շնչառական վարակով պայմանավորված ակտիվություն․ ԱՆ",
-  "Ֆերդինանդն նշել է երեք հարձակվողի, որոնց դեմ ամենադժվարն է եղել խաղալ",
-  "Օդում փոշու պարունակությունը Վանաձորում, Հրազդանում, Գյումրիում և Արարատում գերազանցել է սահմանային թույլատրելի կոնցենտրացիան",
   "Հոսանքազրկումներ՝ Երևանում և մարզերում",
   "Սամարայի բանկի անհետացած միլիարդներն ու 2 հայ գործարարների դատավճիռները",
   "Երևանը 259 նոր ավտոբուս կգնի․ դրանք քաղաքի մուտքերից ուղևորներին կհասցնեն կենտրոն և մետրոյի կայարաններ",
@@ -3301,7 +3297,11 @@
   "Լույսի անջատումներ՝ Երևանի Կենտրոն վարչական շրջան, դեկտեմբերի 25-ին",
   "Հրդեհ Սամարայի շենքերից մեկում․ երեք երեխա է մահացել",
   "Ադրբեջանը ավիրել է Արցախի՝ Հայոց ցեղասպանության կոթողը, որտեղ պահվում էին անմեղ զոհերի մասունքները",
-  "Պուտինը հայտարարել է, որ հրադադարը «հիմնականում պահպանվում է»"
+  "Պուտինը հայտարարել է, որ հրադադարը «հիմնականում պահպանվում է»",
+  "Պերուում սողանքի հետևանքով զոհվել է 64 մարդ",
+  "Հրադադարի առաջին օրը ռուսական հարվածների հետևանքով Ուկրաինայում 2 մարդ է զոհվել, 14-ը՝ վիրավորվել",
+  "«Կուբան չի կարող հարձակողական զենք ունենալ». Թրամփն առաջիկա շաբաթներին կորոշի ռազմական գործողությունների հարցը",
+  "Թուրքիայում շարունակվում է Հայաստանի սահման տանող ճանապարհի շինարարությունը"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,24 +3320,12 @@
   "Sputnik Արմենիա"
  ],
  "pending": {
-  "tg:twentyfournews/336654": {
+  "tg:twentyfournews/336662": {
    "score": 5,
-   "since": 1798184643.0589082
-  },
-  "News.am:https://news.am/hy/news/1083537": {
-   "score": 5,
-   "since": 1798185574.1245732
-  },
-  "tg:twentyfournews/336656": {
-   "score": 5,
-   "since": 1798185574.1245732
-  },
-  "News.am:https://news.am/hy/news/1083534": {
-   "score": 5,
-   "since": 1798185574.1245732
+   "since": 1798186484.3308358
   }
  },
- "last_post": 1798186134.3203075,
+ "last_post": 1798187106.726351,
  "digest_last": {
   "ՀԷՑ": 1798118856.1458707,
   "Վեոլիա Ջուր": 1795366029.3648093
