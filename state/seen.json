@@ -1,22 +1,5 @@
 {
  "seen": [
-  "1in.am:https://www.1in.am/?p=3792964",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261222/eatmn-amrapndel-e-ir-dirqery-vorpes-bazmabever-ashkharhi-kentrvonneric-meky-putin-110700823.html",
-  "tg:shamshyan_com/59015",
-  "News.am:https://news.am/hy/news/1082814",
-  "Factor.am:https://factor.am/?p=1093260",
-  "Aravot.am:https://www.aravot.am/?p=1602048",
-  "168.am:https://168.am/?p=2540056",
-  "tg:twentyfournews/336130",
-  "News.am:https://news.am/hy/news/1082935",
-  "Aravot.am:https://www.aravot.am/?p=1602047",
-  "168.am:https://168.am/?p=2540087",
-  "tg:twentyfournews/336129",
-  "News.am:https://news.am/hy/news/1082927",
-  "168.am:https://168.am/?p=2540082",
-  "News.am:https://news.am/hy/news/1082926",
-  "168.am:https://168.am/?p=2540015",
-  "168.am:https://168.am/?p=2540074",
   "Armsport.am:https://armsport.am/?p=616920",
   "tg:twentyfournews/336131",
   "1in.am:https://www.1in.am/?p=3793039",
@@ -2999,11 +2982,26 @@
   "News.am:https://news.am/hy/news/1083499",
   "Aravot.am:https://www.aravot.am/?p=1602597",
   "tg:shamshyan_com/59146",
-  "Armsport.am:https://armsport.am/?p=617098"
+  "Armsport.am:https://armsport.am/?p=617098",
+  "tg:twentyfournews/336642",
+  "News.am:https://news.am/hy/news/1083522",
+  "Factor.am:https://factor.am/?p=1094030",
+  "Aravot.am:https://www.aravot.am/?p=1602613",
+  "168.am:https://168.am/?p=2541683",
+  "1in.am:https://www.1in.am/?p=3794029",
+  "tg:twentyfournews/336641",
+  "Aravot.am:https://www.aravot.am/?p=1602608",
+  "168.am:https://168.am/?p=2541677",
+  "tg:twentyfournews/336640",
+  "tg:twentyfournews/336638",
+  "168.am:https://168.am/?p=2541671",
+  "168.am:https://168.am/?p=2541667",
+  "168.am:https://168.am/?p=2541664",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261225/mvoskvajum-kankhvel-e-rusastanci-bardzrastitshan-zinvvorakani-spanutjuny-adts-110796751.html",
+  "168.am:https://168.am/?p=2541678",
+  "168.am:https://168.am/?p=2541669"
  ],
  "titles": [
-  "ՊԵԿ-ը 11,5 կգ «ափիոնի» տեղափոխման դեպք է բացահայտել",
-  "53,250 եվրո տուգանք ՈՒԵՖԱ-ից՝ «Արցախը մոռացված չէ» պաստառի և պիրոտեխնիկայի համար՝ Ադրբեջանի բողոքից հետո",
   "ԱՄՆ-ը մինչև հունվարի 3-ը կարող է հարվածներ հասցնել Իրանին․ Թաքեր Քարլսոն",
   "ՌԴ-ի սահմանափակումների պատճառով հայկական հեղուկ գազ տեղափոխող բեռնատարները կանգնել են սահմանին",
   "Եվրոպան քննարկում է Ռուսաստանի հետ անվտանգության նոր համաձայնագրի կնքումը",
@@ -3301,7 +3299,9 @@
   "Թուրքիայում վարժարանի 12 աշակերտ թունավորվել է մաքրող միջոցներից",
   "Ի՞նչ խոստում է տվել Երեւանը Բաքվին",
   "Երևանում պարեկները ոստիկանություն են տեղափոխել Հայաստանի ֆուտբոլի ակադեմիայի 2 աշխատակցի. նրանցից մեկի մոտ հայտնաբերվել է «Կրիստալ» տեսակի թմրամիջոց",
-  "Ռեալն ու Ատլետիկոն հայացքն ուղղել են Հռոմ․ մադրիդյան ակումբները հետաքրքրված են Լացիոյի առանցքային խաղացողով"
+  "Ռեալն ու Ատլետիկոն հայացքն ուղղել են Հռոմ․ մադրիդյան ակումբները հետաքրքրված են Լացիոյի առանցքային խաղացողով",
+  "Ջուր չի լինելու",
+  "Թող այս Սուրբծննդյան խաղաղությունն այսօր ամրապնդվի և տարածվի ամբողջ աշխարհով մեկ. Հռոմի պապ"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,13 +3319,8 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {
-  "tg:twentyfournews/336638": {
-   "score": 5,
-   "since": 1798179175.2477033
-  }
- },
- "last_post": 1798179837.9262948,
+ "pending": {},
+ "last_post": 1798180337.0182812,
  "digest_last": {
   "ՀԷՑ": 1798118856.1458707,
   "Վեոլիա Ջուր": 1795366029.3648093
