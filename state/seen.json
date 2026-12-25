@@ -1,18 +1,5 @@
 {
  "seen": [
-  "Armsport.am:https://armsport.am/?p=616949",
-  "News.am:https://news.am/hy/news/1083036",
-  "tg:twentyfournews/336238",
-  "tg:RadarARM/83912",
-  "Aravot.am:https://www.aravot.am/?p=1602167",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/lujs-chi-lini-erevani-ev-8-marzi-vorvosh-hascenerum-110722593.html",
-  "tg:twentyfournews/336237",
-  "tg:RadarARM/83911",
-  "tg:RadarARM/83910",
-  "News.am:https://news.am/hy/news/1083042",
-  "1in.am:https://www.1in.am/?p=3793008",
-  "News.am:https://news.am/hy/news/1083041",
-  "tg:twentyfournews/336242",
   "tg:RadarARM/83914",
   "Hetq:https://hetq.am/hy/article/186422",
   "1in.am:https://www.1in.am/?p=3793245",
@@ -2999,11 +2986,22 @@
   "1in.am:https://www.1in.am/?p=3794246",
   "tg:twentyfournews/336734",
   "News.am:https://news.am/hy/video/1083655",
-  "Factor.am:https://factor.am/?p=1094222"
+  "Factor.am:https://factor.am/?p=1094222",
+  "tg:shamshyan_com/59179",
+  "tg:twentyfournews/336739",
+  "Hetq:https://hetq.am/hy/article/186565",
+  "Factor.am:https://factor.am/?p=1094198",
+  "Aravot.am:https://www.aravot.am/?p=1602738",
+  "168.am:https://168.am/?p=2542078",
+  "1in.am:https://www.1in.am/?p=3794258",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261225/mvoskvan-ev-tehrann-avartel-en-2-erkrneri-vtsharajin-hamakargeri-integrman-verjin-puly-110816033.html",
+  "tg:shamshyan_com/59178",
+  "tg:twentyfournews/336738",
+  "Hetq:https://hetq.am/hy/article/186564",
+  "News.am:https://news.am/hy/news/1083656",
+  "tg:twentyfournews/336737"
  ],
  "titles": [
-  "Բիշքեկի արվարձանում զորավարժությունների ժամանակ պայթյուն է տեղի ունեցել",
-  "Երևանում վիրավոր արագիլի թևում փամփուշտի պարկուճ է հայտնաբերվել",
   "«Ժողովուրդ». Մխիթար Հայրապետյանը պատրաստվում է 500 մլն դոլարի ԱԲ գործարան կառուցել․ բանակցություն ամերիկացի գործընկերների հետ",
   "Գյումրու նախկին քաղաքապետի և 2 նախկին աշխատակցի նկատմամբ քրեական հետապնդում է հարուցվել",
   "Ռոդրին պատմել է, թե ինչն է իրեն օգնել արագ հարմարվել Բարսելոնայում",
@@ -3301,7 +3299,9 @@
   "Sky Sports․ Վինիսիուսը հունվարին կարող է լքել Ռեալը․ մադրիդցիները բաց են նույնիսկ վարձակալության համար",
   "Իրանի հակաօդային պաշտպանության ուժերը հայտնել են ամերիկյան հետախուզական ԱԹՍ խոցելու մասին",
   "Ձերբակալվել են «Հայանտառ»-ի Կապանի մասնաճյուղի ղեկավարը և Սյունիքի էկոպարեկային ծառայության նախկին պետը 📖 ԿԱՐԴԱԼ ԱՎԵԼԻՆ",
-  "«Մատյանների տունդարձը». հանդիսավոր արարողություն Մատենադարանում․ ՈՒՂԻՂ"
+  "«Մատյանների տունդարձը». հանդիսավոր արարողություն Մատենադարանում․ ՈՒՂԻՂ",
+  "ԱՄՆ Կոնգրեսի ավելի քան 70 անդամ դեմ է արտահայտվել Ադրբեջանին օգնություն տրամադրելու սահմանափակումների վերացմանը",
+  "Ըստ Փաշինյանի՝ «գաղթն ավարտվել է»․ «2026-ին ՀՀ է վերադարձել 45 հազար քաղաքացի»"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798209043.1506891,
+ "last_post": 1798209594.6850638,
  "digest_last": {
   "ՀԷՑ": 1798204849.3570201,
   "Վեոլիա Ջուր": 1795366029.3648093
