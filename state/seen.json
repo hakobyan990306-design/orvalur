@@ -1,15 +1,5 @@
 {
  "seen": [
-  "News.am:https://news.am/hy/video/1083045",
-  "Aravot.am:https://www.aravot.am/?p=1602129",
-  "tg:shamshyan_com/59038",
-  "1in.am:https://www.1in.am/?p=3793189",
-  "tg:twentyfournews/336243",
-  "1in.am:https://www.1in.am/?p=3793248",
-  "1in.am:https://www.1in.am/?p=3793251",
-  "1in.am:https://www.1in.am/?p=3793264",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/rusakan-zvorqery-zangvatsajin-harvats-en-hascrel-ukrainaji-rah-i-dzernarkutjunnerin-rd-pn-110724504.html",
-  "tg:shamshyan_com/59039",
   "tg:twentyfournews/336244",
   "tg:shamshyan_com/59040",
   "tg:twentyfournews/336248",
@@ -2999,11 +2989,19 @@
   "1in.am:https://www.1in.am/?p=3794294",
   "Factor.am:https://factor.am/?p=1094225",
   "1in.am:https://www.1in.am/?p=3794261",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261225/furshet-dj-ev-dzevavvorum-agn-i-tareverjjan-yndunelutjunn-arzhe-yndameny-22-mln-dram-110801903.html"
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261225/furshet-dj-ev-dzevavvorum-agn-i-tareverjjan-yndunelutjunn-arzhe-yndameny-22-mln-dram-110801903.html",
+  "tg:twentyfournews/336743",
+  "tg:RadarARM/84021",
+  "168.am:https://168.am/?p=2542091",
+  "1in.am:https://www.1in.am/?p=3794176",
+  "tg:fastsport_am/2305",
+  "tg:twentyfournews/336742",
+  "tg:fastsport_am/2304",
+  "tg:twentyfournews/336741",
+  "News.am:https://news.am/hy/news/1083653",
+  "tg:fastsport_am/2306"
  ],
  "titles": [
-  "«Հրապարակ»․ Տնային կալանքի «բռասլետների» նորոգումը՝ 50 մլն դրամով եւ առանց մրցույթի",
-  "Երևանում 7 տարեկան երեխա է մահացել",
   "Էլեկտրաէներգիայի անջատումներ Երևանի 5 վարչական շրջաններում և 6 մարզերում",
   "«Փաստ». Սամվել Կարապետյանի առաջարկած 0 տոկոս հարկը և իշխանության աճող աշխատավարձային ախորժակը",
   "Անակնկա՞լ The Guardian-ից․ Վիտինյան, Ռաֆինյան և Ռայսը դուրս են մնացել տարվա թոփ-10-ից",
@@ -3301,7 +3299,9 @@
   "Ըստ Փաշինյանի՝ «գաղթն ավարտվել է»․ «2026-ին ՀՀ է վերադարձել 45 հազար քաղաքացի»",
   "ՀՀ կառավարությունը մերժե՞լ է Հրազդանի ցեմենտի գործարանում 25 միլիոն եվրոյի լեհական ներդրման առաջարկը․ Խզմալյանի պնդման հետքերով",
   "Իսրայելում կառավարության փոփոխությունը չի փոխի Իրանի նկատմամբ քաղաքականությունը. Արաղչի",
-  "Ֆուրշետ, DJ և ձևավորում. ԱԳՆ-ի տարեվերջյան ընդունելությունն արժե «ընդամենը» 22 մլն դրամ"
+  "Ֆուրշետ, DJ և ձևավորում. ԱԳՆ-ի տարեվերջյան ընդունելությունն արժե «ընդամենը» 22 մլն դրամ",
+  "Թրամփը խոստացել է Ուկրաինային փոխանցել Patriot համակարգերի համար նախատեսված հրթիռների խմբաքանակ",
+  "Ռոնալդուն գոլի հեղինակ է դարձել Սուպերգավաթում՝ մոտենալով 1000 գոլին"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,8 +3319,13 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {},
- "last_post": 1798210664.4208074,
+ "pending": {
+  "tg:fastsport_am/2303": {
+   "score": 5,
+   "since": 1798211218.5490928
+  }
+ },
+ "last_post": 1798211394.8608518,
  "digest_last": {
   "ՀԷՑ": 1798204849.3570201,
   "Վեոլիա Ջուր": 1795366029.3648093
@@ -3328,5 +3333,5 @@
  "top_used": {
   "2026-12-25": 15
  },
- "last_sport": 1798208495.3426368
+ "last_sport": 1798211394.8608563
 }
