@@ -1,24 +1,5 @@
 {
  "seen": [
-  "News.am:https://news.am/hy/news/1082977",
-  "Factor.am:https://factor.am/?p=1093343",
-  "tg:shamshyan_com/59027",
-  "tg:twentyfournews/336187",
-  "tg:mil_armenia/20026",
-  "Armsport.am:https://armsport.am/?p=616932",
-  "Aravot.am:https://www.aravot.am/?p=1602120",
-  "168.am:https://168.am/?p=2540298",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261222/hhum-der-verjnakanapes-chen-vorvoshel-2027-tvakani-hanraqvei-anckacman-zhamkety-pashinjan-110716998.html",
-  "tg:shamshyan_com/59026",
-  "News.am:https://news.am/hy/news/1082981",
-  "Factor.am:https://factor.am/?p=1093325",
-  "168.am:https://168.am/?p=2540300",
-  "tg:twentyfournews/336184",
-  "168.am:https://168.am/?p=2540293",
-  "tg:twentyfournews/336183",
-  "News.am:https://news.am/hy/news/1082978",
-  "Hetq:https://hetq.am/hy/article/186488",
-  "Factor.am:https://factor.am/?p=1093348",
   "1in.am:https://www.1in.am/?p=3793097",
   "tg:twentyfournews/336186",
   "tg:twentyfournews/336193",
@@ -2999,12 +2980,28 @@
   "News.am:https://news.am/hy/news/1083575",
   "168.am:https://168.am/?p=2541891",
   "168.am:https://168.am/?p=2541877",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261225/pluzum-cheljabinski-marzi-hanqahvorum-erku-hanqapvor-e-mahacel-110807622.html"
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261225/pluzum-cheljabinski-marzi-hanqahvorum-erku-hanqapvor-e-mahacel-110807622.html",
+  "tg:shamshyan_com/59163",
+  "tg:twentyfournews/336693",
+  "tg:fastsportstv/27304",
+  "Factor.am:https://factor.am/?p=1094128",
+  "Aravot.am:https://www.aravot.am/?p=1602688",
+  "168.am:https://168.am/?p=2541907",
+  "1in.am:https://www.1in.am/?p=3794166",
+  "tg:factoram/76463",
+  "tg:fastsportstv/27294",
+  "News.am:https://news.am/hy/news/1083578",
+  "168.am:https://168.am/?p=2541879",
+  "1in.am:https://www.1in.am/?p=3794163",
+  "1in.am:https://www.1in.am/?p=3794160",
+  "168.am:https://168.am/?p=2541903",
+  "168.am:https://168.am/?p=2541900",
+  "News.am:https://news.am/hy/news/1083572",
+  "tg:twentyfournews/336692",
+  "tg:factoram/76464",
+  "168.am:https://168.am/?p=2541905"
  ],
  "titles": [
-  "Վաղինակ Վարդանովը հանդիպել է Արցախի ԱԱԾ զոհված հատուկ ջոկատայինների ընտանիքի անդամների հետ",
-  "Նեմանյա Մատիչը հայտնել է, որ պատրաստվում էր փոխել հավաքականը",
-  "Դրոնով ու տեսախցիկով հետևելու են ավտովթարի մասնակիցներին․ ինչ փոփոխություն է քննարկվում ԱՊՊԱ-ում. ՏԵՍԱՆՅՈՒԹ",
   "Ապօրինի զենք-զինամթերք՝ Սյունիքում, Տավուշում և Արմավիրում․ կան ձերբակալվածներ",
   "Դիեգո Մարադոնայի մահը. բժշկական թիմը դատապարտվել է պատմական վճռով",
   "Իսրայելի բանակի գլխավոր շտաբի պետը չի բացառել Իրանի հետ պատերազմի շուտափույթ վերսկսումը",
@@ -3301,7 +3298,10 @@
   "Axios. Ուիթքոֆը փակ բանակցություններ է վարել «Թալիբան» շարժման ներկայացուցիչների հետ",
   "Առողջության ապահովագրության ռեգիստրում կներառվեն նաև նվազագույն բժշկական ծառայություններից օգտվողների տվյալները",
   "Վրաստանը սահմանում է գազի սպառման սահմանափակումներ և բարձրացնում է սակագները",
-  "Փլուզում Չելյաբինսկի մարզի հանքահորում. երկու հանքափոր է մահացել"
+  "Փլուզում Չելյաբինսկի մարզի հանքահորում. երկու հանքափոր է մահացել",
+  "Հարավային Կորեայում բուժաշխատողներին կասկածում են միլիարդատեր Չո Սոկ Ռեի սպանության մեջ",
+  "Ի՞նչ օդ ենք շնչում․ Երևանում պատուհան բացելը վտանգավոր է",
+  "Եվրոպայի գազի պաշարները պահեստարաններում նվազել են մինչև շուրջ 55 տոկոս"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798194732.0389495,
+ "last_post": 1798196067.8316677,
  "digest_last": {
   "ՀԷՑ": 1798118856.1458707,
   "Վեոլիա Ջուր": 1795366029.3648093
