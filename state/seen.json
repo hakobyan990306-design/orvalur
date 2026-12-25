@@ -1,20 +1,5 @@
 {
  "seen": [
-  "1in.am:https://www.1in.am/?p=3793181",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261222/eatmum-mshakum-en-minchev-2030-tvakany-gazi-yndhanur-shukaji-zargacman-tsragiry-putin-110717538.html",
-  "tg:twentyfournews/336194",
-  "News.am:https://news.am/hy/news/1082987",
-  "Factor.am:https://factor.am/?p=1093384",
-  "168.am:https://168.am/?p=2540313",
-  "1in.am:https://www.1in.am/?p=3793051",
-  "News.am:https://news.am/hy/news/1082982",
-  "168.am:https://168.am/?p=2540254",
-  "Armsport.am:https://armsport.am/?p=616939",
-  "tg:twentyfournews/336198",
-  "News.am:https://news.am/hy/news/1082992",
-  "Factor.am:https://factor.am/?p=1093386",
-  "Aravot.am:https://www.aravot.am/?p=1602127",
-  "168.am:https://168.am/?p=2540304",
   "1in.am:https://www.1in.am/?p=3793109",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261222/eatm-erkrneri-ghekavarnern-aknkalum-en-vor-hh-um-hanraqven-kanckacvi-minchev-2027-i-verj-110717817.html",
   "tg:twentyfournews/336197",
@@ -2999,11 +2984,24 @@
   "Aravot.am:https://www.aravot.am/?p=1602691",
   "tg:twentyfournews/336697",
   "168.am:https://168.am/?p=2541913",
-  "News.am:https://news.am/hy/news/1083579"
+  "News.am:https://news.am/hy/news/1083579",
+  "tg:twentyfournews/336701",
+  "News.am:https://news.am/hy/news/1083577",
+  "168.am:https://168.am/?p=2541935",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261225/mirzvojany-tbilisium-nerkajacrel-e-haj-vracakan-sahmanin-biznesi-hamar-arajacvogh-khndirnery-110809221.html",
+  "tg:twentyfournews/336700",
+  "News.am:https://news.am/hy/video/1083588",
+  "Aravot.am:https://www.aravot.am/?p=1602696",
+  "News.am:https://news.am/hy/news/1083586",
+  "168.am:https://168.am/?p=2541768",
+  "News.am:https://news.am/hy/news/1083584",
+  "Hetq:https://hetq.am/hy/article/186489",
+  "Factor.am:https://factor.am/?p=1094146",
+  "168.am:https://168.am/?p=2541919",
+  "News.am:https://news.am/hy/video/1083583",
+  "Aravot.am:https://www.aravot.am/?p=1602699"
  ],
  "titles": [
-  "Նոր մանրամասներ՝ Ջերմուկի քաղաքապետի մասնակցությամբ տեղի ունեցած խոշոր ավտովթարից․ Արսենյանից բացի հիվանդանոց է տեղափոխվել ևս 2 անձ",
-  "ՊՆ-ն գաղտնի է պահում ՌԴ-ից ձեռք բերված սպառազինության մասնաբաժինը, որը նախկինում հրապարակել են բարձրաստիճան պաշտոնյաները․ ի՞նչ են ցույց տալիս SIPRI-ի տվյալները",
   "Աֆղանստանը հայտնել է Պակիստանի ավիահարվածի հետևանքով 12 զոհի մասին",
   "Իրանը հայտարարել է, որ մեկ օրում ամերիկյան երկու անօդաչու թռչող սարք է խոցել",
   "Ինտերի վնասվածքները. Դիմարկոյի հետազոտությունը հետաձգվել է",
@@ -3301,7 +3299,9 @@
   "«Շենգավիթ» մետրոյի կայարանում հրդեհ չի եղել․ անցկացվել է ուսումնական տարհանում",
   "Կասեցվել է «Մարիլա» ընկերության «Կաթ 2,5%» արտադրատեսակի արտադրությունը",
   "Վրաստանը ողջունում է Հայաստանի և Ադրբեջանի միջև ձեռք բերված համաձայնությունը, որը տարածաշրջանում կայուն խաղաղության հաստատման ևս մեկ քայլ է. Վրաստանի ԱԳ նախարար",
-  "Օվերչուկ․ ԵԱՏՄ անդամ երկրների միջև առևտուրն ակտիվ է և աճում է բոլոր գործընկերների հետ՝ բացի Հայաստանից"
+  "Օվերչուկ․ ԵԱՏՄ անդամ երկրների միջև առևտուրն ակտիվ է և աճում է բոլոր գործընկերների հետ՝ բացի Հայաստանից",
+  "Ներկայացրել եմ ԹՐԻՓՓ նախագծի գործարկման ուղղությամբ կատարվող աշխատանքները. Արարատ Միրզոյան",
+  "Թուրքական մամուլի անդրադարձը՝ TRIPP-ի ստորագրմանը"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798197046.9617445,
+ "last_post": 1798197651.109662,
  "digest_last": {
   "ՀԷՑ": 1798118856.1458707,
   "Վեոլիա Ջուր": 1795366029.3648093
