@@ -1,21 +1,5 @@
 {
  "seen": [
-  "News.am:https://news.am/hy/news/1082919",
-  "News.am:https://news.am/hy/news/1082918",
-  "News.am:https://news.am/hy/news/1082817",
-  "tg:shamshyan_com/59014",
-  "tg:RadarARM/83891",
-  "tg:twentyfournews/336128",
-  "tg:twentyfournews/336127",
-  "Factor.am:https://factor.am/?p=1093183",
-  "168.am:https://168.am/?p=2540030",
-  "tg:shamshyan_com/59016",
-  "tg:twentyfournews/336132",
-  "News.am:https://news.am/hy/news/1082936",
-  "Hetq:https://hetq.am/hy/article/186413",
-  "Factor.am:https://factor.am/?p=1093253",
-  "Aravot.am:https://www.aravot.am/?p=1602051",
-  "168.am:https://168.am/?p=2540092",
   "1in.am:https://www.1in.am/?p=3792964",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261222/eatmn-amrapndel-e-ir-dirqery-vorpes-bazmabever-ashkharhi-kentrvonneric-meky-putin-110700823.html",
   "tg:shamshyan_com/59015",
@@ -2999,13 +2983,25 @@
   "News.am:https://news.am/hy/news/1083498",
   "tg:twentyfournews/336635",
   "tg:twentyfournews/336636",
-  "1in.am:https://www.1in.am/?p=3794035"
+  "1in.am:https://www.1in.am/?p=3794035",
+  "tg:twentyfournews/336639",
+  "tg:RadarARM/83998",
+  "Factor.am:https://factor.am/?p=1094027",
+  "Aravot.am:https://www.aravot.am/?p=1602607",
+  "168.am:https://168.am/?p=2541662",
+  "1in.am:https://www.1in.am/?p=3794047",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261225/ukrainajum-kankhamtatsvats-khakhtvel-en-starlink-i-ogtagvortsman-pajmannery-mask-110796329.html",
+  "News.am:https://news.am/hy/news/1083433",
+  "Factor.am:https://factor.am/?p=1094024",
+  "168.am:https://168.am/?p=2541659",
+  "1in.am:https://www.1in.am/?p=3794044",
+  "Factor.am:https://factor.am/?p=1094022",
+  "News.am:https://news.am/hy/news/1083499",
+  "Aravot.am:https://www.aravot.am/?p=1602597",
+  "tg:shamshyan_com/59146",
+  "Armsport.am:https://armsport.am/?p=617098"
  ],
  "titles": [
-  "🤩✨ Ավելի քան 9 տարի անց «Ռեալը» ժամանել է Լա Կորունյա` այս տարվա վերջին խաղում հյուրընկալվելու «Դեպորտիվոյին»:",
-  "Անգամ Սեդրակն է լսել ԱԱԾ խցում աղմուկը, նախագահ Քոչարյանի վիճակը կրիտիկական է եղել. Ագնեսա Խամոյան",
-  "Սեփական մեքենայով տեղաշարժվող մարդը կհայտնվի բարդ պայմաններում․ Ավինյան",
-  "Վինիսիուսը բացահայտել է, թե որ ակումբում է երազում խաղալ",
   "ՊԵԿ-ը 11,5 կգ «ափիոնի» տեղափոխման դեպք է բացահայտել",
   "53,250 եվրո տուգանք ՈՒԵՖԱ-ից՝ «Արցախը մոռացված չէ» պաստառի և պիրոտեխնիկայի համար՝ Ադրբեջանի բողոքից հետո",
   "ԱՄՆ-ը մինչև հունվարի 3-ը կարող է հարվածներ հասցնել Իրանին․ Թաքեր Քարլսոն",
@@ -3301,7 +3297,11 @@
   "Թրամփ․ Գրենլանդիան մշտական հիմունքներով ԱՄՆ-ի տիրապետության տակ է",
   "Հրշեջ-փրկարարները մարել են արտադրամասի պահեստում բռնկված հրդեհը․ այրվել են կենցաղային իրեր",
   "«Երկիր մեդիան» հեռանում է եթերից․ «Հրապարակ»",
-  "Իրանում մեծ գործ ենք արել. Թրամփ"
+  "Իրանում մեծ գործ ենք արել. Թրամփ",
+  "Թուրքիայում վարժարանի 12 աշակերտ թունավորվել է մաքրող միջոցներից",
+  "Ի՞նչ խոստում է տվել Երեւանը Բաքվին",
+  "Երևանում պարեկները ոստիկանություն են տեղափոխել Հայաստանի ֆուտբոլի ակադեմիայի 2 աշխատակցի. նրանցից մեկի մոտ հայտնաբերվել է «Կրիստալ» տեսակի թմրամիջոց",
+  "Ռեալն ու Ատլետիկոն հայացքն ուղղել են Հռոմ․ մադրիդյան ակումբները հետաքրքրված են Լացիոյի առանցքային խաղացողով"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,14 +3319,19 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {},
- "last_post": 1798178840.5428727,
+ "pending": {
+  "tg:twentyfournews/336638": {
+   "score": 5,
+   "since": 1798179175.2477033
+  }
+ },
+ "last_post": 1798179837.9262948,
  "digest_last": {
   "ՀԷՑ": 1798118856.1458707,
   "Վեոլիա Ջուր": 1795366029.3648093
  },
  "top_used": {
-  "2026-12-25": 8
+  "2026-12-25": 9
  },
- "last_sport": 1798176441.831603
+ "last_sport": 1798179837.9262998
 }
