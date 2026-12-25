@@ -1,24 +1,5 @@
 {
  "seen": [
-  "tg:twentyfournews/336224",
-  "News.am:https://news.am/hy/news/1083027",
-  "Aravot.am:https://www.aravot.am/?p=1602153",
-  "168.am:https://168.am/?p=2540376",
-  "1in.am:https://www.1in.am/?p=3793218",
-  "tg:twentyfournews/336223",
-  "News.am:https://news.am/hy/news/1082884",
-  "Aravot.am:https://www.aravot.am/?p=1602152",
-  "168.am:https://168.am/?p=2540378",
-  "1in.am:https://www.1in.am/?p=3793060",
-  "tg:twentyfournews/336222",
-  "News.am:https://news.am/hy/news/1082883",
-  "Aravot.am:https://www.aravot.am/?p=1602148",
-  "168.am:https://168.am/?p=2539176",
-  "1in.am:https://www.1in.am/?p=3793073",
-  "tg:twentyfournews/336221",
-  "News.am:https://news.am/hy/news/1082881",
-  "Aravot.am:https://www.aravot.am/?p=1602146",
-  "168.am:https://168.am/?p=2540125",
   "tg:twentyfournews/336220",
   "News.am:https://news.am/hy/news/1082879",
   "168.am:https://168.am/?p=2540177",
@@ -2999,10 +2980,28 @@
   "tg:shamshyan_com/59173",
   "tg:twentyfournews/336724",
   "Factor.am:https://factor.am/?p=1094188",
-  "tg:twentyfournews/336725"
+  "tg:twentyfournews/336725",
+  "tg:shamshyan_com/59174",
+  "tg:twentyfournews/336730",
+  "News.am:https://news.am/hy/news/1083648",
+  "Factor.am:https://factor.am/?p=1094192",
+  "Aravot.am:https://www.aravot.am/?p=1602736",
+  "168.am:https://168.am/?p=2542040",
+  "tg:twentyfournews/336729",
+  "News.am:https://news.am/hy/news/1083643",
+  "Aravot.am:https://www.aravot.am/?p=1602732",
+  "168.am:https://168.am/?p=2542054",
+  "tg:twentyfournews/336728",
+  "News.am:https://news.am/hy/news/1083639",
+  "Aravot.am:https://www.aravot.am/?p=1602733",
+  "168.am:https://168.am/?p=2542037",
+  "tg:twentyfournews/336727",
+  "News.am:https://news.am/hy/news/1083641",
+  "Aravot.am:https://www.aravot.am/?p=1602731",
+  "News.am:https://news.am/hy/news/1083640",
+  "1in.am:https://www.1in.am/?p=3794219"
  ],
  "titles": [
-  "ՍԴ-ն կասեցրել է ընտրություններին և հանրաքվեներին մասնակցելու իրավունքի հարցով վարույթը",
   "Կիևի վրա Ռուսաստանի կողմից իրականացված զանգվածային հարձակման հետևանքով վեց մարդ է զոհվել, վիրավորվել է 19 մարդ, այդ թվում՝ երկու երեխա․ Կիևի քաղաքապետ",
   "Տոկիոյում գնացքը պիկ ժամին դուրս է եկել ռելսերից․ հինգ մարդ տուժել է",
   "Շնորհավորում ենք մեր լեգենդին․ Ռեալն արձագանքել է Ռոնալդուի 38-րդ տիտղոսին ու 1000 գոլի ճանապարհին գրանցած նոր ռեկորդին",
@@ -3301,7 +3300,8 @@
   "Բավարար լավ չեն բանակցել Ադրբեջանի հետ. Վարդանովը՝ անհետ կորածների խնդրի մասին․ news.am",
   "Կամավորներն ու փրկարարները համատեղ մարել են Բագրատաշենում բեռնատարում բռնկված հրդեհը",
   "Նոր շուկա, նոր հնարավորություններ․ Ամերիաբանկի հոլդինգային ընկերությունը գնում է եվրոպական Citadele բանկը․ ՏԵՍԱՆՅՈՒԹ",
-  "ՍԴ-ում կրքերը դեռ չեն հանդարտվում․ ամփոփիչ միջոցառմանը դատավորներից շատերը ներկա չեն եղել"
+  "ՍԴ-ում կրքերը դեռ չեն հանդարտվում․ ամփոփիչ միջոցառմանը դատավորներից շատերը ներկա չեն եղել",
+  "Օդի ջերմաստիճանը դեկտեմբերի 26-27-ին գիշերային ժամերին կբարձրանա 5-7 աստիճանով"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798206332.310675,
+ "last_post": 1798206673.0184608,
  "digest_last": {
   "ՀԷՑ": 1798204849.3570201,
   "Վեոլիա Ջուր": 1795366029.3648093
