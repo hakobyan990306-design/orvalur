@@ -1,19 +1,5 @@
 {
  "seen": [
-  "tg:shamshyan_com/59034",
-  "tg:twentyfournews/336209",
-  "tg:RadarARM/83903",
-  "Aravot.am:https://www.aravot.am/?p=1602135",
-  "168.am:https://168.am/?p=2540336",
-  "1in.am:https://www.1in.am/?p=3793139",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261222/qvocharjani-pastabany-srbuhi-galjanin-meghadrel-e-datarani-nkatmamb-tshnshum-gvortsadrelu-mej-110719298.html",
-  "tg:twentyfournews/336208",
-  "News.am:https://news.am/hy/news/1082999",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261222/em-n-vizajin-argelqnervov-ancel-e-bvolvor-sahmannery-rd-spvorti-nakharar-110719111.html",
-  "tg:twentyfournews/336207",
-  "168.am:https://168.am/?p=2540167",
-  "Factor.am:https://factor.am/?p=1093405",
-  "168.am:https://168.am/?p=2540334",
   "News.am:https://news.am/hy/news/1082995",
   "tg:twentyfournews/336211",
   "Armsport.am:https://armsport.am/?p=616946",
@@ -2999,12 +2985,23 @@
   "News.am:https://news.am/hy/news/1083596",
   "News.am:https://news.am/hy/news/1083592",
   "News.am:https://news.am/hy/video/1083579",
-  "tg:twentyfournews/336707"
+  "tg:twentyfournews/336707",
+  "tg:shamshyan_com/59166",
+  "tg:twentyfournews/336710",
+  "Armsport.am:https://armsport.am/?p=617120",
+  "Aravot.am:https://www.aravot.am/?p=1602708",
+  "168.am:https://168.am/?p=2541834",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261225/rus-ughghapar-ekeghecin-zvoravar-aleqsandr-suvvorvovin-dasel-e-srberi-sharqy-110811598.html",
+  "tg:twentyfournews/336709",
+  "News.am:https://news.am/hy/video/1083604",
+  "Factor.am:https://factor.am/?p=1094163",
+  "Aravot.am:https://www.aravot.am/?p=1602706",
+  "News.am:https://news.am/hy/news/1083605",
+  "Factor.am:https://factor.am/?p=1094109",
+  "News.am:https://news.am/hy/news/1083603",
+  "News.am:https://news.am/hy/news/1083593"
  ],
  "titles": [
-  "Առեղծվածային ու ողբերգական դեպք՝ Գեղարքունիքի մարզում․ Սևանի բնակավայրերից մեկի դաշտամիջյան հատվածում հայտնաբերվել է Գեղարքունիքում հայտնի առևտրի կենտրոններից մեկում տարադրամի փոխանակման կետի աշխատակց",
-  "Հնդկաստանում դպրոցական միկրոավտոբուսը ճզմվել է երկու բեռնատարների արանքում. կա 3 զոհ:",
-  "Transfermarkt-ը թարմացրել է Հունաստանի առաջնության խաղացողների արժեքները",
   "Ֆինլանդիայում կործանիչները, ենթադրաբար, պայթուցիկով անօդաչու թռչող սարք են խոցել",
   "Իշխանության «դավադիր ուժերի» փնտրտուքն ավարտվեց հազարավոր զոհերով ու տարածքային կորուստներով․ Աբրահամյան",
   "Իսպանիայում կործանվել է ձնահյուսերի կանխարգելման աշխատանքներ իրականացնող ուղղաթիռը․ երեք մարդ զոհվել է",
@@ -3301,7 +3298,10 @@
   "ՊԵԿ նախագահի անունից բացվել է կեղծ տելեգրամ էջ, որից քաղաքացիներին ուղարկվում են հաղորդագրություններ",
   "Լեհաստանում ճանապարհատրանսպորտային պատահարի հետևանքով զոհվել է երկու մարդ",
   "Լարված իրավիճակ՝ Արագածոտնի մարզի Գետափ գյուղում. բնակիչները արգելում են երկաթգծով մարդատար ու բեռնատար գնացքների շարժը. խնդրում են վարչապետին, որպեսզի իրենց գյուղի միակ դպրոցը չփակվի. ՖՈՏՈՌԵՊՈՐՏԱԺ, Տ",
-  "Բելգիան հաստատել է Ուկրաինային տասը F-16 կործանիչների փոխանցումը"
+  "Բելգիան հաստատել է Ուկրաինային տասը F-16 կործանիչների փոխանցումը",
+  "«Ինչո՞ւ դա պետք է Ռուսաստանը լինի». Թրամփը՝ Սերբիայի գործարանում պայթյուններին Մոսկվայի առնչության մասին",
+  "Արաղչի․ ԱՄՆ-ի վրա հիմնված անվտանգության համակարգը Պարսից ծոցում փլուզվել է",
+  "ՌԴ իշխանությունները մտադիր են ռուսաստանցիներին թույլ տալ մուտք գործել սոցիալական ցանցեր միայն Max «ազգային մեսենջերի» միջոցով"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798199712.5518453,
+ "last_post": 1798201527.4741578,
  "digest_last": {
   "ՀԷՑ": 1798118856.1458707,
   "Վեոլիա Ջուր": 1795366029.3648093
