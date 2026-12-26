@@ -1,16 +1,5 @@
 {
  "seen": [
-  "tg:twentyfournews/336318",
-  "Aravot.am:https://www.aravot.am/?p=1602242",
-  "tg:twentyfournews/336317",
-  "Aravot.am:https://www.aravot.am/?p=1601918",
-  "168.am:https://168.am/?p=2540619",
-  "tg:RadarARM/83930",
-  "168.am:https://168.am/?p=2540624",
-  "tg:fastsportstv/27307",
-  "tg:twentyfournews/336319",
-  "News.am:https://news.am/hy/news/1083121",
-  "tg:shamshyan_com/59059",
   "tg:RadarARM/83932",
   "News.am:https://news.am/hy/news/1083131",
   "Factor.am:https://factor.am/?p=1093518",
@@ -2999,10 +2988,20 @@
   "News.am:https://news.am/hy/news/1083707",
   "News.am:https://news.am/hy/news/1083706",
   "News.am:https://news.am/hy/news/1083705",
-  "News.am:https://news.am/hy/news/1083721"
+  "News.am:https://news.am/hy/news/1083721",
+  "tg:twentyfournews/336814",
+  "Armsport.am:https://armsport.am/?p=617181",
+  "Hetq:https://hetq.am/hy/article/186574",
+  "Factor.am:https://factor.am/?p=1094282",
+  "Aravot.am:https://www.aravot.am/?p=1602829",
+  "168.am:https://168.am/?p=2542256",
+  "tg:twentyfournews/336813",
+  "Aravot.am:https://www.aravot.am/?p=1602828",
+  "tg:twentyfournews/336812",
+  "News.am:https://news.am/hy/news/1083708",
+  "1in.am:https://www.1in.am/?p=3794393"
  ],
  "titles": [
-  "Փաշինյանը Լուկաշենկոյին առաջարկում է հրապարակել երկխոսության փակ հատվածը",
   "ԱՄՆ-ն ու Չինաստանը վեց ամսով երկարաձգել են առևտրային համաձայնագիրը՝ ԱԲ չիպերի շուրջ լարվածության ֆոնին",
   "ՍԴ-ն կասեցրել է ՀՀ քաղաքացիներին քվեարկելու իրավունքից զրկող կարգավորման վերաբերյալ գործի վարույթը",
   "Հանդես են գալիս վարկերի տրամադրման առաջարկներով. ԿԲ զգուշացումը՝ մի շարք անձանց գործունեության վերաբերյալ (ֆոտո)",
@@ -3301,7 +3300,8 @@
   "«Քրեական հեղինակությունը», գտնվելով տնային կալանքի տակ, մասնակցել է զինված «ռազբորկայի». «Ժողովուրդ»",
   "Իրանն Ավստրալիայի ռազմածովային ուժերը ճանաչել է որպես ահաբեկչական կազմակերպություն",
   "Նիդեռլանդներում հոգեբուժական կլինիկայի պացիենտները պատանդներ են վերցրել",
-  "Երեւանում բժիշկ ամուսինների են դանակահшրել"
+  "Երեւանում բժիշկ ամուսինների են դանակահшրել",
+  "Վթարային ջրանջատում Երևանի Արաբկիր վարչական շրջանում"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798268769.479912,
+ "last_post": 1798269692.9638803,
  "digest_last": {
   "ՀԷՑ": 1798204849.3570201,
   "Վեոլիա Ջուր": 1795366029.3648093
