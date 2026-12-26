@@ -1,19 +1,5 @@
 {
  "seen": [
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/apivony-mankakan-orvorvocum-u-mahtshakalum-irani-qaghaqaci-e-dzerbakalvel-110743322.html",
-  "Armsport.am:https://armsport.am/?p=616990",
-  "tg:twentyfournews/336351",
-  "News.am:https://news.am/hy/news/1083153",
-  "Hetq:https://hetq.am/hy/article/186509",
-  "168.am:https://168.am/?p=2540704",
-  "tg:twentyfournews/336350",
-  "News.am:https://news.am/hy/news/1083152",
-  "Aravot.am:https://www.aravot.am/?p=1602283",
-  "168.am:https://168.am/?p=2540698",
-  "tg:twentyfournews/336349",
-  "News.am:https://news.am/hy/news/1083147",
-  "tg:twentyfournews/336348",
-  "Aravot.am:https://www.aravot.am/?p=1602282",
   "Hetq:https://hetq.am/hy/article/186430",
   "1in.am:https://www.1in.am/?p=3793444",
   "Factor.am:https://factor.am/?p=1093607",
@@ -2999,11 +2985,23 @@
   "tg:twentyfournews/336833",
   "News.am:https://news.am/hy/news/1083735",
   "Aravot.am:https://www.aravot.am/?p=1602840",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261226/kuban-patrastvum-e-amn-i-hnaravvor-razmakan-gvortsvoghutjany-wsj-110827952.html"
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261226/kuban-patrastvum-e-amn-i-hnaravvor-razmakan-gvortsvoghutjany-wsj-110827952.html",
+  "tg:shamshyan_com/59213",
+  "tg:twentyfournews/336835",
+  "tg:RadarARM/84043",
+  "News.am:https://news.am/hy/news/1083738",
+  "Hetq:https://hetq.am/hy/article/186580",
+  "Factor.am:https://factor.am/?p=1094310",
+  "Aravot.am:https://www.aravot.am/?p=1602844",
+  "168.am:https://168.am/?p=2542425",
+  "1in.am:https://www.1in.am/?p=3794573",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261226/erevanum-knvojy-tsetsats-ev-atrtshanakvov-sparnacats-tghamardy-kalanavvorvel-e-qk-110828064.html",
+  "News.am:https://news.am/hy/news/1083750",
+  "Hetq:https://hetq.am/hy/article/186579",
+  "1in.am:https://www.1in.am/?p=3794418",
+  "tg:RadarARM/84042"
  ],
  "titles": [
-  "Տարեվերջյան պարգևավճարները բոլոր տեղերում են կրճատվել, այդ թվում՝ վարչապետի աշխատակազմում, նախարարություններում. Փաշինյան",
-  "Զելենսկին հայտարարել է, որ հրադադարից առաջ Թրամփին նախազգուշացրել է ՌԴ-ի հարձակման մասին և խնդրել միջամտել",
   "Պերմում կալանավորել են տեղի ադրբեջանական ինքնավարության ղեկավար Չինգիզ Իսաևին",
   "«Այսօր խոսում են, որ պարգևավճար չեն ստանում, վաղը աշխատավարձ չեն ստանալու, որովհետև այդտեղ չեն աշխատելու»․ Փաշինյանը սպառնաց",
   "🟨 🟥 Հայ-թուրքական պետական սահմանի «Մարգարա» ուղեկալի սահմանային շերտում` Արաքս գետի ափին հայտնաբերվել և ձերբակալվել են ՀՀ քաղաքացիներ Դ. Հ-ն, Կ.Կ-ն և Ս. Մ-ն: ",
@@ -3301,7 +3299,9 @@
   "‼️‼️‼️ Բժշկին դանակահարած որդին նախկինում դատապարտված է եղել․ ի՞նչ է բացահայտվել",
   "Հարավային Կորեան սկսել է սեփական միջուկային սուզանավերի մշակումը",
   "Ատրճանակը պահել է կնոջ ուղղությամբ և սպառնացել է սպանել",
-  "Կուբան պատրաստվում է ԱՄՆ-ի հնարավոր ռազմական գործողությանը․ WSJ"
+  "Կուբան պատրաստվում է ԱՄՆ-ի հնարավոր ռազմական գործողությանը․ WSJ",
+  "Գերմանիայից Հայաստան ուղարկված ծանրոցում 512 գրամ կետամին է հայտնաբերվել․ ձերբակալվել է Վիետնամի երեք քաղաքացի",
+  "🟨 Թուրքիայի Ուլուդաղ լեռնադահուկային հանգստավայրում անսարքության պատճառով ճոպանուղին կանգ է առել, 72 մարդ արգելափակվել է խցիկներում։"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798281740.3876228,
+ "last_post": 1798282694.640322,
  "digest_last": {
   "ՀԷՑ": 1798204849.3570201,
   "Վեոլիա Ջուր": 1795366029.3648093
