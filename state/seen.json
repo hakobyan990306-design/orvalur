@@ -1,16 +1,5 @@
 {
  "seen": [
-  "Factor.am:https://factor.am/?p=1093583",
-  "Aravot.am:https://www.aravot.am/?p=1602280",
-  "168.am:https://168.am/?p=2540695",
-  "tg:twentyfournews/336346",
-  "News.am:https://news.am/hy/video/1083148",
-  "Aravot.am:https://www.aravot.am/?p=1602277",
-  "168.am:https://168.am/?p=2540642",
-  "tg:twentyfournews/336345",
-  "News.am:https://news.am/hy/news/1083149",
-  "tg:twentyfournews/336344",
-  "tg:twentyfournews/336343",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/apivony-mankakan-orvorvocum-u-mahtshakalum-irani-qaghaqaci-e-dzerbakalvel-110743322.html",
   "Armsport.am:https://armsport.am/?p=616990",
   "tg:twentyfournews/336351",
@@ -2999,11 +2988,20 @@
   "Hetq:https://hetq.am/hy/article/186507",
   "tg:twentyfournews/336831",
   "News.am:https://news.am/hy/news/1083733",
-  "1in.am:https://www.1in.am/?p=3794565"
+  "1in.am:https://www.1in.am/?p=3794565",
+  "tg:twentyfournews/336834",
+  "Armsport.am:https://armsport.am/?p=617192",
+  "News.am:https://news.am/hy/news/1083736",
+  "Hetq:https://hetq.am/hy/article/186508",
+  "Aravot.am:https://www.aravot.am/?p=1602841",
+  "168.am:https://168.am/?p=2542298",
+  "1in.am:https://www.1in.am/?p=3794568",
+  "tg:twentyfournews/336833",
+  "News.am:https://news.am/hy/news/1083735",
+  "Aravot.am:https://www.aravot.am/?p=1602840",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261226/kuban-patrastvum-e-amn-i-hnaravvor-razmakan-gvortsvoghutjany-wsj-110827952.html"
  ],
  "titles": [
-  "«Փաշինյանական ռեժիմի ռեպրեսիաների զոհերի թանգարանի համար լավագույն վայրը հենց այս դատարանի շենքն է»․ Արմեն Աշոտյան",
-  "Ռուսաստանը և Ուկրաինան իրականացրել են զnhված զինծառայողների մարմինների հերթական փոխանակումը",
   "Տարեվերջյան պարգևավճարները բոլոր տեղերում են կրճատվել, այդ թվում՝ վարչապետի աշխատակազմում, նախարարություններում. Փաշինյան",
   "Զելենսկին հայտարարել է, որ հրադադարից առաջ Թրամփին նախազգուշացրել է ՌԴ-ի հարձակման մասին և խնդրել միջամտել",
   "Պերմում կալանավորել են տեղի ադրբեջանական ինքնավարության ղեկավար Չինգիզ Իսաևին",
@@ -3301,7 +3299,9 @@
   "Մոսկվայի կենտրոնում գտնվող պիցցերիայում էլեկտրական ինքնագլոր է պայթել",
   "Սեյրան Օհանյանի պաշտոնեական լիազորությունների անցման վերաբերյալ քրեական վարույթի նախաքննությունն ավարտվել է",
   "‼️‼️‼️ Բժշկին դանակահարած որդին նախկինում դատապարտված է եղել․ ի՞նչ է բացահայտվել",
-  "Հարավային Կորեան սկսել է սեփական միջուկային սուզանավերի մշակումը"
+  "Հարավային Կորեան սկսել է սեփական միջուկային սուզանավերի մշակումը",
+  "Ատրճանակը պահել է կնոջ ուղղությամբ և սպառնացել է սպանել",
+  "Կուբան պատրաստվում է ԱՄՆ-ի հնարավոր ռազմական գործողությանը․ WSJ"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798280963.761094,
+ "last_post": 1798281740.3876228,
  "digest_last": {
   "ՀԷՑ": 1798204849.3570201,
   "Վեոլիա Ջուր": 1795366029.3648093
