@@ -1,17 +1,5 @@
 {
  "seen": [
-  "News.am:https://news.am/hy/news/1083196",
-  "Factor.am:https://factor.am/?p=1093667",
-  "Aravot.am:https://www.aravot.am/?p=1602325",
-  "168.am:https://168.am/?p=2540843",
-  "1in.am:https://www.1in.am/?p=3793406",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/33-tari-anc-dzerbakalvel-en-vanqi-juraji-spanutjann-ozhandakats-andzinq-qk-110751846.html",
-  "tg:twentyfournews/336377",
-  "News.am:https://news.am/hy/news/1083180",
-  "Factor.am:https://factor.am/?p=1093660",
-  "Aravot.am:https://www.aravot.am/?p=1602323",
-  "168.am:https://168.am/?p=2540838",
-  "1in.am:https://www.1in.am/?p=3793496",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/eatm-navti-ev-navtamterqneri-yndhanur-shukaneri-dzevavvorman-zhamkety-erkaradzgvel-e-110751095.html",
   "tg:twentyfournews/336376",
   "News.am:https://news.am/hy/news/1083194",
@@ -2999,10 +2987,21 @@
   "tg:shamshyan_com/59230",
   "tg:factoram/76482",
   "1in.am:https://www.1in.am/?p=3794503",
-  "tg:twentyfournews/336861"
+  "tg:twentyfournews/336861",
+  "tg:twentyfournews/336862",
+  "tg:RadarARM/84047",
+  "tg:factoram/76483",
+  "News.am:https://news.am/hy/news/1083769",
+  "Hetq:https://hetq.am/hy/article/186481",
+  "Factor.am:https://factor.am/?p=1094333",
+  "168.am:https://168.am/?p=2542538",
+  "1in.am:https://www.1in.am/?p=3794600",
+  "News.am:https://news.am/hy/news/1083785",
+  "News.am:https://news.am/hy/news/1083784",
+  "News.am:https://news.am/hy/news/1083782",
+  "News.am:https://news.am/hy/news/1083783"
  ],
  "titles": [
-  "Արման Իսրայելյանը նշանակվել է Նիդերլանդների Թագավորությունում ՀՀ արտակարգ և լիազոր դեսպան",
   "Ավտոպահեստամասերի առևտրի ոլորտում շուրջ 688 միլիոն դրամի ստվերային շրջանառության դեպք է բացահայտվել",
   "Անսպասելի եռյակ, Մեսսին՝ թոփ-10-ում, իսկ Ռոնալդուն՝ 60-րդը․ The Guardian-ը հրապարակել է 2026-ի լավագույն ֆուտբոլիստների վարկանիշը",
   "Վերաքննիչ դատարանը մերժել է Ալեն Սիմոնյանի բողոքը. Գեղամ Մանուկյանի խոսքերը զրպարտություն չեն համարվել",
@@ -3301,7 +3300,8 @@
   "Խոշոր ավտովթար՝ Արարատի մարզում․ Զորակ բնակավայրում բախվել են «Mercedes»-ը և «Toyota»-ն․ վերջինը բախվել է բնակչի տան քարե պատնեշին և փլուզել այն․ կան վիրավորներ․ «Toyota»-ն հաշվառված է Մասիսի համայնքա",
   "Իրանն ԱՄՆ-ի հետ հրադադարի շուրջ լուրջ բանակցություններ չի վարում․ Արաղչի",
   "7 միլիարդ դոլարի պահուստ. ինչի՞ է պատրաստվում Կենտրոնական բանկը",
-  "TRIPP-ը հնարավորություն կտա կրճատել Կենտրոնական Ասիայի և ԱՄՆ-ի միջև բեռների տարանցման ժամանակը մինչև 50%-ով. Փիգոթ"
+  "TRIPP-ը հնարավորություն կտա կրճատել Կենտրոնական Ասիայի և ԱՄՆ-ի միջև բեռների տարանցման ժամանակը մինչև 50%-ով. Փիգոթ",
+  "Սեուլի հազարավոր բնակիչներ ցույցերի են դուրս եկել Հարավային Կորեայի Գերագույն դատարանի նախագահի իմփիչմենթի հարցով"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,13 +3319,8 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {
-  "Hetq:https://hetq.am/hy/article/186481": {
-   "score": 5,
-   "since": 1798299852.1194613
-  }
- },
- "last_post": 1798300500.6551085,
+ "pending": {},
+ "last_post": 1798300778.2384562,
  "digest_last": {
   "ՀԷՑ": 1798204849.3570201,
   "Վեոլիա Ջուր": 1795366029.3648093
