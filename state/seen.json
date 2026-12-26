@@ -1,20 +1,5 @@
 {
  "seen": [
-  "Armsport.am:https://armsport.am/?p=616996",
-  "Factor.am:https://factor.am/?p=1093561",
-  "Aravot.am:https://www.aravot.am/?p=1602262",
-  "168.am:https://168.am/?p=2540538",
-  "1in.am:https://www.1in.am/?p=3793324",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/sedraky-lsel-e-dzajnery-bajc-chi-karvoghacel-ognel-hvory-patmum-e-rvobert-qvocharjani-harsy-110739101.html",
-  "tg:twentyfournews/336332",
-  "Factor.am:https://factor.am/?p=1093556",
-  "Aravot.am:https://www.aravot.am/?p=1602261",
-  "168.am:https://168.am/?p=2540688",
-  "tg:twentyfournews/336331",
-  "Factor.am:https://factor.am/?p=1093516",
-  "Aravot.am:https://www.aravot.am/?p=1602260",
-  "168.am:https://168.am/?p=2540508",
-  "tg:RadarARM/83934",
   "tg:twentyfournews/336336",
   "News.am:https://news.am/hy/news/1083143",
   "Factor.am:https://factor.am/?p=1093532",
@@ -2999,11 +2984,24 @@
   "News.am:https://news.am/hy/news/1083716",
   "News.am:https://news.am/hy/news/1083734",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261226/cucapajtvov-ashakertin-harvatsats-dasvari-nkatmamb-khapanman-mijvoc-e-yntrvel-tnajin-kalanqy-110825438.html",
-  "News.am:https://news.am/hy/news/1083719"
+  "News.am:https://news.am/hy/news/1083719",
+  "tg:twentyfournews/336823",
+  "tg:RadarARM/84039",
+  "Factor.am:https://factor.am/?p=1094302",
+  "Aravot.am:https://www.aravot.am/?p=1602786",
+  "168.am:https://168.am/?p=2542269",
+  "1in.am:https://www.1in.am/?p=3794454",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261226/erevanum-amusinnerin-danakaharel-e-tghamardu-vordin-ngn-n-herqum-e-kvoghvoputi-varkatsy-110825668.html",
+  "tg:shamshyan_com/59208",
+  "168.am:https://168.am/?p=2542339",
+  "tg:shamshyan_com/59206",
+  "tg:fastsport_am/2308",
+  "tg:shamshyan_com/59204",
+  "tg:fastsport_am/2307",
+  "tg:fastsport_am/2310",
+  "tg:shamshyan_com/59209"
  ],
  "titles": [
-  "Հութիները Սաուդյան Արաբիայում մի շարք օբյեկտներ են թիրախավորել",
-  "Հայաստանում երկարաձգվել է էլեկտրամոբիլների ներմուծման պետական ծրագրի գործողության ժամկետը",
   "Հայաստանում հարկային մուտքերն աճել են 337 մլն դոլարով․ Էդուարդ Հակոբյան",
   "66 մլն դրամը խաղադրույքներով տանուլ տված ընկերության տնօրենը հայտնել էր, թե գումարը գողացել են վթարված մեքենայից․ նա կալանավորվել է",
   "Դատարանը Արմեն Աշոտյանի տնային կալանքը փոխեց վարչական հսկողությամբ",
@@ -3301,7 +3299,9 @@
   "ՊԵԿ-ը 11,5 կգ «ափիոնի» տեղափոխման դեպք է բացահայտել",
   "Բժիշկ ամուսիններին վնասվածքներ է պատճառել որդին․ վերջինս ձերբակալվել է",
   "Ցուցափայտով աշակերտին հարվածած դասվարի նկատմամբ խափանման միջոց է ընտրվել տնային կալանքը",
-  "Սերբիայի նախագահական ընտրությունների ֆավորիտը կոչ է արել չշտապել Ռուսաստանին մեղադրել գործարանում տեղի ունեցած պայթյունի մեջ"
+  "Սերբիայի նախագահական ընտրությունների ֆավորիտը կոչ է արել չշտապել Ռուսաստանին մեղադրել գործարանում տեղի ունեցած պայթյունի մեջ",
+  "Պրեմիեր լիգան մինչև 2027-ը կարգելի չլիցենզավորված բուքմեյքերների գովազդը",
+  "Խոշոր ավտովթար` Երևանում․ Բաբաջանյան փողոցում բախվել են «Avatr»-ը և «Hyundai Elantra»-ն․ կան վիրավորներ․ «Avatr»-ի վարորդը դեպքի վայրից մեկնել է «Զվարթնոց» օդանավակայան՝ Մոսկվա մեկնելու նպատակով․ ՖՈՏՈ"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,14 +3319,19 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {},
- "last_post": 1798275559.3490698,
+ "pending": {
+  "tg:fastsport_am/2309": {
+   "score": 5,
+   "since": 1798276083.0867846
+  }
+ },
+ "last_post": 1798276227.1007388,
  "digest_last": {
   "ՀԷՑ": 1798204849.3570201,
   "Վեոլիա Ջուր": 1795366029.3648093
  },
  "top_used": {
-  "2026-12-26": 14
+  "2026-12-26": 15
  },
- "last_sport": 1798271516.1622868
+ "last_sport": 1798276095.0386348
 }
