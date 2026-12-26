@@ -1,15 +1,5 @@
 {
  "seen": [
-  "tg:fastsportstv/27292",
-  "News.am:https://news.am/hy/video/1083200",
-  "Aravot.am:https://www.aravot.am/?p=1602327",
-  "168.am:https://168.am/?p=2540758",
-  "168.am:https://168.am/?p=2540846",
-  "News.am:https://news.am/hy/news/1083181",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/hvormuzi-shrjanum-akanneri-vra-pajtats-lcanaveri-tivy-hasel-e-6-i-irani-razmatsvovajin-uzher-110754934.html",
-  "Aravot.am:https://www.aravot.am/?p=1602321",
-  "tg:fastsport_am/2290",
-  "tg:shamshyan_com/59077",
   "tg:twentyfournews/336380",
   "Aravot.am:https://www.aravot.am/?p=1602328",
   "168.am:https://168.am/?p=2540722",
@@ -2999,12 +2989,19 @@
   "News.am:https://news.am/hy/news/1083771",
   "1in.am:https://www.1in.am/?p=3794478",
   "1in.am:https://www.1in.am/?p=3794693",
-  "News.am:https://news.am/hy/news/1083787"
+  "News.am:https://news.am/hy/news/1083787",
+  "tg:shamshyan_com/59233",
+  "tg:twentyfournews/336867",
+  "tg:mil_armenia/20011",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261226/sahmanadrutjan-pvopvokhutjan-karmir-gitsy-nakhabann-u-arajin-glukhn-ensrbuhi-galjan-110833997.html",
+  "tg:twentyfournews/336866",
+  "News.am:https://news.am/hy/video/1083788",
+  "Armsport.am:https://armsport.am/?p=617218",
+  "Hetq:https://hetq.am/hy/article/186517",
+  "1in.am:https://www.1in.am/?p=3794559",
+  "News.am:https://news.am/hy/news/1083772"
  ],
  "titles": [
-  "ԱՄՆ-ն ու Չինաստանը ևս վեց ամսով երկարաձգել են առևտրային «հրադադարը»",
-  "7 ծառայող հեռացվել է ՆԳՆ–ից",
-  "Հայաստանն Ադրբեջան է մատակարարել գրեթե 100,000 դոլարի ալյումինե արտադրանք",
   "Ուկրաինան Համաշխարհային բանկից ստացել է մոտ 1,2 միլիարդ դոլար",
   "Լոտիտոն հարձակվել է երկրպագուների և Սարիի վրա՝ «Լացիոյի» հաղթանակից հետո",
   "Պերուում սողանքը 61 մարդու կյանք է խլել, փրկարարները որոնում են անհետ կորած 60 մարդու",
@@ -3301,7 +3298,10 @@
   "Հարավային Սուդանում ռազմական ուղղաթիռ է կործանվել․ զոհվել է 15 մարդ",
   "Ռուսական մահաբեր պայթյուններ Բելգրադում․ ինչի՞ց է Երևանին զգուշացնում NY Times-ը",
   "Թուրքիայում փրկել են ճոպանուղու խափանման հետևանքով օդում մնացած բոլոր 64 հանգստացողներին",
-  "Բեյրութում Սուրբծննդյան զինադադարի ավարտից հետո փակել են օդանավակայան տանող ճանապարհը"
+  "Բեյրութում Սուրբծննդյան զինադադարի ավարտից հետո փակել են օդանավակայան տանող ճանապարհը",
+  "Մոուրինյուն պատրաստ է բաժանվել Ռեալի 5 ֆուտբոլիստից",
+  "33 տարի անց բացահայտվել են Վանքի գումարտակի հրամանատար Յուրի Հակոբյանի սպանությանն օժանդակող անձինք. ՔԿ",
+  "Լեհաստանը հայտնել է Բալթիկ ծովի երկնքում ռուսական Իլ-20 ինքնաթիռի կալանման մասին"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798302264.2506907,
+ "last_post": 1798302972.1374023,
  "digest_last": {
   "ՀԷՑ": 1798204849.3570201,
   "Վեոլիա Ջուր": 1795366029.3648093
@@ -3328,5 +3328,5 @@
  "top_used": {
   "2026-12-26": 15
  },
- "last_sport": 1798298031.9878404
+ "last_sport": 1798302604.466899
 }
