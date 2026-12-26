@@ -1,18 +1,5 @@
 {
  "seen": [
-  "Aravot.am:https://www.aravot.am/?p=1602334",
-  "168.am:https://168.am/?p=2540874",
-  "tg:twentyfournews/336386",
-  "News.am:https://news.am/hy/news/1083193",
-  "Hetq:https://hetq.am/hy/article/186435",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/erevanum-pargevatrel-en-eatmum-hh-apagajin-nvirvats-ashkhatanqneri-mrcujti-haghtvoghnerin-110756007.html",
-  "tg:twentyfournews/336383",
-  "News.am:https://news.am/hy/news/1083205",
-  "Hetq:https://hetq.am/hy/article/186434",
-  "168.am:https://168.am/?p=2540862",
-  "168.am:https://168.am/?p=2540613",
-  "News.am:https://news.am/hy/news/1083201",
-  "tg:fastsport_am/2288",
   "1in.am:https://www.1in.am/?p=3793511",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/es-hajastan-em-veradardzel-100-imanalvov-vor-indz-shutvov-kalanavvorelu-en-sedrak-qvocharjan-110756202.html",
   "tg:twentyfournews/336391",
@@ -2999,11 +2986,22 @@
   "Armsport.am:https://armsport.am/?p=617230",
   "168.am:https://168.am/?p=2542604",
   "News.am:https://news.am/hy/news/1083797",
-  "168.am:https://168.am/?p=2542274"
+  "168.am:https://168.am/?p=2542274",
+  "tg:twentyfournews/336877",
+  "Armsport.am:https://armsport.am/?p=617221",
+  "News.am:https://news.am/hy/news/1083800",
+  "168.am:https://168.am/?p=2542345",
+  "1in.am:https://www.1in.am/?p=3794705",
+  "tg:shamshyan_com/59236",
+  "tg:twentyfournews/336876",
+  "News.am:https://news.am/hy/news/1083779",
+  "Hetq:https://hetq.am/hy/article/186518",
+  "168.am:https://168.am/?p=2542607",
+  "1in.am:https://www.1in.am/?p=3794716",
+  "Hetq:https://hetq.am/hy/article/186582",
+  "tg:shamshyan_com/59238"
  ],
  "titles": [
-  "«Մասկեքով մտել են, երեխեքը սարսափած են». Մուրացանում սպանված 20-ամյա Վահեի գործով կալանավորվածի մայր",
-  "Լավ չէր քայլում, տանը մենակ պառկած է եղել, երբ տունը վшռվել է, մարմինը մոխրшցել. հրդեհ Դաշտավանում",
   "Ավտովթար՝ Սյունիքի մարզում․ Երևան-Մեղրի ավտոճանապարհին 37-ամյա վարորդը «Nissan Tiida»-ով դուրս է եկել ճանապարհի երթևեկելի գոտուց, բախվել ձնակույտերին ու քարերին և հայտնվել ձորակում․ ՖՈՏՈՌԵՊՈՐՏԱԺ",
   "Ամիր Ռահմանին մերժել է «Բեշիկթաշը՝ սպասելով «Միլանի» կամ «Ինտերի» առաջարկին",
   "Վիերին մատնանշել է «Ինտերի» խաղի տեմպի և մտածելակերպի խնդիրները",
@@ -3301,7 +3299,9 @@
   "⚽ Aston Villa FC 2–0 Leeds United FC",
   "Բեգլարյան բժշկական կենտրոնի Ծննդատան ղեկավար Մելս Ավագյանը հերքել է իր դանակահարության մասին լուրերը:",
   "Էր Ռիադում հութիների հրթիռի խոցումից հետո զոհվել է երկու կին, 24 մարդ վիրավորվել է",
-  "Ճապոնիան հաստատել է հաջորդ տարվա ռեկորդային պաշտպանական բյուջեն՝ 82,8 մլրդ դոլարի չափով"
+  "Ճապոնիան հաստատել է հաջորդ տարվա ռեկորդային պաշտպանական բյուջեն՝ 82,8 մլրդ դոլարի չափով",
+  "Գավառում բնակարան է հրդեհվել․ հայտնաբերվել է քաղաքացու դի",
+  "Վրաերթ՝ Զովունի-Եղվարդ ավտոճանապարհին․ «Արևաբաց» ռեստորանի մոտ «Opel»-ը վրաերթի է ենթարկել հետիոտնին․ բժիշկները պայքարում են նրա կյանքի համար․ ՖՈՏՈՌԵՊՈՐՏԱԺ․ ՏԵՍԱՆՅՈՒԹ"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798306402.3379323,
+ "last_post": 1798307318.3563523,
  "digest_last": {
   "ՀԷՑ": 1798204849.3570201,
   "Վեոլիա Ջուր": 1795366029.3648093
