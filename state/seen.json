@@ -1,15 +1,5 @@
 {
  "seen": [
-  "Hetq:https://hetq.am/hy/article/186516",
-  "Factor.am:https://factor.am/?p=1093649",
-  "Aravot.am:https://www.aravot.am/?p=1602318",
-  "168.am:https://168.am/?p=2540796",
-  "1in.am:https://www.1in.am/?p=3793441",
-  "tg:twentyfournews/336368",
-  "News.am:https://news.am/hy/news/1083186",
-  "Factor.am:https://factor.am/?p=1093641",
-  "tg:twentyfournews/336367",
-  "Armsport.am:https://armsport.am/?p=616979",
   "News.am:https://news.am/hy/news/1083174",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/qevosajani-anvan-mrcanaky-kstana-restvorani-hrdehi-zhamanak-mardkanc-prkats-animatvory-110749591.html",
   "1in.am:https://www.1in.am/?p=3793478",
@@ -2999,10 +2989,19 @@
   "tg:shamshyan_com/59224",
   "tg:twentyfournews/336853",
   "168.am:https://168.am/?p=2542543",
-  "Armsport.am:https://armsport.am/?p=617208"
+  "Armsport.am:https://armsport.am/?p=617208",
+  "tg:shamshyan_com/59226",
+  "tg:twentyfournews/336855",
+  "tg:factoram/76481",
+  "Aravot.am:https://www.aravot.am/?p=1602860",
+  "168.am:https://168.am/?p=2542547",
+  "tg:factoram/76480",
+  "News.am:https://news.am/hy/news/1083774",
+  "1in.am:https://www.1in.am/?p=3794680",
+  "1in.am:https://www.1in.am/?p=3794424",
+  "News.am:https://news.am/hy/news/1083760"
  ],
  "titles": [
-  "Ռոդրիգոն մոտ է խաղադաշտ վերադառնալուն․ բրազիլացին կարող է Վինիսիուսին թողնել ստվերում",
   "ՀՀ-ի և Ադրբեջանի միջև դիվանագիտական հարաբերությունները կհաստատվեն համաձայնագրի ստորագրումից հետո",
   "Սպանդարյան գյուղում թմրամիջոց օգտագործելու կասկածանքով ձերբակալվել է 11 մարդ",
   "Կրեմլը մերժել է Ուկրաինայում հրադադարը երկու շաբաթով երկարաձգելու Զելենսկու կոչը",
@@ -3301,7 +3300,8 @@
   "Մեծ Բրիտանիայի իշխանությունները դիտարկում են խորտակված նավը ծովի հատակից բարձրացնելու հնարավորությունը․ նավում շուրջ 1,1 մլրդ ֆունտ ստեռլինգ արժողությամբ ոսկի կա",
   "Հայաստանը ցրտերի ֆոնին թարմացրել է ռուսական գազի ներմուծման ռեկորդը․ «Գազպրոմ»",
   "Կատարի, Թուրքիայի և Եգիպտոսի ընկերությունները 26 մլրդ դոլար կներդնեն Դամասկոսի վերականգնման համար",
-  "Բարսելոնան առաջ է անցել Ռեալից Հալանդի համար պայքարում․ TEAMtalk"
+  "Բարսելոնան առաջ է անցել Ռեալից Հալանդի համար պայքարում․ TEAMtalk",
+  "Մալդիվներում Սուրբծննդյան տոնակատարությունների արգելքը սկանդալ է առաջացրել․ իշխանությունները ներքին ստուգում են սկսել"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798295289.2334313,
+ "last_post": 1798296222.018037,
  "digest_last": {
   "ՀԷՑ": 1798204849.3570201,
   "Վեոլիա Ջուր": 1795366029.3648093
