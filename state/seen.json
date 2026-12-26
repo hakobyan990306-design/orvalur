@@ -1,19 +1,5 @@
 {
  "seen": [
-  "tg:twentyfournews/336380",
-  "Aravot.am:https://www.aravot.am/?p=1602328",
-  "168.am:https://168.am/?p=2540722",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/rd-pn-ghekavarn-ajcelel-e-hjusis-khmbavvorman-teghakajman-vajr-inch-en-zekucel-nran-110755436.html",
-  "tg:shamshyan_com/59076",
-  "168.am:https://168.am/?p=2540850",
-  "1in.am:https://www.1in.am/?p=3793408",
-  "168.am:https://168.am/?p=2540849",
-  "1in.am:https://www.1in.am/?p=3793499",
-  "Factor.am:https://factor.am/?p=1093679",
-  "Factor.am:https://factor.am/?p=1093676",
-  "tg:fastsport_am/2289",
-  "News.am:https://news.am/hy/news/1083190",
-  "1in.am:https://www.1in.am/?p=3793502",
   "News.am:https://news.am/hy/news/1083189",
   "tg:shamshyan_com/59080",
   "tg:twentyfournews/336385",
@@ -2999,12 +2985,23 @@
   "Armsport.am:https://armsport.am/?p=617218",
   "Hetq:https://hetq.am/hy/article/186517",
   "1in.am:https://www.1in.am/?p=3794559",
-  "News.am:https://news.am/hy/news/1083772"
+  "News.am:https://news.am/hy/news/1083772",
+  "tg:shamshyan_com/59234",
+  "tg:RadarARM/84048",
+  "Armsport.am:https://armsport.am/?p=617227",
+  "1in.am:https://www.1in.am/?p=3794570",
+  "tg:twentyfournews/336870",
+  "News.am:https://news.am/hy/news/1083790",
+  "168.am:https://168.am/?p=2542565",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261226/rusastanic-erevan-zhamanvogh-5-chvert-ushanum-e-110834686.html",
+  "tg:twentyfournews/336869",
+  "tg:twentyfournews/336871",
+  "1in.am:https://www.1in.am/?p=3794696",
+  "168.am:https://168.am/?p=2542598",
+  "News.am:https://news.am/hy/news/1083773",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261226/tehrany-harevan-erkrnerin-kvoch-e-anum-zgvon-linel-artaqin-uzheri-mijamtutjan-harcum-110834552.html"
  ],
  "titles": [
-  "Ուկրաինան Համաշխարհային բանկից ստացել է մոտ 1,2 միլիարդ դոլար",
-  "Լոտիտոն հարձակվել է երկրպագուների և Սարիի վրա՝ «Լացիոյի» հաղթանակից հետո",
-  "Պերուում սողանքը 61 մարդու կյանք է խլել, փրկարարները որոնում են անհետ կորած 60 մարդու",
   "Բելգիան համաձայնություն է տվել Ուկրաինային տասը միավոր F-16 կործանիչ փոխանցելուն",
   "Բաքվի արձագանքը Թուրքիայի կողմից ՀՀ-ի հետ սահմանի բացմանը՝ առանց Հայաստան-Ադրբեջան խաղաղության պայմանագրի կնքման",
   "Այս օրերին մտքով հատկապես մեր զոհված տղաների ընտանիքների հետ եմ, մեր սահմաններին ծառայող զինվորների ու նրանց վերադարձին սպասող ծնողների հետ․ Ռազմիկ Պետրոսյանի ամանորյա ուղերձը",
@@ -3301,7 +3298,10 @@
   "Բեյրութում Սուրբծննդյան զինադադարի ավարտից հետո փակել են օդանավակայան տանող ճանապարհը",
   "Մոուրինյուն պատրաստ է բաժանվել Ռեալի 5 ֆուտբոլիստից",
   "33 տարի անց բացահայտվել են Վանքի գումարտակի հրամանատար Յուրի Հակոբյանի սպանությանն օժանդակող անձինք. ՔԿ",
-  "Լեհաստանը հայտնել է Բալթիկ ծովի երկնքում ռուսական Իլ-20 ինքնաթիռի կալանման մասին"
+  "Լեհաստանը հայտնել է Բալթիկ ծովի երկնքում ռուսական Իլ-20 ինքնաթիռի կալանման մասին",
+  "Նիգերիայում Սուրբ Ծննդյան տոնին սննդամթերքի բաշխման ժամանակ առաջացած հրմշտոցի հետևանքով առնվազն 20 մարդ է զոհվել, հայտնում է Associated Press-ը։",
+  "Ձյուն, հորդառատ անձրևներ և առափնյա ջրհեղեղներ․ նոր փոթորիկ է սպառնում ԱՄՆ արևելքին",
+  "Թեհրանը հարևան երկրներին կոչ է անում զգոն լինել արտաքին ուժերի միջամտության հարցում"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798302972.1374023,
+ "last_post": 1798303869.3218527,
  "digest_last": {
   "ՀԷՑ": 1798204849.3570201,
   "Վեոլիա Ջուր": 1795366029.3648093
