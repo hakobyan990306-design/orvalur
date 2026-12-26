@@ -1,17 +1,5 @@
 {
  "seen": [
-  "tg:RadarARM/83932",
-  "News.am:https://news.am/hy/news/1083131",
-  "Factor.am:https://factor.am/?p=1093518",
-  "Aravot.am:https://www.aravot.am/?p=1601958",
-  "168.am:https://168.am/?p=2540657",
-  "1in.am:https://www.1in.am/?p=3793373",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/marti-1-i-gvortsvov-grigvor-grigvorjani-nkatmamb-qreakan-hetapndumy-dadarecvel-e-110737859.html",
-  "tg:shamshyan_com/59058",
-  "tg:twentyfournews/336324",
-  "tg:RadarARM/83931",
-  "News.am:https://news.am/hy/news/1083128",
-  "Factor.am:https://factor.am/?p=1093542",
   "Aravot.am:https://www.aravot.am/?p=1602247",
   "1in.am:https://www.1in.am/?p=3793411",
   "tg:twentyfournews/336323",
@@ -2999,10 +2987,21 @@
   "Aravot.am:https://www.aravot.am/?p=1602828",
   "tg:twentyfournews/336812",
   "News.am:https://news.am/hy/news/1083708",
-  "1in.am:https://www.1in.am/?p=3794393"
+  "1in.am:https://www.1in.am/?p=3794393",
+  "tg:shamshyan_com/59202",
+  "tg:twentyfournews/336816",
+  "tg:RadarARM/84037",
+  "Aravot.am:https://www.aravot.am/?p=1602831",
+  "168.am:https://168.am/?p=2542259",
+  "tg:shamshyan_com/59201",
+  "tg:twentyfournews/336815",
+  "1in.am:https://www.1in.am/?p=3794399",
+  "tg:shamshyan_com/59200",
+  "1in.am:https://www.1in.am/?p=3794396",
+  "tg:fastsportstv/27307",
+  "1in.am:https://www.1in.am/?p=3794401"
  ],
  "titles": [
-  "ԱՄՆ-ն ու Չինաստանը վեց ամսով երկարաձգել են առևտրային համաձայնագիրը՝ ԱԲ չիպերի շուրջ լարվածության ֆոնին",
   "ՍԴ-ն կասեցրել է ՀՀ քաղաքացիներին քվեարկելու իրավունքից զրկող կարգավորման վերաբերյալ գործի վարույթը",
   "Հանդես են գալիս վարկերի տրամադրման առաջարկներով. ԿԲ զգուշացումը՝ մի շարք անձանց գործունեության վերաբերյալ (ֆոտո)",
   "2 օր իրար հետ ենք եղել, ՌԴ այցը հաջող եմ համարում. Նիկոլ Փաշինյան",
@@ -3301,7 +3300,8 @@
   "Իրանն Ավստրալիայի ռազմածովային ուժերը ճանաչել է որպես ահաբեկչական կազմակերպություն",
   "Նիդեռլանդներում հոգեբուժական կլինիկայի պացիենտները պատանդներ են վերցրել",
   "Երեւանում բժիշկ ամուսինների են դանակահшրել",
-  "Վթարային ջրանջատում Երևանի Արաբկիր վարչական շրջանում"
+  "Վթարային ջրանջատում Երևանի Արաբկիր վարչական շրջանում",
+  "🤩✨ Ավելի քան 9 տարի անց «Ռեալը» ժամանել է Լա Կորունյա` այս տարվա վերջին խաղում հյուրընկալվելու «Դեպորտիվոյին»:"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,13 +3320,13 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798269692.9638803,
+ "last_post": 1798270593.9932349,
  "digest_last": {
   "ՀԷՑ": 1798204849.3570201,
   "Վեոլիա Ջուր": 1795366029.3648093
  },
  "top_used": {
-  "2026-12-26": 12
+  "2026-12-26": 13
  },
- "last_sport": 1798265121.012351
+ "last_sport": 1798270593.993239
 }
