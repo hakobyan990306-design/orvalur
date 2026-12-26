@@ -1,16 +1,5 @@
 {
  "seen": [
-  "News.am:https://news.am/hy/news/1083144",
-  "Hetq:https://hetq.am/hy/article/186507",
-  "Factor.am:https://factor.am/?p=1093590",
-  "Aravot.am:https://www.aravot.am/?p=1602270",
-  "168.am:https://168.am/?p=2540627",
-  "1in.am:https://www.1in.am/?p=3793435",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/zakharvovan-patmel-e-khvorhrdajin-hetakhuzutjan-arajin-ghekavar-hakvob-davtjani-masin--110742268.html",
-  "tg:shamshyan_com/59064",
-  "tg:twentyfournews/336341",
-  "News.am:https://news.am/hy/news/1083141",
-  "Factor.am:https://factor.am/?p=1093546",
   "Aravot.am:https://www.aravot.am/?p=1602269",
   "168.am:https://168.am/?p=2540621",
   "1in.am:https://www.1in.am/?p=3793385",
@@ -2999,10 +2988,20 @@
   "168.am:https://168.am/?p=2542368",
   "tg:shamshyan_com/59211",
   "News.am:https://news.am/hy/news/1083726",
-  "tg:fastsportstv/27295"
+  "tg:fastsportstv/27295",
+  "tg:twentyfournews/336830",
+  "Factor.am:https://factor.am/?p=1094305",
+  "168.am:https://168.am/?p=2542317",
+  "1in.am:https://www.1in.am/?p=3794412",
+  "News.am:https://news.am/hy/news/1083745",
+  "1in.am:https://www.1in.am/?p=3794550",
+  "News.am:https://news.am/hy/news/1083732",
+  "1in.am:https://www.1in.am/?p=3794547",
+  "News.am:https://news.am/hy/news/1083727",
+  "News.am:https://news.am/hy/news/1083746",
+  "1in.am:https://www.1in.am/?p=3794542"
  ],
  "titles": [
-  "«Եկեք նայենք հետ՝ ինչ-որ մեկի ոտքերի՞ն են ԵԱՏՄ այդ սահմանափակումները»․ Նիկոլ Փաշինյան",
   "Աֆղանստանը հայտարարել է Պակիստանին ավիահարվածներ հասցնելու մասին. Իսլամաբադը հերքել է այս պնդումը",
   "Շչեսնին ակնարկել է հեռանալու մասին․ ինչ քայլ է պատրաստում Բարսելոնան",
   "ՄԱԿ-ը պատմության մեջ առաջին անգամ կին կղեկավարի",
@@ -3301,7 +3300,8 @@
   "Դիեգո Ֆորլանը պատմել է «Մանչեսթեր Յունայթեդից» հեռանալու պատճառը",
   "Մանդելայի էֆեկտը / S01E14 /Անհետացած Աղվանք․ ու՞ր կորան աղվանները",
   "Նիգերիայում առնվազն 19 մարդ է զոհվել՝ Սուրբ Ծննդին անվճար սնունդ ստանալու ժամանակ առաջացած հրմշտոցի հետևանքով",
-  "🟢⏳ Կոնֆերենցիաների լիգայի Լիգայի փուլը մոտեցել է ավարտին."
+  "🟢⏳ Կոնֆերենցիաների լիգայի Լիգայի փուլը մոտեցել է ավարտին.",
+  "Մոսկվայի կենտրոնում գտնվող պիցցերիայում էլեկտրական ինքնագլոր է պայթել"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798279030.844566,
+ "last_post": 1798279745.0623608,
  "digest_last": {
   "ՀԷՑ": 1798204849.3570201,
   "Վեոլիա Ջուր": 1795366029.3648093
