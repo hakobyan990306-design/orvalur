@@ -1,16 +1,5 @@
 {
  "seen": [
-  "168.am:https://168.am/?p=2541050",
-  "Factor.am:https://factor.am/?p=1093761",
-  "News.am:https://news.am/hy/news/1083286",
-  "Aravot.am:https://www.aravot.am/?p=1602385",
-  "tg:shamshyan_com/59098",
-  "tg:twentyfournews/336453",
-  "News.am:https://news.am/hy/news/1083298",
-  "Hetq:https://hetq.am/hy/article/186523",
-  "Factor.am:https://factor.am/?p=1093770",
-  "Aravot.am:https://www.aravot.am/?p=1602387",
-  "168.am:https://168.am/?p=2541095",
   "1in.am:https://www.1in.am/?p=3793647",
   "tg:shamshyan_com/59090",
   "tg:twentyfournews/336452",
@@ -2999,10 +2988,20 @@
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261227/mahacel-e-geghasahqi-khshm-vastakavvor-marzich-tatjana-tarasvovan-110843555.html",
   "News.am:https://news.am/hy/news/1083868",
   "tg:twentyfournews/336944",
-  "Armsport.am:https://armsport.am/?p=617300"
+  "Armsport.am:https://armsport.am/?p=617300",
+  "tg:twentyfournews/336948",
+  "News.am:https://news.am/hy/news/1083861",
+  "Aravot.am:https://www.aravot.am/?p=1602923",
+  "168.am:https://168.am/?p=2542371",
+  "1in.am:https://www.1in.am/?p=3794617",
+  "tg:twentyfournews/336947",
+  "News.am:https://news.am/hy/news/1083870",
+  "168.am:https://168.am/?p=2542731",
+  "1in.am:https://www.1in.am/?p=3794759",
+  "Hetq:https://hetq.am/hy/article/186522",
+  "tg:twentyfournews/336946"
  ],
  "titles": [
-  "Վթարի պատճառով 24 ժամ ջուր չի լինելու Արարատի մարզում",
   "Նավթի գներն աճել են – 24/12/26",
   "Ի՞նչ է նշանակում հայ ժողովրդի իղձեր. չկա ոչ մի տեղ ձևակերպված. Փաշինյանն արդարացնում է Սահմանադրության նախագծից այդ ձեւակերպումը հանելը",
   "Դեկտեմբերին Ռուսաստան Փաշինյանի երեք այցերից հետո էլ ՀՀ տնտեսվարողները շարունակում են անորոշության մեջ մնալ․ «Ժողովուրդ»",
@@ -3301,7 +3300,8 @@
   "79 տարեկանում մահացել է գեղասահքի ԽՍՀՄ վաստակավոր մարզիչ Տատյանա Տարասովան։ Այս մասին հայտնել է Ալեքսեյ Տարասովը։",
   "NASA-ի արխիվում Ai-ն միջուկային պայթյունի հետքեր է հայտնաբերել",
   "Մեսսին՝ Հայաստանի ԱԲ գործարանի ներդրո՞ղ․ ինչ է պատմել Firebird AI-ի ղեկավարը",
-  "Պաշտոնական․ Վանն ավարտել է համագործակցությունը գլխավոր մարզչի հետ"
+  "Պաշտոնական․ Վանն ավարտել է համագործակցությունը գլխավոր մարզչի հետ",
+  "Մհեր Սեդրակյանը եւ նրան փոխկապակցված անձինք Հայաստանին կվերադարձնեն 2.8 մլրդ դրամի գույք և դրամական միջոց"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798373932.2870667,
+ "last_post": 1798374843.0002468,
  "digest_last": {
   "ՀԷՑ": 1798204849.3570201,
   "Վեոլիա Ջուր": 1795366029.3648093
