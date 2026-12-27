@@ -1,16 +1,5 @@
 {
  "seen": [
-  "168.am:https://168.am/?p=2541036",
-  "168.am:https://168.am/?p=2541031",
-  "Factor.am:https://factor.am/?p=1093751",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261224/gishery-hardzakman-e-entarkvel-rvostvovi-marzy-ka-mek-zvoh-6-viravvor-110762713.html",
-  "Aravot.am:https://www.aravot.am/?p=1602380",
-  "168.am:https://168.am/?p=2541044",
-  "tg:shamshyan_com/59096",
-  "News.am:https://news.am/hy/video/1083287",
-  "Hetq:https://hetq.am/hy/article/186493",
-  "Aravot.am:https://www.aravot.am/?p=1602281",
-  "168.am:https://168.am/?p=2541079",
   "1in.am:https://www.1in.am/?p=3793637",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261224/hff-um-kadrajin-jard-e-sksvel-meliqbekjani-kadrerin-heracnum-en-zhvoghvovurd-110763549.html",
   "tg:twentyfournews/336444",
@@ -2999,11 +2988,20 @@
   "168.am:https://168.am/?p=2542720",
   "tg:fastsport_am/2321",
   "tg:twentyfournews/336933",
-  "168.am:https://168.am/?p=2542725"
+  "168.am:https://168.am/?p=2542725",
+  "tg:shamshyan_com/59267",
+  "tg:twentyfournews/336937",
+  "168.am:https://168.am/?p=2541223",
+  "1in.am:https://www.1in.am/?p=3794690",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261227/mijukajin-tsragri-shurj-irani-ev-amn-i-banakcutjunnery-pakughi-en-mtel-uljanvov-110843079.html",
+  "tg:shamshyan_com/59266",
+  "tg:twentyfournews/336936",
+  "1in.am:https://www.1in.am/?p=3794789",
+  "tg:twentyfournews/336935",
+  "tg:fastsport_am/2319",
+  "News.am:https://news.am/hy/news/1083852"
  ],
  "titles": [
-  "Իրանում մեծ գործ ենք արել. Թրամփ",
-  "Թուրքիայում վարժարանի 12 աշակերտ թունավորվել է մաքրող միջոցներից",
   "Ի՞նչ խոստում է տվել Երեւանը Բաքվին",
   "Երևանում պարեկները ոստիկանություն են տեղափոխել Հայաստանի ֆուտբոլի ակադեմիայի 2 աշխատակցի. նրանցից մեկի մոտ հայտնաբերվել է «Կրիստալ» տեսակի թմրամիջոց",
   "Ռեալն ու Ատլետիկոն հայացքն ուղղել են Հռոմ․ մադրիդյան ակումբները հետաքրքրված են Լացիոյի առանցքային խաղացողով",
@@ -3301,7 +3299,9 @@
   "⚽ Newcastle United FC 1–2 Manchester City FC",
   "ԱԳՄԱ նախարար. «Մենք ունենք արդեն ձևավորված փորձառություն Ռուսաստանի Դաշնության հետ և կարող է շարունակենք նաև այդ նույն գործընկերությունը նոր ատոմակայանի կառուցման շրջանակներում՝ իհարկե, և մեզ համար սա",
   "🤝 Ipswich Town FC 0–0 Brentford FC",
-  "2027 թ. հունվարի 1-ից՝ ճանապարհային երթևեկության ոլորտի նոր կարգավորումներ․ ուժի մեջ կմտնեն ՆԳՆ օրենսդրական փոփոխությունները"
+  "2027 թ. հունվարի 1-ից՝ ճանապարհային երթևեկության ոլորտի նոր կարգավորումներ․ ուժի մեջ կմտնեն ՆԳՆ օրենսդրական փոփոխությունները",
+  "⚽ Fulham FC 0–4 Brighton & Hove Albion FC",
+  "Մեծ Բրիտանիան ուսումնասիրում է ռուսաստանյան ակտիվներից ստացվող եկամուտների հաշվին Ուկրաինային երկրորդ վարկ տրամադրելու հնարավորությունը"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,10 +3320,6 @@
   "Sputnik Արմենիա"
  ],
  "pending": {
-  "tg:fastsport_am/2319": {
-   "score": 7,
-   "since": 1798369356.078998
-  },
   "tg:fastsport_am/2318": {
    "score": 7,
    "since": 1798369356.078998
@@ -3333,13 +3329,13 @@
    "since": 1798370273.569816
   }
  },
- "last_post": 1798370483.1543643,
+ "last_post": 1798371397.6110282,
  "digest_last": {
   "ՀԷՑ": 1798204849.3570201,
   "Վեոլիա Ջուր": 1795366029.3648093
  },
  "top_used": {
-  "2026-12-27": 14
+  "2026-12-27": 15
  },
- "last_sport": 1798370285.1839383
+ "last_sport": 1798371197.0024743
 }
