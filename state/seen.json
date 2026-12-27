@@ -1,17 +1,5 @@
 {
  "seen": [
-  "tg:twentyfournews/336417",
-  "tg:RadarARM/83947",
-  "tg:factoram/76436",
-  "News.am:https://news.am/hy/news/1083246",
-  "Factor.am:https://factor.am/?p=1093721",
-  "Aravot.am:https://www.aravot.am/?p=1602372",
-  "168.am:https://168.am/?p=2540977",
-  "1in.am:https://www.1in.am/?p=3793429",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261223/rvobert-ev-sedrak-qvocharjanneri-bantajin-kalanqy-erkaradzgvec-1-amsvov-110760163.html",
-  "tg:twentyfournews/336416",
-  "tg:RadarARM/83946",
-  "tg:factoram/76435",
   "Armsport.am:https://armsport.am/?p=617025",
   "News.am:https://news.am/hy/news/1083245",
   "Factor.am:https://factor.am/?p=1093618",
@@ -2999,11 +2987,21 @@
   "tg:twentyfournews/336901",
   "168.am:https://168.am/?p=2542649",
   "1in.am:https://www.1in.am/?p=3794775",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261227/zangvatsajin-bvoghvoqi-cujcer-israjelum-grete-100-mard-e-dzerbakalvel-110838174.html"
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261227/zangvatsajin-bvoghvoqi-cujcer-israjelum-grete-100-mard-e-dzerbakalvel-110838174.html",
+  "tg:twentyfournews/336905",
+  "Hetq:https://hetq.am/hy/article/186585",
+  "Factor.am:https://factor.am/?p=1094344",
+  "168.am:https://168.am/?p=2542654",
+  "1in.am:https://www.1in.am/?p=3794777",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261227/rusastani-zun-harvatsner-e-hascrel-ukrainaji-razmakan-ardjunaberutjan-objektnerin-pn-110838604.html",
+  "tg:twentyfournews/336903",
+  "News.am:https://news.am/hy/news/1083831",
+  "Hetq:https://hetq.am/hy/article/186584",
+  "Hetq:https://hetq.am/hy/article/186519",
+  "News.am:https://news.am/hy/news/1083824",
+  "Armsport.am:https://armsport.am/?p=617280"
  ],
  "titles": [
-  "Երևանի և 8 մարզի մի շարք հասցեներում էլեկտրաէներգիայի անջատումներ կլինեն",
-  "55-ամյա բնակչի տանը թմրամիջոց է հայտնաբերվել. 11 անձ ձերբակալվել է",
   "Պուտինը հայտարարել է Ուկրաինայի ավելի շատ տարածքներ գրավելու ծրագրերի մասին և Զելենսկուց պահանջել ապացուցել իր «լեգիտիմությունը»",
   "ՀՀ տարածքում կան փակ և դժվարանցանելի ավտոճանապարհներ",
   "Լուիս Էնրիկեն նշել է, թե Չեմպիոնների լիգայում որ թիմի հետ այլևս չի ցանկանում հանդիպել",
@@ -3301,7 +3299,9 @@
   "Դոմինիկյան Հանրապետությունը բռնագրավել է Կուբա ուղարկելու համար նախատեսված ավելի քան 265 հազար լիտր դիզելային վառելիք",
   "Հայաստանն առաջին անգամ կստանձնի ԵԱՀԿ նախագահությունը՝ 2030 թվականին",
   "Նորմալ եմ համարում, որ Հայաստանը կարող է Ադրբեջանից գազ գնել. Արարատ Միրզոյան",
-  "BBC. Թուրքիան ուժեղացրել է ՀԱՄԱՍ-ի առաջնորդի թիկնապահական պաշտպանությունը՝ Իսրայելի կողմից մահափորձի մտավախության պատճառով"
+  "BBC. Թուրքիան ուժեղացրել է ՀԱՄԱՍ-ի առաջնորդի թիկնապահական պաշտպանությունը՝ Իսրայելի կողմից մահափորձի մտավախության պատճառով",
+  "Իսրայելի բանակը հայտնել է Գազայի հատվածում ՀԱՄԱՍ-ի ռազմական շտաբի ղեկավարին սպանելու մասին",
+  "ՊՍԺ-ն ռեկորդային գումար է առաջարկել Ռեալի աստղի դիմաց․ մադրիդցիները մերժել են"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,13 +3320,13 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798354931.3507512,
+ "last_post": 1798356748.0329995,
  "digest_last": {
   "ՀԷՑ": 1798204849.3570201,
   "Վեոլիա Ջուր": 1795366029.3648093
  },
  "top_used": {
-  "2026-12-27": 6
+  "2026-12-27": 7
  },
- "last_sport": 1798353116.065299
+ "last_sport": 1798356748.0330033
 }
