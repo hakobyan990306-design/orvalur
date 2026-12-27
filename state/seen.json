@@ -1,12 +1,5 @@
 {
  "seen": [
-  "Hetq:https://hetq.am/hy/article/186448",
-  "Factor.am:https://factor.am/?p=1093808",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261224/pargevatrumneri-pattsharvov-hh-ekvonvomikaji-nakhararutjany-lracucich-100-mln-dram-e-petq-110767562.html",
-  "tg:twentyfournews/336479",
-  "Hetq:https://hetq.am/hy/article/186445",
-  "Factor.am:https://factor.am/?p=1093728",
-  "Aravot.am:https://www.aravot.am/?p=1602407",
   "168.am:https://168.am/?p=2541067",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261224/hh-nermutsvvogh-smartfvonnern-u-nvotbuqery-kdrvoshmavvorven-pek-nakhagahy-nerkajacrec-nakhagitsy-110766101.html",
   "tg:twentyfournews/336478",
@@ -2999,10 +2992,16 @@
   "1in.am:https://www.1in.am/?p=3794845",
   "168.am:https://168.am/?p=2542766",
   "1in.am:https://www.1in.am/?p=3794885",
-  "tg:twentyfournews/336979"
+  "tg:twentyfournews/336979",
+  "168.am:https://168.am/?p=2541927",
+  "1in.am:https://www.1in.am/?p=3794888",
+  "tg:twentyfournews/336982",
+  "tg:twentyfournews/336981",
+  "Hetq:https://hetq.am/hy/article/186526",
+  "tg:twentyfournews/336983",
+  "News.am:https://news.am/hy/news/1083887"
  ],
  "titles": [
-  "Հրդեհ արտադրամասում",
   "Ադրբեջանցի լրագրող Աֆղան Սադիգովը դատապարտվել է 8 տարվա ազատազրկման",
   "Դեղերը լիազորված անձի միջոցով ստանալու համար լիազորագիր և անձը հաստատող փաստաթուղթ կպահանջվի",
   "ՊԵԿ պաշտոնյան սուպերմարկետի տերերից կաշառք է ուզել. ձայնագրություն։",
@@ -3301,7 +3300,8 @@
   "Մարիամ Մկրտչյանը արագ շախմատի աշխարհի առաջնությունում հաղթել է աշխարհի նախկին չեմպիոնին",
   "Իսրայելի ռազմաօդային ուժերի մայորը Իրանի դեմ հարվածների վերաբերյալ խաղադրույքներով 52 հազարից ավելի դոլար է շահել․ նրան մեղադրում են գաղտնի տվյալներ օգտագործելու մեջ",
   "Հունաստանում փոթորիկ է մոլեգնել․ սողանքներ, ջրհեղեղներ և լաստանավային երթևեկության խափանումներ",
-  "Գերմանիան ՄԱԿ-ի կոչից հետո էլ Սիրիա է արտաքսել մորն ու 4-ամյա դստերը"
+  "Գերմանիան ՄԱԿ-ի կոչից հետո էլ Սիրիա է արտաքսել մորն ու 4-ամյա դստերը",
+  "Իրաքը ռազմածովային և ՀՕՊ ուժերի նոր հրամանատարներ է նշանակել «Քաթաիբ Հեզբոլլահ» խմբավորման հետ լարվածության ֆոնին"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798388583.9987588,
+ "last_post": 1798389502.983528,
  "digest_last": {
   "ՀԷՑ": 1798204849.3570201,
   "Վեոլիա Ջուր": 1795366029.3648093
