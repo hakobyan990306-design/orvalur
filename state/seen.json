@@ -1,16 +1,5 @@
 {
  "seen": [
-  "News.am:https://news.am/hy/news/1083238",
-  "News.am:https://news.am/hy/news/1083219",
-  "News.am:https://news.am/hy/news/1083237",
-  "News.am:https://news.am/hy/news/1083218",
-  "News.am:https://news.am/hy/news/1083235",
-  "News.am:https://news.am/hy/news/1083216",
-  "News.am:https://news.am/hy/video/1083234",
-  "News.am:https://news.am/hy/news/1083228",
-  "News.am:https://news.am/hy/news/1083230",
-  "News.am:https://news.am/hy/video/1083229",
-  "168.am:https://168.am/?p=2540701",
   "168.am:https://168.am/?p=2540956",
   "168.am:https://168.am/?p=2540953",
   "168.am:https://168.am/?p=2540573",
@@ -2999,10 +2988,20 @@
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261227/mirzvojany-havanakan-e-hamarum-adrbejanic-hh-i-hamar-gaz-gnely-110837244.html",
   "Armsport.am:https://armsport.am/?p=617257",
   "News.am:https://news.am/hy/news/1083818",
-  "News.am:https://news.am/hy/news/1083817"
+  "News.am:https://news.am/hy/news/1083817",
+  "tg:twentyfournews/336898",
+  "tg:RadarARM/84056",
+  "News.am:https://news.am/hy/news/1083820",
+  "168.am:https://168.am/?p=2542642",
+  "1in.am:https://www.1in.am/?p=3794769",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261227/rd-n-aknkalum-e-eatm-shrjanaknerum-hajastani-het-karucvoghakan-hamagvortsakcutjun-agn-110838016.html",
+  "tg:twentyfournews/336897",
+  "Factor.am:https://factor.am/?p=1094339",
+  "1in.am:https://www.1in.am/?p=3794783",
+  "Factor.am:https://factor.am/?p=1094341",
+  "Armsport.am:https://armsport.am/?p=617253"
  ],
  "titles": [
-  "ԱՄՆ-ի սպառնալիքների պայմաններում երկխոսությունն արդյունք չի տա. Փեզեշքիան",
   "BBC Sport-ը ներկայացրել է 2027 թվականի Ոսկե գնդակի հավակնորդների ցուցակը",
   "Հունվարի 1-ից հազարավոր քաղաքացիներ չեն կարող օգտվել մի շարք ծառայություններից. ՍԴ-ի կողմից անվավեր ճանաչված դրույթը «վերականգնվել է»",
   "Երևանի և 8 մարզի մի շարք հասցեներում էլեկտրաէներգիայի անջատումներ կլինեն",
@@ -3301,7 +3300,8 @@
   "Միրզոյանը հավանական է համարում Ադրբեջանից ՀՀ-ի համար գազ գնելը",
   "Այն, ինչ նա այժմ ցուցադրում է, բավարար չէ․ Դե Զերբին քննադատել է իր ֆուտբոլիստին",
   "Լեհաստանը հայտնել է Ուկրաինայի հետ սահմանի մոտ ռուսաստանյան ԱԹՍ-ի ընկնելու մասին",
-  "Դոմինիկյան Հանրապետությունը բռնագրավել է Կուբա ուղարկելու համար նախատեսված ավելի քան 265 հազար լիտր դիզելային վառելիք"
+  "Դոմինիկյան Հանրապետությունը բռնագրավել է Կուբա ուղարկելու համար նախատեսված ավելի քան 265 հազար լիտր դիզելային վառելիք",
+  "Հայաստանն առաջին անգամ կստանձնի ԵԱՀԿ նախագահությունը՝ 2030 թվականին"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,13 +3319,8 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {
-  "Armsport.am:https://armsport.am/?p=617253": {
-   "score": 5,
-   "since": 1798348332.141296
-  }
- },
- "last_post": 1798353441.0268104,
+ "pending": {},
+ "last_post": 1798353820.975658,
  "digest_last": {
   "ՀԷՑ": 1798204849.3570201,
   "Վեոլիա Ջուր": 1795366029.3648093
