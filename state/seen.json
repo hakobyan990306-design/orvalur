@@ -1,17 +1,5 @@
 {
  "seen": [
-  "1in.am:https://www.1in.am/?p=3793585",
-  "tg:twentyfournews/336426",
-  "News.am:https://news.am/hy/news/1083267",
-  "News.am:https://news.am/hy/news/1083260",
-  "News.am:https://news.am/hy/news/1083259",
-  "tg:twentyfournews/336430",
-  "tg:RadarARM/83952",
-  "News.am:https://news.am/hy/news/1083264",
-  "168.am:https://168.am/?p=2540997",
-  "tg:twentyfournews/336429",
-  "tg:RadarARM/83951",
-  "168.am:https://168.am/?p=2540985",
   "News.am:https://news.am/hy/news/1083261",
   "168.am:https://168.am/?p=2540983",
   "News.am:https://news.am/hy/news/1083266",
@@ -2999,11 +2987,21 @@
   "News.am:https://news.am/hy/news/1083834",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261227/rusastani-zu-n-verahskvoghutjan-e-tak-vercrel-svjatvogvorvovkan-limany-ev-nvovvokasjanvovkan-110841194.html",
   "tg:twentyfournews/336921",
-  "Armsport.am:https://armsport.am/?p=617288"
+  "Armsport.am:https://armsport.am/?p=617288",
+  "tg:twentyfournews/336922",
+  "News.am:https://news.am/hy/news/1083850",
+  "Aravot.am:https://www.aravot.am/?p=1602911",
+  "168.am:https://168.am/?p=2542682",
+  "1in.am:https://www.1in.am/?p=3794519",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261227/10-tari-hanun-3-vajrkjani-vardanjan-eghbajrnery-pvokhum-en-krkesi-masin-patkeracumnery-110807499.html",
+  "tg:twentyfournews/336920",
+  "1in.am:https://www.1in.am/?p=3794650",
+  "News.am:https://news.am/hy/video/1083849",
+  "News.am:https://news.am/hy/news/1083848",
+  "News.am:https://news.am/hy/news/1083836",
+  "Factor.am:https://factor.am/?p=1094355"
  ],
  "titles": [
-  "Մակրոնն Իրանի նախագահին կոչ է արել դադարեցնել Ֆրանսիայի դեմ «թշնամական գործողությունները»",
-  "Փեզեշքիանը հայտարարել է, որ Իրանը պատրաստ է լուծել Եվրոպայի հետ տարաձայնությունները",
   "Դա նորմալ չէ․ Ռաֆինյան գնահատել է Մեսսիի պատմական ռեկորդը գերազանցելու իր հնարավորությունները",
   "ՀՀ–ում այսօր մեծ քանակությամբ ամբարված ցորեն կա․ ինչո՞ւ ֆերմերները չեն շտապում հանձնել այն",
   "Խնդրում եմ ետ կանգնել ակումբը թողնելու ձեր որոշումից․ Վահան Բիչախչյանը բաց նամակով դիմել է Շիրակի նախագահին",
@@ -3301,7 +3299,9 @@
   "Ճապոնիայի Հոկայդո կղզում հրդեհը ոչնչացրել է հինգ շենք․ երկու մարդ զոհվել է, երեքն անհետ կորել են",
   "Ռուսաստանի ԶՈւ-ն վերահսկողության է տակ վերցրել Սվյատոգորովկան, Լիմանը և Նովոկասյանովկան",
   "Դավիթը Բաքվում այսօր գերեվարված է, բայց հոգով՝ ազատ. Դավիթ Իշխանյանի ծննդյան օրն է",
-  "ՀԱՕԿ ընտրություններ. որ ֆեդերացիաներն ու ակումբներն են այս պահի դրությամբ աջակցել Արայիկ Հարությունյանին"
+  "ՀԱՕԿ ընտրություններ. որ ֆեդերացիաներն ու ակումբներն են այս պահի դրությամբ աջակցել Արայիկ Հարությունյանին",
+  "Բանգլադեշի գլխավոր դատախազը սպառնացել է անհապաղ ձերբակալել նախկին վարչապետին, եթե նա վերադառնա Հնդկաստանից",
+  "Ուկրաինական հարվածների թիրախում ռուսական երկու ռազմական օդանավակայան և գործարան է հայտնվել"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,13 +3319,8 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {
-  "tg:twentyfournews/336920": {
-   "score": 5,
-   "since": 1798363870.4235983
-  }
- },
- "last_post": 1798364428.98946,
+ "pending": {},
+ "last_post": 1798364991.6440752,
  "digest_last": {
   "ՀԷՑ": 1798204849.3570201,
   "Վեոլիա Ջուր": 1795366029.3648093
