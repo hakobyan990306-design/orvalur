@@ -1,15 +1,5 @@
 {
  "seen": [
-  "Armsport.am:https://armsport.am/?p=617037",
-  "Hetq:https://hetq.am/hy/article/186442",
-  "tg:twentyfournews/336481",
-  "tg:RadarARM/83958",
-  "News.am:https://news.am/hy/video/1083323",
-  "Hetq:https://hetq.am/hy/article/186526",
-  "Factor.am:https://factor.am/?p=1093793",
-  "Aravot.am:https://www.aravot.am/?p=1602409",
-  "168.am:https://168.am/?p=2541176",
-  "1in.am:https://www.1in.am/?p=3793745",
   "Hetq:https://hetq.am/hy/article/186448",
   "Factor.am:https://factor.am/?p=1093808",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261224/pargevatrumneri-pattsharvov-hh-ekvonvomikaji-nakhararutjany-lracucich-100-mln-dram-e-petq-110767562.html",
@@ -2999,10 +2989,19 @@
   "1in.am:https://www.1in.am/?p=3794553",
   "tg:twentyfournews/336977",
   "News.am:https://news.am/hy/news/1083882",
-  "News.am:https://news.am/hy/news/1083883"
+  "News.am:https://news.am/hy/news/1083883",
+  "tg:twentyfournews/336980",
+  "tg:RadarARM/84066",
+  "Armsport.am:https://armsport.am/?p=617309",
+  "News.am:https://news.am/hy/news/1083884",
+  "Factor.am:https://factor.am/?p=1094386",
+  "168.am:https://168.am/?p=2542781",
+  "1in.am:https://www.1in.am/?p=3794845",
+  "168.am:https://168.am/?p=2542766",
+  "1in.am:https://www.1in.am/?p=3794885",
+  "tg:twentyfournews/336979"
  ],
  "titles": [
-  "Հաշվիչների և տվյալների փոխանցման խնդիրների պատճառով առաջարկվում է հետաձգել էլեկտրաէներգիայի շուկայի ազատականացումը",
   "Հրդեհ արտադրամասում",
   "Ադրբեջանցի լրագրող Աֆղան Սադիգովը դատապարտվել է 8 տարվա ազատազրկման",
   "Դեղերը լիազորված անձի միջոցով ստանալու համար լիազորագիր և անձը հաստատող փաստաթուղթ կպահանջվի",
@@ -3301,7 +3300,8 @@
   "Ինտերը պատրաստ է բաց թողնել Սթոունզին, Էվերթոնը բանակցում է վերադարձի շուրջ",
   "Մարիամ Մկրտչյանը արագ շախմատի աշխարհի առաջնությունում հաղթել է աշխարհի նախկին չեմպիոնին",
   "Իսրայելի ռազմաօդային ուժերի մայորը Իրանի դեմ հարվածների վերաբերյալ խաղադրույքներով 52 հազարից ավելի դոլար է շահել․ նրան մեղադրում են գաղտնի տվյալներ օգտագործելու մեջ",
-  "Հունաստանում փոթորիկ է մոլեգնել․ սողանքներ, ջրհեղեղներ և լաստանավային երթևեկության խափանումներ"
+  "Հունաստանում փոթորիկ է մոլեգնել․ սողանքներ, ջրհեղեղներ և լաստանավային երթևեկության խափանումներ",
+  "Գերմանիան ՄԱԿ-ի կոչից հետո էլ Սիրիա է արտաքսել մորն ու 4-ամյա դստերը"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798387664.02614,
+ "last_post": 1798388583.9987588,
  "digest_last": {
   "ՀԷՑ": 1798204849.3570201,
   "Վեոլիա Ջուր": 1795366029.3648093
