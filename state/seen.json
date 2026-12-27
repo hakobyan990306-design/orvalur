@@ -1,21 +1,5 @@
 {
  "seen": [
-  "tg:twentyfournews/336422",
-  "Hetq:https://hetq.am/hy/article/186440",
-  "tg:twentyfournews/336421",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261224/erevanum-7-tarekan-erekha-e-mahacel-110760913.html",
-  "News.am:https://news.am/hy/news/1083262",
-  "News.am:https://news.am/hy/news/1083249",
-  "Armsport.am:https://armsport.am/?p=617022",
-  "tg:twentyfournews/336425",
-  "News.am:https://news.am/hy/news/1083251",
-  "tg:twentyfournews/336423",
-  "News.am:https://news.am/hy/news/1083256",
-  "News.am:https://news.am/hy/news/1083250",
-  "tg:twentyfournews/336424",
-  "News.am:https://news.am/hy/news/1083252",
-  "News.am:https://news.am/hy/news/1083258",
-  "News.am:https://news.am/hy/news/1083257",
   "tg:twentyfournews/336428",
   "tg:RadarARM/83950",
   "News.am:https://news.am/hy/news/1083268",
@@ -2999,13 +2983,25 @@
   "Factor.am:https://factor.am/?p=1094352",
   "168.am:https://168.am/?p=2542673",
   "News.am:https://news.am/hy/news/1083843",
-  "1in.am:https://www.1in.am/?p=3794638"
+  "1in.am:https://www.1in.am/?p=3794638",
+  "tg:shamshyan_com/59257",
+  "tg:fastsport_am/2317",
+  "tg:twentyfournews/336918",
+  "Aravot.am:https://www.aravot.am/?p=1602910",
+  "168.am:https://168.am/?p=2542675",
+  "1in.am:https://www.1in.am/?p=3794644",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261227/rusastanic-2026-t-artaqsvel-e-aveli-qan-82-hazar-migrant-vvolvodin-110840950.html",
+  "tg:shamshyan_com/59256",
+  "tg:twentyfournews/336917",
+  "News.am:https://news.am/hy/news/1083845",
+  "tg:fastsport_am/2315",
+  "tg:fastsport_am/2314",
+  "News.am:https://news.am/hy/news/1083833",
+  "Hetq:https://hetq.am/hy/article/186520",
+  "tg:fastsport_am/2316",
+  "1in.am:https://www.1in.am/?p=3794810"
  ],
  "titles": [
-  "⚽ Athletic Club 2–1 Real Betis Balompié",
-  "2 օրվա ընթացքում Հորմուզի նեղուցում 12 լցանավ է պայթել. Իրանի ռազմածովային ուժեր",
-  "Մեքսիկայում պայթյունի պահին շունն իր մարմնով պաշտպանել է հղի տիրուհու որովայնը",
-  "«Ժողովուրդ». 8,6 մլն եվրո՝ առանց մրցույթի․ պետությունը դեռ չկառուցված թունելի նախագիծը վերանայելու համար միլիոններ է վճարում",
   "⚽ Chelsea FC 0–2 Aston Villa FC",
   "«Ժողովուրդ». Կառավարությունը կրճատում է սահմանամերձ գյուղացիների պետական աջակցությունը",
   "Փաշինյանի խորհրդականի մայրը՝ մեղադրյալ. «Հրապարակ»",
@@ -3301,7 +3297,11 @@
   "Արտակարգ իրավիճակ՝ Երևանում․ Արաբկիրում հայտնի «Susi Art» գեղեցկության սրահը 10 օրից ավելի է վերածվել է մինի Վենետիկի, որտեղ կարող են անգամ ձուկ պահել․ համատիրությունն էլ «ուղտի ականջում քնած է»․ ՖՈՏՈ",
   "«Պոբեդա» ավիաընկերության ինքնաթիռն արտակարգ վայրէջք է կատարել Վոլգոգրադում՝ բորտուղեկցորդի գիտակցությունը կորցնելու պատճառով",
   "Մորգենթաու. «Գոյություն ունի հայ ժողովրդին ոչնչացնելու համակարգված ծրագիր». ԱՄՆ դեսպանի բացառիկ վկայությունը՝ 1915թ. Հայոց ցեղասպանության մասին",
-  "Սերբիայում բացվել են արտահերթ նախագահական ընտրությունների ընտրատեղամասերը"
+  "Սերբիայում բացվել են արտահերթ նախագահական ընտրությունների ընտրատեղամասերը",
+  "Նեպալի լեռներում ուղղաթիռի կործանման հետևանքով չորս մարդ է զոհվել",
+  "Ռոբերտ Քոչարյանի և որդու կալանքի ժամկետը մեկ ամսով երկարացվեց",
+  "Անդոնի Իրաոլան քննադատել է մրցավարին «Լիվերպուլ»-«Հալ Սիթի» ոչ-ոքիից հետո",
+  "Հայաստանի շրջափակման գինը բարձրանում է"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,13 +3320,13 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798361725.062074,
+ "last_post": 1798363605.5097241,
  "digest_last": {
   "ՀԷՑ": 1798204849.3570201,
   "Վեոլիա Ջուր": 1795366029.3648093
  },
  "top_used": {
-  "2026-12-27": 8
+  "2026-12-27": 10
  },
- "last_sport": 1798360204.0134084
+ "last_sport": 1798363372.654733
 }
