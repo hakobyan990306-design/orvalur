@@ -1,22 +1,5 @@
 {
  "seen": [
-  "tg:RadarARM/83993",
-  "News.am:https://news.am/hy/news/1083511",
-  "News.am:https://news.am/hy/news/1083494",
-  "News.am:https://news.am/hy/news/1083510",
-  "Armsport.am:https://armsport.am/?p=617091",
-  "Aravot.am:https://www.aravot.am/?p=1602601",
-  "News.am:https://news.am/hy/news/1083513",
-  "News.am:https://news.am/hy/news/1083493",
-  "News.am:https://news.am/hy/news/1083492",
-  "tg:shamshyan_com/59145",
-  "tg:twentyfournews/336629",
-  "News.am:https://news.am/hy/news/1083496",
-  "Armsport.am:https://armsport.am/?p=617088",
-  "tg:twentyfournews/336634",
-  "tg:RadarARM/83997",
-  "News.am:https://news.am/hy/news/1083497",
-  "Aravot.am:https://www.aravot.am/?p=1602497",
   "1in.am:https://www.1in.am/?p=3793983",
   "News.am:https://news.am/hy/video/1083518",
   "1in.am:https://www.1in.am/?p=3794020",
@@ -2999,10 +2982,26 @@
   "News.am:https://news.am/hy/news/1084067",
   "168.am:https://168.am/?p=2543313",
   "News.am:https://news.am/hy/news/1084066",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/haghtanaky-mern-e-linelu-putiny-rd-anvtangutjan-khvorhrdi-yndlajnvats-nist-e-anckacrel-110876801.html"
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/haghtanaky-mern-e-linelu-putiny-rd-anvtangutjan-khvorhrdi-yndlajnvats-nist-e-anckacrel-110876801.html",
+  "tg:shamshyan_com/59318",
+  "tg:twentyfournews/337142",
+  "Armsport.am:https://armsport.am/?p=617402",
+  "News.am:https://news.am/hy/video/1084071",
+  "Hetq:https://hetq.am/hy/article/186604",
+  "Factor.am:https://factor.am/?p=1094557",
+  "Aravot.am:https://www.aravot.am/?p=1603093",
+  "168.am:https://168.am/?p=2543397",
+  "1in.am:https://www.1in.am/?p=3795265",
+  "tg:twentyfournews/337141",
+  "168.am:https://168.am/?p=2543394",
+  "1in.am:https://www.1in.am/?p=3795277",
+  "tg:shamshyan_com/59316",
+  "tg:twentyfournews/337139",
+  "168.am:https://168.am/?p=2543381",
+  "168.am:https://168.am/?p=2543386",
+  "tg:shamshyan_com/59317"
  ],
  "titles": [
-  "Երեւանում տղամարդը ծեծել է կնոջը եւ հնչեցրել սպшնության սպառնալիք. նախաքննությունն ավարտվել է",
   "ՌԴ ՊՆ-ն հրադադարից առաջ հարվածել է Զապորոժիեի Պրեոբրաժենսկի կամրջին",
   "Բրազիլիայում տարեցների խնամքի տանը բռնկված հրդեհի հետևանքով առնվազն 14 մարդ է զոհվել",
   "Դիեգո Ֆորլանը պատմել է «Մանչեսթեր Յունայթեդից» հեռանալու պատճառը",
@@ -3301,7 +3300,8 @@
   "Ինտերի ֆուտբոլիստ Ֆեդերիկո Դիմարկոն վնասվածք է ստացել",
   "2027 թիվ կմտնենք տասնյակ քաղբանտարկյալներով. Ռուբեն Մելիքյանը ցանկ է հրապարակել",
   "Ադրբեջանական Ումբակի բանտում փաստաբաններին թույլ չեն տալիս տեսակցել կալանավորներին",
-  "Վարչապետը նոր նշանակում է արել"
+  "Վարչապետը նոր նշանակում է արել",
+  "Մեկնարկել է դեկտեմբեր ամսվա անապահովության նպաստների վճարումը"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798472851.7480395,
+ "last_post": 1798474504.1522183,
  "digest_last": {
   "ՀԷՑ": 1798466253.1797261,
   "Վեոլիա Ջուր": 1795366029.3648093
