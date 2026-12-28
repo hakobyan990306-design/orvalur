@@ -1,19 +1,5 @@
 {
  "seen": [
-  "News.am:https://news.am/hy/news/1083442",
-  "Factor.am:https://factor.am/?p=1093940",
-  "Aravot.am:https://www.aravot.am/?p=1602528",
-  "168.am:https://168.am/?p=2541549",
-  "1in.am:https://www.1in.am/?p=3793839",
-  "tg:twentyfournews/336563",
-  "News.am:https://news.am/hy/video/1083440",
-  "168.am:https://168.am/?p=2541538",
-  "1in.am:https://www.1in.am/?p=3793939",
-  "News.am:https://news.am/hy/news/1083422",
-  "168.am:https://168.am/?p=2541492",
-  "News.am:https://news.am/hy/news/1083438",
-  "168.am:https://168.am/?p=2541541",
-  "News.am:https://news.am/hy/news/1083437",
   "News.am:https://news.am/hy/news/1083439",
   "News.am:https://news.am/hy/news/1083436",
   "tg:twentyfournews/336565",
@@ -2999,11 +2985,23 @@
   "1in.am:https://www.1in.am/?p=3795070",
   "Armsport.am:https://armsport.am/?p=617358",
   "Hetq:https://hetq.am/hy/article/186543",
-  "tg:twentyfournews/337083"
+  "tg:twentyfournews/337083",
+  "tg:shamshyan_com/59301",
+  "tg:twentyfournews/337086",
+  "tg:RadarARM/84094",
+  "Aravot.am:https://www.aravot.am/?p=1603015",
+  "168.am:https://168.am/?p=2543034",
+  "1in.am:https://www.1in.am/?p=3795082",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/akumbneri-vra-tshnshum-e-gvortsadrvel-gevvorg-ghazarjany-hff-nakhagah-chyntrvelu-masin-110862193.html",
+  "tg:twentyfournews/337085",
+  "News.am:https://news.am/hy/news/1083936",
+  "News.am:https://news.am/hy/news/1084002",
+  "News.am:https://news.am/hy/news/1084005",
+  "News.am:https://news.am/hy/video/1084003",
+  "Hetq:https://hetq.am/hy/article/186544",
+  "Factor.am:https://factor.am/?p=1094528"
  ],
  "titles": [
-  "Հեղուկ գազը՝ 310 դրամ․ ինչո՞ւ է թանկացել և ի՞նչ սպասել. ՏԵՍԱՆՅՈՒԹ",
-  "Որքան է կազմել Հայաստանի տնտեսական աճը 2026 թվականի հունվար-նոյեմբերին",
   "Բարսելոնայի ֆուտբոլիստը կարող է փոխել ակումբային գրանցումը",
   "Թուրքիան հումանոիդ ռոբոտ է մշակում՝ ռազմական ոլորտում կիրառելու համար",
   "Աշխարհի ամենաթանկարժեք ֆուտբոլիստների ցանկը",
@@ -3301,7 +3299,9 @@
   "Հայաստանում մարզպետարանները չեն կրճատվի. ՏԿԵ նախարար",
   "ՀՀ վարչապետը, ԿԳՄՍ նախարարը և ՀՖՖ փոխնախագահը մասնակցել են Իջևանի մարզադաշտի հիմնարկեքին",
   "Տիգրան Մկրտչյանը՝ Արգենտինայում ՀՀ արտակարգ և լիազոր դեսպան",
-  "Տղաս մինչև վերջ կռվել ա, սնայպերի հարվածից ա զոհվել, կրտսեր սերժանտ էր, իր զինվորների հետ է եղել"
+  "Տղաս մինչև վերջ կռվել ա, սնայպերի հարվածից ա զոհվել, կրտսեր սերժանտ էր, իր զինվորների հետ է եղել",
+  "Անահիտ Հարությունյանը՝ Իսպանիայի Թագավորությունում ՀՀ արտակարգ և լիազոր դեսպան",
+  "Թրամփը նախազգուշացրել է Չինաստան չիպերի մատակարարումը սահմանափակող օրենքի պատճառով Երրորդ համաշխարհային պատերազմի վտանգի մասին"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798453833.310251,
+ "last_post": 1798454488.6070757,
  "digest_last": {
   "ՀԷՑ": 1798451629.2802367,
   "Վեոլիա Ջուր": 1795366029.3648093
