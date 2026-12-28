@@ -1,21 +1,5 @@
 {
  "seen": [
-  "Factor.am:https://factor.am/?p=1093984",
-  "Aravot.am:https://www.aravot.am/?p=1602576",
-  "tg:twentyfournews/336602",
-  "1in.am:https://www.1in.am/?p=3793742",
-  "Aravot.am:https://www.aravot.am/?p=1602580",
-  "News.am:https://news.am/hy/news/1083467",
-  "168.am:https://168.am/?p=2541624",
-  "tg:shamshyan_com/59141",
-  "tg:twentyfournews/336605",
-  "tg:RadarARM/83985",
-  "Aravot.am:https://www.aravot.am/?p=1602575",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261224/qani-andz-e-dimel-nvor-kensachapakan-andznagir-u-id-stanalu-hamar-ngnn-tvjalner-e-hajtnel-110792657.html",
-  "News.am:https://news.am/hy/news/1083469",
-  "168.am:https://168.am/?p=2541628",
-  "Armsport.am:https://armsport.am/?p=617076",
-  "News.am:https://news.am/hy/news/1083479",
   "Factor.am:https://factor.am/?p=1094004",
   "168.am:https://168.am/?p=2541471",
   "tg:twentyfournews/336608",
@@ -2999,11 +2983,25 @@
   "News.am:https://news.am/hy/news/1084036",
   "tg:twentyfournews/337114",
   "tg:RadarARM/84099",
-  "168.am:https://168.am/?p=2543268"
+  "168.am:https://168.am/?p=2543268",
+  "tg:twentyfournews/337119",
+  "tg:RadarARM/84101",
+  "Hetq:https://hetq.am/hy/article/186546",
+  "Aravot.am:https://www.aravot.am/?p=1603054",
+  "1in.am:https://www.1in.am/?p=3795106",
+  "tg:twentyfournews/337118",
+  "tg:RadarARM/84100",
+  "News.am:https://news.am/hy/news/1084041",
+  "Aravot.am:https://www.aravot.am/?p=1603051",
+  "168.am:https://168.am/?p=2543259",
+  "1in.am:https://www.1in.am/?p=3795199",
+  "News.am:https://news.am/hy/news/1084040",
+  "168.am:https://168.am/?p=2543265",
+  "News.am:https://news.am/hy/video/1084042",
+  "News.am:https://news.am/hy/news/1084044",
+  "168.am:https://168.am/?p=2543278"
  ],
  "titles": [
-  "Թուրքիան սկսել է ռուսական S-400 հրթիռային համակարգերի բեռնումը նավի վրա՝ Ինդոնեզիա տեղափոխելու համար",
-  "ՌԴ դեսպանին կանչել են Ֆինլանդիայի ԱԳՆ․ ԵՄ-ն ու ՆԱՏՕ-ն արձագանքել են հրթիռին առնչվող միջադեպին",
   "Խոշոր հրդեհ Գավառում. բնակարանում հայտնաբերվել է քաղաքացու դի",
   "Հունվարի 1-ից Բնակչության պետական ռեգիստրում հաշվառված և հաշվառվող բոլոր անձինք կունենան ՀԾՀ․ ՆԳՆ",
   "ՀՀ տարածքում ավտոճանապարհները հիմնականում անցանելի են",
@@ -3301,7 +3299,9 @@
   "Ժամը 16։35-ի դրությամբ առատ ձյան, բքի և ցածր տեսանելիության պատճառով որոշ ճանապարհներ փակ են և դժվարանցանելի",
   "MD. Վինիսիուսը Բարսելոնային խնդրել է իրեն գնել․ ի՞նչ են գրում Իսպանիայում",
   "🟨 Ստամբուլում քանդման աշխատանքների ժամանակ շենքը փլուզվել է ճանապարհի վրա․ զոհերի կամ տուժածների վերաբերյալ դեռևս տեղեկություններ չկան։",
-  "Ալիկ Ալեքսանյանն ազատ է արձակվել տնային կալանքից"
+  "Ալիկ Ալեքսանյանն ազատ է արձակվել տնային կալանքից",
+  "Ծեծկռտուք` ՍԱՏՄ ղեկավարի և տեղակալի մասնակցությամբ. մանրամասներ դեպքից",
+  "Արտաշատում 17-ամյա երիտասարդի դրդմամբ երկու 13-ամյա երեխաներ հարկադրաբար պահանջել են հեռախոս և 5,000 դրամ 14-ամյա համաքաղաքացուց"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798464857.808974,
+ "last_post": 1798465556.216311,
  "digest_last": {
   "ՀԷՑ": 1798458945.8533478,
   "Վեոլիա Ջուր": 1795366029.3648093
