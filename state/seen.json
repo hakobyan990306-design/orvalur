@@ -1,15 +1,5 @@
 {
  "seen": [
-  "Aravot.am:https://www.aravot.am/?p=1602436",
-  "168.am:https://168.am/?p=2541239",
-  "1in.am:https://www.1in.am/?p=3793769",
-  "tg:twentyfournews/336500",
-  "News.am:https://news.am/hy/news/1083343",
-  "Aravot.am:https://www.aravot.am/?p=1602429",
-  "168.am:https://168.am/?p=2541235",
-  "tg:twentyfournews/336499",
-  "News.am:https://news.am/hy/news/1083342",
-  "168.am:https://168.am/?p=2541084",
   "tg:factoram/76450",
   "1in.am:https://www.1in.am/?p=3793729",
   "News.am:https://news.am/hy/news/1083347",
@@ -2999,11 +2989,19 @@
   "Armsport.am:https://armsport.am/?p=617332",
   "Hetq:https://hetq.am/hy/article/186527",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/irani-pashtpanakan-tsakhsery-2027-t-khasnen-bjujei-grete-13-in-pezeshqian-110847228.html",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/erevanum-ev-vorvosh-shrjannerum-dzjun-kga-eghanaki-tesutjun-110844014.html"
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/erevanum-ev-vorvosh-shrjannerum-dzjun-kga-eghanaki-tesutjun-110844014.html",
+  "tg:twentyfournews/337008",
+  "tg:RadarARM/84070",
+  "News.am:https://news.am/hy/news/1083921",
+  "Hetq:https://hetq.am/hy/article/186528",
+  "tg:twentyfournews/337007",
+  "News.am:https://news.am/hy/news/1083920",
+  "News.am:https://news.am/hy/news/1083919",
+  "News.am:https://news.am/hy/news/1083917",
+  "News.am:https://news.am/hy/news/1083914",
+  "News.am:https://news.am/hy/news/1083911"
  ],
  "titles": [
-  "Ներկայացրել եմ ԹՐԻՓՓ նախագծի գործարկման ուղղությամբ կատարվող աշխատանքները. Արարատ Միրզոյան",
-  "Թուրքական մամուլի անդրադարձը՝ TRIPP-ի ստորագրմանը",
   "Ռեալի նախկին աստղին տոնական օրերի առթիվ ժամանակավորապես ազատ են արձակել բանտից",
   "ՊԵԿ նախագահի անունից բացվել է կեղծ տելեգրամ էջ, որից քաղաքացիներին ուղարկվում են հաղորդագրություններ",
   "Լեհաստանում ճանապարհատրանսպորտային պատահարի հետևանքով զոհվել է երկու մարդ",
@@ -3301,7 +3299,9 @@
   "Շրջադարձ Կատալոնիայում․ ինչո՞ւ է Ֆլիկը կասեցրել 30 միլիոն եվրո գնահատվող պաշտպանի հեռանալը",
   "«Ես կզբաղվեմ»․ Նիկոլ Փաշինյանը՝ «Ռենշին»-ին 14 մլն դոլարով չտուգանելու մասին",
   "Իրանի պաշտպանական ծախսերը 2027 թ. կհասնեն բյուջեի գրեթե 13%-ին. Փեզեշքիան",
-  "Երևանում և որոշ շրջաններում ձյուն կգա. եղանակի տեսություն"
+  "Երևանում և որոշ շրջաններում ձյուն կգա. եղանակի տեսություն",
+  "Ուսանողական շարժման թեկնածու Սաիչիչը Սերբիայի նախագահական ընտրություններում առաջատար է՝ ձայների 86,6%-ով",
+  "ԶԼՄ-ներ․ Իսրայելի 136 նախկին պաշտոնյաներ զգուշացրել են քաղաքացիական պատերազմի սպառնալիքի մասին"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,17 +3319,8 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {
-  "News.am:https://news.am/hy/news/1083914": {
-   "score": 5,
-   "since": 1798430600.9911897
-  },
-  "News.am:https://news.am/hy/news/1083911": {
-   "score": 5,
-   "since": 1798430600.9911897
-  }
- },
- "last_post": 1798433037.4211476,
+ "pending": {},
+ "last_post": 1798433545.9839072,
  "digest_last": {
   "ՀԷՑ": 1798204849.3570201,
   "Վեոլիա Ջուր": 1795366029.3648093
