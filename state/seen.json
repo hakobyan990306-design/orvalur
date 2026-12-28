@@ -1,22 +1,5 @@
 {
  "seen": [
-  "1in.am:https://www.1in.am/?p=3793983",
-  "News.am:https://news.am/hy/video/1083518",
-  "1in.am:https://www.1in.am/?p=3794020",
-  "News.am:https://news.am/hy/news/1083516",
-  "tg:twentyfournews/336630",
-  "tg:twentyfournews/336632",
-  "tg:twentyfournews/336633",
-  "tg:twentyfournews/336637",
-  "Hetq:https://hetq.am/hy/article/186464",
-  "1in.am:https://www.1in.am/?p=3794038",
-  "News.am:https://news.am/hy/news/1083521",
-  "1in.am:https://www.1in.am/?p=3794041",
-  "News.am:https://news.am/hy/news/1083520",
-  "1in.am:https://www.1in.am/?p=3794023",
-  "News.am:https://news.am/hy/news/1083519",
-  "1in.am:https://www.1in.am/?p=3794026",
-  "News.am:https://news.am/hy/news/1083498",
   "tg:twentyfournews/336635",
   "tg:twentyfournews/336636",
   "1in.am:https://www.1in.am/?p=3794035",
@@ -2999,11 +2982,26 @@
   "tg:twentyfournews/337139",
   "168.am:https://168.am/?p=2543381",
   "168.am:https://168.am/?p=2543386",
-  "tg:shamshyan_com/59317"
+  "tg:shamshyan_com/59317",
+  "tg:shamshyan_com/59319",
+  "tg:twentyfournews/337145",
+  "tg:RadarARM/84111",
+  "News.am:https://news.am/hy/news/1084069",
+  "Factor.am:https://factor.am/?p=1094695",
+  "Aravot.am:https://www.aravot.am/?p=1603097",
+  "168.am:https://168.am/?p=2543400",
+  "1in.am:https://www.1in.am/?p=3795230",
+  "tg:twentyfournews/337144",
+  "News.am:https://news.am/hy/news/1084074",
+  "Factor.am:https://factor.am/?p=1094618",
+  "168.am:https://168.am/?p=2543409",
+  "tg:twentyfournews/337143",
+  "News.am:https://news.am/hy/news/1084070",
+  "168.am:https://168.am/?p=2543362",
+  "168.am:https://168.am/?p=2543407",
+  "168.am:https://168.am/?p=2543326"
  ],
  "titles": [
-  "ՌԴ ՊՆ-ն հրադադարից առաջ հարվածել է Զապորոժիեի Պրեոբրաժենսկի կամրջին",
-  "Բրազիլիայում տարեցների խնամքի տանը բռնկված հրդեհի հետևանքով առնվազն 14 մարդ է զոհվել",
   "Դիեգո Ֆորլանը պատմել է «Մանչեսթեր Յունայթեդից» հեռանալու պատճառը",
   "Մանդելայի էֆեկտը / S01E14 /Անհետացած Աղվանք․ ու՞ր կորան աղվանները",
   "Նիգերիայում առնվազն 19 մարդ է զոհվել՝ Սուրբ Ծննդին անվճար սնունդ ստանալու ժամանակ առաջացած հրմշտոցի հետևանքով",
@@ -3301,7 +3299,9 @@
   "2027 թիվ կմտնենք տասնյակ քաղբանտարկյալներով. Ռուբեն Մելիքյանը ցանկ է հրապարակել",
   "Ադրբեջանական Ումբակի բանտում փաստաբաններին թույլ չեն տալիս տեսակցել կալանավորներին",
   "Վարչապետը նոր նշանակում է արել",
-  "Մեկնարկել է դեկտեմբեր ամսվա անապահովության նպաստների վճարումը"
+  "Մեկնարկել է դեկտեմբեր ամսվա անապահովության նպաստների վճարումը",
+  "Թրամփը հայտարարել է, որ Մադուրոյի դեմ Ֆլորիդայում նոր մեղադրանքներ կներկայացվեն",
+  "Ալիևը շարունակում է «կլանել» Նախիջևանի ինքնավարությունը․ ինքնավար հանրապետության ավտոմոբիլային ճանապարհների կառավարումն անցնում է Բաքվին"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798474504.1522183,
+ "last_post": 1798475650.389666,
  "digest_last": {
   "ՀԷՑ": 1798466253.1797261,
   "Վեոլիա Ջուր": 1795366029.3648093
