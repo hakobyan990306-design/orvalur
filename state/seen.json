@@ -1,22 +1,5 @@
 {
  "seen": [
-  "168.am:https://168.am/?p=2541462",
-  "News.am:https://news.am/hy/news/1083423",
-  "News.am:https://news.am/hy/news/1083506",
-  "tg:RadarARM/83992",
-  "1in.am:https://www.1in.am/?p=3793927",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261225/erevanum-ev-8-marzum-hvosanqazrkumner-en-spasvum-110793824.html",
-  "tg:twentyfournews/336624",
-  "News.am:https://news.am/hy/news/1083515",
-  "News.am:https://news.am/hy/news/1083508",
-  "News.am:https://news.am/hy/news/1083512",
-  "tg:fastsport_am/2279",
-  "News.am:https://news.am/hy/news/1083509",
-  "tg:twentyfournews/336625",
-  "tg:mil_armenia/20023",
-  "Aravot.am:https://www.aravot.am/?p=1602596",
-  "Hetq:https://hetq.am/hy/article/186549",
-  "Aravot.am:https://www.aravot.am/?p=1602592",
   "1in.am:https://www.1in.am/?p=3793726",
   "1in.am:https://www.1in.am/?p=3794014",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261225/artur-aleqsanjany-mtadir-e-arajadrvel-haok-nakhagahi-teknatsu-zhvoghvovurd-110794277.html",
@@ -2999,11 +2982,26 @@
   "Factor.am:https://factor.am/?p=1094669",
   "tg:twentyfournews/337133",
   "tg:fastsport_am/2332",
-  "168.am:https://168.am/?p=2543365"
+  "168.am:https://168.am/?p=2543365",
+  "tg:twentyfournews/337135",
+  "tg:RadarARM/84110",
+  "News.am:https://news.am/hy/video/1084065",
+  "Factor.am:https://factor.am/?p=1094651",
+  "Aravot.am:https://www.aravot.am/?p=1603088",
+  "tg:twentyfournews/337134",
+  "News.am:https://news.am/hy/news/1084062",
+  "168.am:https://168.am/?p=2543359",
+  "1in.am:https://www.1in.am/?p=3795224",
+  "News.am:https://news.am/hy/news/1084055",
+  "Factor.am:https://factor.am/?p=1094660",
+  "168.am:https://168.am/?p=2543357",
+  "News.am:https://news.am/hy/news/1084061",
+  "168.am:https://168.am/?p=2543334",
+  "Factor.am:https://factor.am/?p=1094675",
+  "168.am:https://168.am/?p=2543371",
+  "1in.am:https://www.1in.am/?p=3795202"
  ],
  "titles": [
-  "Պրեմիեր լիգան մինչև 2027-ը կարգելի չլիցենզավորված բուքմեյքերների գովազդը",
-  "Խոշոր ավտովթար` Երևանում․ Բաբաջանյան փողոցում բախվել են «Avatr»-ը և «Hyundai Elantra»-ն․ կան վիրավորներ․ «Avatr»-ի վարորդը դեպքի վայրից մեկնել է «Զվարթնոց» օդանավակայան՝ Մոսկվա մեկնելու նպատակով․ ՖՈՏՈ",
   "Երեւանում տղամարդը ծեծել է կնոջը եւ հնչեցրել սպшնության սպառնալիք. նախաքննությունն ավարտվել է",
   "ՌԴ ՊՆ-ն հրադադարից առաջ հարվածել է Զապորոժիեի Պրեոբրաժենսկի կամրջին",
   "Բրազիլիայում տարեցների խնամքի տանը բռնկված հրդեհի հետևանքով առնվազն 14 մարդ է զոհվել",
@@ -3301,7 +3299,9 @@
   "Հայաստանում ռուսական ռազմաբազայի աշխատակիցները փորձել են առևանգել ՌԴ քաղաքացու․ ՀՔԱՎ",
   "Մեկնարկային ատրճանակով կրակոցներ արձակած երիտասարդը ներկայացվել է նախաքննական մարմին",
   "Ինտերի ֆուտբոլիստ Ֆեդերիկո Դիմարկոն վնասվածք է ստացել",
-  "2027 թիվ կմտնենք տասնյակ քաղբանտարկյալներով. Ռուբեն Մելիքյանը ցանկ է հրապարակել"
+  "2027 թիվ կմտնենք տասնյակ քաղբանտարկյալներով. Ռուբեն Մելիքյանը ցանկ է հրապարակել",
+  "Ադրբեջանական Ումբակի բանտում փաստաբաններին թույլ չեն տալիս տեսակցել կալանավորներին",
+  "Վարչապետը նոր նշանակում է արել"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798472206.380281,
+ "last_post": 1798472851.7480395,
  "digest_last": {
   "ՀԷՑ": 1798466253.1797261,
   "Վեոլիա Ջուր": 1795366029.3648093
