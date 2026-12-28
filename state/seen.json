@@ -1,19 +1,5 @@
 {
  "seen": [
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261225/erevanum-ev-arandzin-shrjannerum-spasvum-e-tujl-dzjun-eghanaki-tesutjun-110778927.html",
-  "tg:twentyfournews/336619",
-  "tg:RadarARM/83990",
-  "News.am:https://news.am/hy/news/1083427",
-  "Hetq:https://hetq.am/hy/article/186547",
-  "168.am:https://168.am/?p=2541657",
-  "1in.am:https://www.1in.am/?p=3793987",
-  "tg:twentyfournews/336618",
-  "tg:RadarARM/83989",
-  "News.am:https://news.am/hy/news/1083503",
-  "Aravot.am:https://www.aravot.am/?p=1602594",
-  "168.am:https://168.am/?p=2541654",
-  "1in.am:https://www.1in.am/?p=3794002",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261224/verjnazhamket-pashinjani-hamar-ev--eatmem-yntrutjun-inch-karvogh-e-pvokhvel-mek-tarum-110773561.html",
   "tg:twentyfournews/336617",
   "tg:RadarARM/83988",
   "Aravot.am:https://www.aravot.am/?p=1602593",
@@ -2999,11 +2985,23 @@
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/kuban-khzum-e-amni-het-divanagitakan-haraberutjunnery-110871608.html",
   "News.am:https://news.am/hy/video/1084049",
   "Armsport.am:https://armsport.am/?p=617369",
-  "tg:shamshyan_com/59313"
+  "tg:shamshyan_com/59313",
+  "tg:shamshyan_com/59314",
+  "tg:RadarARM/84105",
+  "News.am:https://news.am/hy/news/1084053",
+  "Factor.am:https://factor.am/?p=1094001",
+  "Aravot.am:https://www.aravot.am/?p=1603074",
+  "168.am:https://168.am/?p=2543304",
+  "1in.am:https://www.1in.am/?p=3795252",
+  "tg:twentyfournews/337126",
+  "News.am:https://news.am/hy/news/1084052",
+  "Aravot.am:https://www.aravot.am/?p=1603073",
+  "1in.am:https://www.1in.am/?p=3795212",
+  "News.am:https://news.am/hy/news/1084048",
+  "tg:twentyfournews/337127",
+  "Hetq:https://hetq.am/hy/article/186548"
  ],
  "titles": [
-  "Իրանն Ավստրալիայի ռազմածովային ուժերը ճանաչել է որպես ահաբեկչական կազմակերպություն",
-  "Նիդեռլանդներում հոգեբուժական կլինիկայի պացիենտները պատանդներ են վերցրել",
   "Երեւանում բժիշկ ամուսինների են դանակահшրել",
   "Վթարային ջրանջատում Երևանի Արաբկիր վարչական շրջանում",
   "🤩✨ Ավելի քան 9 տարի անց «Ռեալը» ժամանել է Լա Կորունյա` այս տարվա վերջին խաղում հյուրընկալվելու «Դեպորտիվոյին»:",
@@ -3301,7 +3299,9 @@
   "Թրամփի օրոք ԱՄՆ-ը հարվածներ է հասցրել ութ երկրում գտնվող թիրախների․ NYT",
   "Օդի որակի ինդեքսը հասել է «առողջության համար խիստ վնասակար» մակարդակի․ նման օդը վտանգավոր է բոլորի, բայց հատկապես երեխաների համար․ Արմեն Մարտիրոսյան",
   "Լուկակուն կարող է կարիերան շարունակել Իսպանիայում․ բելգիացին երկու տարբերակ ունի",
-  "Մահացել է օլիմպիական խաղերի հունահռոմեական ըմբշամարտի չեմպիոն, սիրված ըմբիշ Լևոն Ջուլֆալակյանը"
+  "Մահացել է օլիմպիական խաղերի հունահռոմեական ըմբշամարտի չեմպիոն, սիրված ըմբիշ Լևոն Ջուլֆալակյանը",
+  "Էկոպարեկները Արզականի անտառպետության տարածքում վիրավոր եղնիկ են հայտնաբերել",
+  "Հոսանքազրկումներ՝ դեկտեմբերի 25-ին"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798468256.8366556,
+ "last_post": 1798469194.6160061,
  "digest_last": {
   "ՀԷՑ": 1798466253.1797261,
   "Վեոլիա Ջուր": 1795366029.3648093
