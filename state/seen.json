@@ -1,16 +1,5 @@
 {
  "seen": [
-  "News.am:https://news.am/hy/news/1083346",
-  "Aravot.am:https://www.aravot.am/?p=1602443",
-  "tg:twentyfournews/336507",
-  "News.am:https://news.am/hy/news/1083326",
-  "Hetq:https://hetq.am/hy/article/186529",
-  "Factor.am:https://factor.am/?p=1093841",
-  "Aravot.am:https://www.aravot.am/?p=1602452",
-  "168.am:https://168.am/?p=2541268",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261224/kesgisheric-i-ver-ukrainaji-zinuzhy-346-angam-khakhtel-e-hradadary-rd-pn-110772903.html",
-  "tg:twentyfournews/336506",
-  "News.am:https://news.am/hy/news/1083348",
   "Aravot.am:https://www.aravot.am/?p=1602449",
   "168.am:https://168.am/?p=2541263",
   "tg:twentyfournews/336505",
@@ -2999,11 +2988,20 @@
   "1in.am:https://www.1in.am/?p=3794942",
   "1in.am:https://www.1in.am/?p=3794936",
   "1in.am:https://www.1in.am/?p=3794939",
-  "1in.am:https://www.1in.am/?p=3794945"
+  "1in.am:https://www.1in.am/?p=3794945",
+  "tg:twentyfournews/337013",
+  "Aravot.am:https://www.aravot.am/?p=1602928",
+  "168.am:https://168.am/?p=2542868",
+  "1in.am:https://www.1in.am/?p=3794511",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/rd-i-dem-khachakrac-arshavanqum-arevmutqy-hh-in-vorpes-tsakhsvvogh-njut-e-ogtagvortsum-lavrvov-110848365.html",
+  "168.am:https://168.am/?p=2542849",
+  "1in.am:https://www.1in.am/?p=3794959",
+  "News.am:https://news.am/hy/news/1083932",
+  "168.am:https://168.am/?p=2542851",
+  "News.am:https://news.am/hy/news/1083922",
+  "News.am:https://news.am/hy/news/1083924"
  ],
  "titles": [
-  "Լեհաստանում ճանապարհատրանսպորտային պատահարի հետևանքով զոհվել է երկու մարդ",
-  "Լարված իրավիճակ՝ Արագածոտնի մարզի Գետափ գյուղում. բնակիչները արգելում են երկաթգծով մարդատար ու բեռնատար գնացքների շարժը. խնդրում են վարչապետին, որպեսզի իրենց գյուղի միակ դպրոցը չփակվի. ՖՈՏՈՌԵՊՈՐՏԱԺ, Տ",
   "Բելգիան հաստատել է Ուկրաինային տասը F-16 կործանիչների փոխանցումը",
   "«Ինչո՞ւ դա պետք է Ռուսաստանը լինի». Թրամփը՝ Սերբիայի գործարանում պայթյուններին Մոսկվայի առնչության մասին",
   "Արաղչի․ ԱՄՆ-ի վրա հիմնված անվտանգության համակարգը Պարսից ծոցում փլուզվել է",
@@ -3301,7 +3299,9 @@
   "Ուսանողական շարժման թեկնածու Սաիչիչը Սերբիայի նախագահական ընտրություններում առաջատար է՝ ձայների 86,6%-ով",
   "ԶԼՄ-ներ․ Իսրայելի 136 նախկին պաշտոնյաներ զգուշացրել են քաղաքացիական պատերազմի սպառնալիքի մասին",
   "Թրամփ․ ԱՄՆ-ն «Կուբան ազատագրելու հնարավորություն» ունի",
-  "Վանաձորում այսօր 3 ժամով գազ չի լինի"
+  "Վանաձորում այսօր 3 ժամով գազ չի լինի",
+  "Թրամփը հրաժարվել է ստորագրել Չինաստանի նկատմամբ արտահանման վերահսկողությունը խստացնող օրինագիծը",
+  "Թրամփ․ Իրանը «շատ վտանգավոր ուղի է բռնում»"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798434505.301352,
+ "last_post": 1798436255.360369,
  "digest_last": {
   "ՀԷՑ": 1798204849.3570201,
   "Վեոլիա Ջուր": 1795366029.3648093
