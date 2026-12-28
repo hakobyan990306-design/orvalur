@@ -1,17 +1,5 @@
 {
  "seen": [
-  "Aravot.am:https://www.aravot.am/?p=1602469",
-  "168.am:https://168.am/?p=2541341",
-  "1in.am:https://www.1in.am/?p=3793677",
-  "tg:twentyfournews/336517",
-  "News.am:https://news.am/hy/news/1083364",
-  "Hetq:https://hetq.am/hy/article/186458",
-  "Aravot.am:https://www.aravot.am/?p=1602468",
-  "168.am:https://168.am/?p=2541305",
-  "tg:twentyfournews/336516",
-  "News.am:https://news.am/hy/video/1083370",
-  "Aravot.am:https://www.aravot.am/?p=1602467",
-  "tg:twentyfournews/336515",
   "News.am:https://news.am/hy/video/1083365",
   "tg:twentyfournews/336514",
   "News.am:https://news.am/hy/news/1083361",
@@ -2999,10 +2987,21 @@
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/sarchapetum-pajtjunic-tuzhatsneri-vitshaky-tsajrahegh-tsanr-e-110850113.html",
   "News.am:https://news.am/hy/news/1083941",
   "tg:twentyfournews/337025",
-  "News.am:https://news.am/hy/news/1083925"
+  "News.am:https://news.am/hy/news/1083925",
+  "tg:shamshyan_com/59285",
+  "tg:twentyfournews/337027",
+  "News.am:https://news.am/hy/news/1083945",
+  "Factor.am:https://factor.am/?p=1094398",
+  "Aravot.am:https://www.aravot.am/?p=1602956",
+  "1in.am:https://www.1in.am/?p=3795019",
+  "tg:twentyfournews/337026",
+  "News.am:https://news.am/hy/news/1083943",
+  "1in.am:https://www.1in.am/?p=3795007",
+  "News.am:https://news.am/hy/news/1083944",
+  "1in.am:https://www.1in.am/?p=3795016",
+  "168.am:https://168.am/?p=2542896"
  ],
  "titles": [
-  "Եթե ԱՄՆ-ը ընդունի պայմանները, պատերազմը կավարտվի. Արաղչի",
   "Անհետ կորածների հարազատները ԱԺ հանձնաժողովի անդամների հետ քննարկել են որոնողական աշխատանքների բարելավման հարցը",
   "Լույսի անջատումներ՝ Երևանի Արաբկիր վարչական շրջան, դեկտեմբերի 28-ին; Արագածոտնի մարզ, դեկտեմբերի 28-ին; Գեղարքունիքի մարզ, դեկտեմբերի 28-ին",
   "Սթուբ․ Ֆինլանդիայի օդային տարածքում խոցված օբյեկտը, ենթադրաբար, ռուսական թևավոր հրթիռ էր",
@@ -3301,7 +3300,8 @@
   "Սարչապետում պայթյունից տուժածների վիճակը ծայրահեղ ծանր է",
   "Ամանորը՝ ադրբեջանական գերության մեջ. 2026 թվականն ու հայ գերիները",
   "Ադամանդների վաճառքով զբաղվող հարկ վճարողի մոտ հայտնաբերվել է 721 մլն դրամի ստվերային շրջանառություն",
-  "Ուկրաինան կրկին հարվածներ է հասցրել Ստավրոպոլի երկրամասին"
+  "Ուկրաինան կրկին հարվածներ է հասցրել Ստավրոպոլի երկրամասին",
+  "Միացյալ Նահանգներն ու Իրանը անուղղակի բանակցություններ են վարում. Թրամփ"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,17 +3319,8 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {
-  "Aravot.am:https://www.aravot.am/?p=1602956": {
-   "score": 5,
-   "since": 1798439737.1694553
-  },
-  "168.am:https://168.am/?p=2542896": {
-   "score": 5,
-   "since": 1798439737.1694553
-  }
- },
- "last_post": 1798440337.013425,
+ "pending": {},
+ "last_post": 1798440649.0631006,
  "digest_last": {
   "ՀԷՑ": 1798204849.3570201,
   "Վեոլիա Ջուր": 1795366029.3648093
