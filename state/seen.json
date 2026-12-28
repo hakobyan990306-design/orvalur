@@ -1,22 +1,5 @@
 {
  "seen": [
-  "168.am:https://168.am/?p=2541689",
-  "168.am:https://168.am/?p=2541682",
-  "tg:shamshyan_com/59147",
-  "News.am:https://news.am/hy/news/1083523",
-  "168.am:https://168.am/?p=2541699",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261225/erkir-median-heranum-e-eteric-hraparak-110797038.html",
-  "1in.am:https://www.1in.am/?p=3794050",
-  "tg:shamshyan_com/59149",
-  "tg:twentyfournews/336646",
-  "tg:mil_armenia/20032",
-  "tg:fastsportstv/27293",
-  "News.am:https://news.am/hy/news/1083526",
-  "168.am:https://168.am/?p=2541711",
-  "1in.am:https://www.1in.am/?p=3794053",
-  "tg:shamshyan_com/59148",
-  "tg:twentyfournews/336645",
-  "News.am:https://news.am/hy/news/1083524",
   "Aravot.am:https://www.aravot.am/?p=1602620",
   "168.am:https://168.am/?p=2541692",
   "168.am:https://168.am/?p=2541707",
@@ -2999,10 +2982,26 @@
   "News.am:https://news.am/hy/news/1084082",
   "News.am:https://news.am/hy/news/1084073",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/verin-larsvov-ertevekutjuny-pakvel-e-bernatarneri-hamar-110879483.html",
-  "News.am:https://news.am/hy/news/1084081"
+  "News.am:https://news.am/hy/news/1084081",
+  "tg:shamshyan_com/59323",
+  "tg:twentyfournews/337154",
+  "tg:RadarARM/84114",
+  "tg:factoram/76505",
+  "Armsport.am:https://armsport.am/?p=617427",
+  "Hetq:https://hetq.am/hy/article/186551",
+  "Aravot.am:https://www.aravot.am/?p=1603100",
+  "168.am:https://168.am/?p=2543330",
+  "Armsport.am:https://armsport.am/?p=617422",
+  "Hetq:https://hetq.am/hy/article/186550",
+  "168.am:https://168.am/?p=2543433",
+  "tg:shamshyan_com/59321",
+  "tg:twentyfournews/337152",
+  "Factor.am:https://factor.am/?p=1094608",
+  "tg:factoram/76504",
+  "tg:shamshyan_com/59322",
+  "tg:twentyfournews/337153"
  ],
  "titles": [
-  "Ատրճանակը պահել է կնոջ ուղղությամբ և սպառնացել է սպանել",
   "Կուբան պատրաստվում է ԱՄՆ-ի հնարավոր ռազմական գործողությանը․ WSJ",
   "Գերմանիայից Հայաստան ուղարկված ծանրոցում 512 գրամ կետամին է հայտնաբերվել․ ձերբակալվել է Վիետնամի երեք քաղաքացի",
   "🟨 Թուրքիայի Ուլուդաղ լեռնադահուկային հանգստավայրում անսարքության պատճառով ճոպանուղին կանգ է առել, 72 մարդ արգելափակվել է խցիկներում։",
@@ -3301,7 +3300,8 @@
   "Թրամփը կրկին սպառնացել է հարվածել Իրանի Փիքաքս լեռան ստորգետնյա օբյեկտին",
   "«Հըզբոլլահը» հաստատել է Բեյրութի մերձակայքում Իսրայելի հարվածից շտաբի պետ Մուհամմեդ Ալի Շարաֆի զոհվելը",
   "Վերին Լարսով երթևեկությունը փակվել է բեռնատարների համար",
-  "Պուտինը Ստուբի հետ զրույցում ռուսական հրթիռի՝ Ֆինլանդիայի օդային տարածքի խախտումը բացատրել է տեխնիկական անսարքությամբ"
+  "Պուտինը Ստուբի հետ զրույցում ռուսական հրթիռի՝ Ֆինլանդիայի օդային տարածքի խախտումը բացատրել է տեխնիկական անսարքությամբ",
+  "Ադրբեջանն ազատ է արձակել երեք տարվա ազատազրկման դատապարտված ՌԴ քաղաքացուն, որը ձերբակալվել էր 2025թ.՝ Բաքվի ու Մոսկվայի կոնֆլիկտի ֆոնին"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798478650.3837647,
+ "last_post": 1798479115.2175748,
  "digest_last": {
   "ՀԷՑ": 1798466253.1797261,
   "Վեոլիա Ջուր": 1795366029.3648093
