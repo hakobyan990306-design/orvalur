@@ -1,23 +1,5 @@
 {
  "seen": [
-  "News.am:https://news.am/hy/news/1083485",
-  "News.am:https://news.am/hy/news/1083487",
-  "News.am:https://news.am/hy/news/1083484",
-  "News.am:https://news.am/hy/news/1083481",
-  "News.am:https://news.am/hy/news/1083478",
-  "News.am:https://news.am/hy/news/1083477",
-  "News.am:https://news.am/hy/news/1083483",
-  "168.am:https://168.am/?p=2541643",
-  "168.am:https://168.am/?p=2541640",
-  "168.am:https://168.am/?p=2541128",
-  "168.am:https://168.am/?p=2541603",
-  "168.am:https://168.am/?p=2541147",
-  "168.am:https://168.am/?p=2541600",
-  "168.am:https://168.am/?p=2541606",
-  "News.am:https://news.am/hy/news/1083505",
-  "Hetq:https://hetq.am/hy/article/186548",
-  "Factor.am:https://factor.am/?p=1094018",
-  "168.am:https://168.am/?p=2541082",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261225/erevanum-ev-arandzin-shrjannerum-spasvum-e-tujl-dzjun-eghanaki-tesutjun-110778927.html",
   "tg:twentyfournews/336619",
   "tg:RadarARM/83990",
@@ -2999,11 +2981,27 @@
   "168.am:https://168.am/?p=2543288",
   "tg:RadarARM/84103",
   "News.am:https://news.am/hy/news/1084043",
-  "Aravot.am:https://www.aravot.am/?p=1603068"
+  "Aravot.am:https://www.aravot.am/?p=1603068",
+  "tg:twentyfournews/337125",
+  "tg:RadarARM/84104",
+  "tg:factoram/76502",
+  "News.am:https://news.am/hy/news/1084051",
+  "Factor.am:https://factor.am/?p=1094629",
+  "Aravot.am:https://www.aravot.am/?p=1603075",
+  "168.am:https://168.am/?p=2543275",
+  "1in.am:https://www.1in.am/?p=3795013",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/mahacel-e-levvon-julfalakjany-110871643.html",
+  "tg:shamshyan_com/59307",
+  "tg:twentyfournews/337124",
+  "News.am:https://news.am/hy/news/1084050",
+  "Aravot.am:https://www.aravot.am/?p=1603070",
+  "168.am:https://168.am/?p=2543306",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/kuban-khzum-e-amni-het-divanagitakan-haraberutjunnery-110871608.html",
+  "News.am:https://news.am/hy/video/1084049",
+  "Armsport.am:https://armsport.am/?p=617369",
+  "tg:shamshyan_com/59313"
  ],
  "titles": [
-  "Բացահայտվել է ՀՀ-ում թմրամիջոցների ներմուծմամբ և վաճառքով զբաղվող օտարերկրյա հանցավոր խմբավորում",
-  "«Քրեական հեղինակությունը», գտնվելով տնային կալանքի տակ, մասնակցել է զինված «ռազբորկայի». «Ժողովուրդ»",
   "Իրանն Ավստրալիայի ռազմածովային ուժերը ճանաչել է որպես ահաբեկչական կազմակերպություն",
   "Նիդեռլանդներում հոգեբուժական կլինիկայի պացիենտները պատանդներ են վերցրել",
   "Երեւանում բժիշկ ամուսինների են դանակահшրել",
@@ -3301,7 +3299,9 @@
   "Հնդկաստան-Բանգլադեշ սահմանին առնվազն 10 լրագրող է տուժել",
   "🟨 Կուբան խզել է դիվանագիտական ​​հարաբերությունները ԱՄՆ-ի հետ:",
   "Թրամփի օրոք ԱՄՆ-ը հարվածներ է հասցրել ութ երկրում գտնվող թիրախների․ NYT",
-  "Օդի որակի ինդեքսը հասել է «առողջության համար խիստ վնասակար» մակարդակի․ նման օդը վտանգավոր է բոլորի, բայց հատկապես երեխաների համար․ Արմեն Մարտիրոսյան"
+  "Օդի որակի ինդեքսը հասել է «առողջության համար խիստ վնասակար» մակարդակի․ նման օդը վտանգավոր է բոլորի, բայց հատկապես երեխաների համար․ Արմեն Մարտիրոսյան",
+  "Լուկակուն կարող է կարիերան շարունակել Իսպանիայում․ բելգիացին երկու տարբերակ ունի",
+  "Մահացել է օլիմպիական խաղերի հունահռոմեական ըմբշամարտի չեմպիոն, սիրված ըմբիշ Լևոն Ջուլֆալակյանը"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798467545.548986,
+ "last_post": 1798468256.8366556,
  "digest_last": {
   "ՀԷՑ": 1798466253.1797261,
   "Վեոլիա Ջուր": 1795366029.3648093
@@ -3328,5 +3328,5 @@
  "top_used": {
   "2026-12-28": 15
  },
- "last_sport": 1798464442.7577894
+ "last_sport": 1798468103.3414
 }
