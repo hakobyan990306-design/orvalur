@@ -1,17 +1,5 @@
 {
  "seen": [
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261226/avinjany-hvordvorum-e-qaghaqapetarany-lrum-meqenajic-hrazharvatsneri-cank-chka-110810563.html",
-  "tg:shamshyan_com/59196",
-  "tg:twentyfournews/336803",
-  "168.am:https://168.am/?p=2542230",
-  "1in.am:https://www.1in.am/?p=3794375",
-  "tg:twentyfournews/336802",
-  "tg:twentyfournews/336793",
-  "Armsport.am:https://armsport.am/?p=617168",
-  "168.am:https://168.am/?p=2542224",
-  "168.am:https://168.am/?p=2542204",
-  "Aravot.am:https://www.aravot.am/?p=1602820",
-  "168.am:https://168.am/?p=2542233",
   "1in.am:https://www.1in.am/?p=3794365",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261226/hrdeh-gavari-bnakaranneric-mekum-hajtnabervel-e-qaghaqacu-di-110822903.html",
   "tg:twentyfournews/336806",
@@ -2999,12 +2987,21 @@
   "Factor.am:https://factor.am/?p=1094991",
   "tg:RadarARM/84156",
   "168.am:https://168.am/?p=2543943",
-  "News.am:https://news.am/hy/news/1084231"
+  "News.am:https://news.am/hy/news/1084231",
+  "tg:shamshyan_com/59373",
+  "tg:RadarARM/84157",
+  "Factor.am:https://factor.am/?p=1094531",
+  "Aravot.am:https://www.aravot.am/?p=1603247",
+  "168.am:https://168.am/?p=2544000",
+  "1in.am:https://www.1in.am/?p=3795583",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261229/putinn-u-kubaji-nakhagahy-zrucel-en-herakhvosvov-110918858.html",
+  "News.am:https://news.am/hy/news/1084249",
+  "Factor.am:https://factor.am/?p=1095003",
+  "tg:twentyfournews/337314",
+  "News.am:https://news.am/hy/news/1084267",
+  "Hetq:https://hetq.am/hy/article/186575"
  ],
  "titles": [
-  "⚽ Newcastle United FC 1–2 Manchester City FC",
-  "ԱԳՄԱ նախարար. «Մենք ունենք արդեն ձևավորված փորձառություն Ռուսաստանի Դաշնության հետ և կարող է շարունակենք նաև այդ նույն գործընկերությունը նոր ատոմակայանի կառուցման շրջանակներում՝ իհարկե, և մեզ համար սա",
-  "🤝 Ipswich Town FC 0–0 Brentford FC",
   "2027 թ. հունվարի 1-ից՝ ճանապարհային երթևեկության ոլորտի նոր կարգավորումներ․ ուժի մեջ կմտնեն ՆԳՆ օրենսդրական փոփոխությունները",
   "⚽ Fulham FC 0–4 Brighton & Hove Albion FC",
   "Մեծ Բրիտանիան ուսումնասիրում է ռուսաստանյան ակտիվներից ստացվող եկամուտների հաշվին Ուկրաինային երկրորդ վարկ տրամադրելու հնարավորությունը",
@@ -3301,7 +3298,10 @@
   "«Սպայկայից» մինչև նորաստեղծ ընկերություններ․ ո՞ւմ բաժին հասան գյուղմթերքի արտահանման համար հատկացված 17.2 մլրդ դրամները",
   "🟨 Պուտինը հեռախոսազրույց է ունեցել Կուբայի նախագահ Միգել Դիաս-Կանելի հետ։",
   "Լեհաստանի վարչապետը զգուշացրել է ՆԱՏՕ-ի դաշնակիցներին պառակտելու Ռուսաստանի փորձերի մասին",
-  "Թրամփը սաստկացրել է ներգաղթյալների որսը. ICE-ի կենտրոններում մահերի թիվը հասել է պատմական առավելագույնի. The Guardian"
+  "Թրամփը սաստկացրել է ներգաղթյալների որսը. ICE-ի կենտրոններում մահերի թիվը հասել է պատմական առավելագույնի. The Guardian",
+  "Թրամփը նշել է Իրանի հետ հակամարտությունը դադարեցնելու պայմանը",
+  "Ոստիկանությունը հանցագործության մասին հաղորդում է ներկայացրել ՔՊ-ական նախկին պաշտոնյաների մասնակցությամբ դեպքի փաստով",
+  "Թմրամիջոցների դեմ պայքարող ոստիկանին մեղադրում են թմրամիջոց վաճառելու մեջ"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798556487.6943882,
+ "last_post": 1798557343.8588262,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
