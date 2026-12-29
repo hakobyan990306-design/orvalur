@@ -1,14 +1,5 @@
 {
  "seen": [
-  "Factor.am:https://factor.am/?p=1094102",
-  "Aravot.am:https://www.aravot.am/?p=1602665",
-  "168.am:https://168.am/?p=2541837",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261225/pashinjany-bnakarany-hamematum-e-kvostjum-avtvomeqenan-kvoshik-dzerq-berelu-het-110804972.html",
-  "tg:shamshyan_com/59157",
-  "tg:twentyfournews/336680",
-  "News.am:https://news.am/hy/news/1083562",
-  "Aravot.am:https://www.aravot.am/?p=1602664",
-  "168.am:https://168.am/?p=2541846",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261225/arcakhum-vandalizmi-1000-ic-aveli-depq-e-grancvel-2020-ic-i-ver-patgamavvory-manramasnel-e-110804574.html",
   "tg:twentyfournews/336679",
   "168.am:https://168.am/?p=2541841",
@@ -2999,10 +2990,18 @@
   "tg:twentyfournews/337192",
   "tg:twentyfournews/337191",
   "tg:twentyfournews/337193",
-  "Armsport.am:https://armsport.am/?p=617425"
+  "Armsport.am:https://armsport.am/?p=617425",
+  "Hetq:https://hetq.am/hy/article/186606",
+  "1in.am:https://www.1in.am/?p=3795358",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261229/hrazdani-cementi-gvortsarann-ancel-e-amio-bankin-zhvoghvovurd-110889048.html",
+  "tg:twentyfournews/337195",
+  "1in.am:https://www.1in.am/?p=3795355",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261229/merkasarujc-ev-dzjun-hajastanum-pak-ev-dzhvarancaneli-tshanaparhner-kan-110888716.html",
+  "tg:twentyfournews/337194",
+  "tg:twentyfournews/337196",
+  "Armsport.am:https://armsport.am/?p=617377"
  ],
  "titles": [
-  "Բանգլադեշի նախկին վարչապետ Շեյխ Հասինան ձերբակալության սպառնալիքի ֆոնին երկու օրով հետաձգել է հայրենիք վերադառնալը",
   "Կուբարսին նշել է՝ ինչ է պակասում Բարսելոնային Չեմպիոնների լիգան հաղթելու համար",
   "Մահվան ելքով վրաերթ՝ Երևանում․ փաստաբանը «Kia»-ով վրաերթի է ենթարկել 28-ամյա հետիոտնին․ վերջինս հիվանդանոցում մահացել է․ ՖՈՏՈՌԵՊՈՐՏԱԺ",
   "Հայաստանը՝ Ելիսեյան պալատի ճանապարհին",
@@ -3301,7 +3300,8 @@
   "Կանադան, Բրազիլիան և Մեքսիկան պատրաստակամ են նպաստելու Կուբայի և ԱՄՆ-ի միջև երկխոսությանը",
   "Ինտերը թոփ տրանսֆեր է նախատեսում․ Մարոտան հանդիպել է ֆուտբոլիստի գործակալի հետ",
   "«Ժողովուրդ» . «Հրազդանի» ցեմենտի գործարանը Նարեկ Նալբանդյանի փոխարեն գնել է «ԱՄԻՕ» Բանկը",
-  "Ռոնալդուն ասել է՝ որ ֆուտբոլիստին է երկրպագում իր որդին"
+  "Ռոնալդուն ասել է՝ որ ֆուտբոլիստին է երկրպագում իր որդին",
+  "Չելսիի ֆուտբոլիստն ԱՊԼ–ի պատմական ռեկորդ է գրանցել"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3323,19 +3323,15 @@
   "1in.am:https://www.1in.am/?p=3795245": {
    "score": 6,
    "since": 1798517534.6626875
-  },
-  "Armsport.am:https://armsport.am/?p=617377": {
-   "score": 5,
-   "since": 1798517534.6626875
   }
  },
- "last_post": 1798521200.0032334,
+ "last_post": 1798522115.030433,
  "digest_last": {
   "ՀԷՑ": 1798466253.1797261,
   "Վեոլիա Ջուր": 1795366029.3648093
  },
  "top_used": {
-  "2026-12-29": 5
+  "2026-12-29": 6
  },
- "last_sport": 1798521200.003238
+ "last_sport": 1798522115.0304377
 }
