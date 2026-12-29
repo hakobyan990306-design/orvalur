@@ -1,25 +1,5 @@
 {
  "seen": [
-  "Factor.am:https://factor.am/?p=1094243",
-  "Aravot.am:https://www.aravot.am/?p=1602779",
-  "168.am:https://168.am/?p=2542109",
-  "1in.am:https://www.1in.am/?p=3794277",
-  "tg:twentyfournews/336748",
-  "News.am:https://news.am/hy/news/1083665",
-  "168.am:https://168.am/?p=2542028",
-  "1in.am:https://www.1in.am/?p=3794301",
-  "168.am:https://168.am/?p=2542106",
-  "News.am:https://news.am/hy/news/1083666",
-  "tg:shamshyan_com/59184",
-  "tg:twentyfournews/336750",
-  "News.am:https://news.am/hy/video/1083667",
-  "Hetq:https://hetq.am/hy/article/186569",
-  "168.am:https://168.am/?p=2542112",
-  "1in.am:https://www.1in.am/?p=3794273",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261225/aporini-vors-sevana-ltshum-pareknern-aveli-qan-12-tvonna-dzuk-en-hajtnaberel-110818402.html",
-  "tg:shamshyan_com/59183",
-  "News.am:https://news.am/hy/news/1083659",
-  "Hetq:https://hetq.am/hy/article/186568",
   "tg:shamshyan_com/59182",
   "tg:shamshyan_com/59181",
   "Factor.am:https://factor.am/?p=1094122",
@@ -2999,10 +2979,29 @@
   "168.am:https://168.am/?p=2543773",
   "News.am:https://news.am/hy/news/1084195",
   "Factor.am:https://factor.am/?p=1094907",
-  "1in.am:https://www.1in.am/?p=3795479"
+  "1in.am:https://www.1in.am/?p=3795479",
+  "tg:shamshyan_com/59360",
+  "tg:factoram/76520",
+  "Factor.am:https://factor.am/?p=1094897",
+  "Aravot.am:https://www.aravot.am/?p=1603217",
+  "168.am:https://168.am/?p=2543785",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261229/rusastann-u-ukrainan-dektemberi-3031-in-krkin-geriner-kpvokhanaken-110908846.html",
+  "tg:shamshyan_com/59359",
+  "tg:twentyfournews/337266",
+  "tg:RadarARM/84144",
+  "News.am:https://news.am/hy/news/1084196",
+  "168.am:https://168.am/?p=2543782",
+  "tg:twentyfournews/337265",
+  "tg:RadarARM/84143",
+  "168.am:https://168.am/?p=2543687",
+  "168.am:https://168.am/?p=2543778",
+  "1in.am:https://www.1in.am/?p=3795520",
+  "tg:factoram/76516",
+  "tg:twentyfournews/337267",
+  "tg:RadarARM/84145",
+  "News.am:https://news.am/hy/news/1084135"
  ],
  "titles": [
-  "Ֆլիկն արգելափակել է Բարսելոնայի ֆուտբոլիստի հնարավոր տեղափոխությունը",
   "Միրզոյանը հավանական է համարում Ադրբեջանից ՀՀ-ի համար գազ գնելը",
   "Այն, ինչ նա այժմ ցուցադրում է, բավարար չէ․ Դե Զերբին քննադատել է իր ֆուտբոլիստին",
   "Լեհաստանը հայտնել է Ուկրաինայի հետ սահմանի մոտ ռուսաստանյան ԱԹՍ-ի ընկնելու մասին",
@@ -3301,7 +3300,8 @@
   "«Այս պահին տուգանքի չափը 5000 դրամ է, հունվարի 1-ից ուժի մեջ կմտի 40.000 դրամ տուգանքը և 1 տուգանային միավոր». ՆԳՆ խոսնակ",
   "Ռուսաստանն ու Ուկրաինան գերիների նոր փոխանակում կանցկացնեն «700-ը՝ 700-ի դիմաց» բանաձևով",
   "ՍԱՏՄ ղեկավար Տիգրան Պետրոսյանն ազատման դիմում է ներկայացրել",
-  "Կուբայի անօդաչու թռչող սարքերը կարող էին հասնել Ֆլորիդա. NY Post"
+  "Կուբայի անօդաչու թռչող սարքերը կարող էին հասնել Ֆլորիդա. NY Post",
+  "🟨 Առաջադրվում եմ ՀԱՕԿ նախագահի թեկնածու: Արայիկ Հարությունյան"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,17 +3319,8 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {
-  "News.am:https://news.am/hy/news/1084196": {
-   "score": 5,
-   "since": 1798542226.4108605
-  },
-  "tg:factoram/76516": {
-   "score": 5,
-   "since": 1798542226.4108605
-  }
- },
- "last_post": 1798542788.4456935,
+ "pending": {},
+ "last_post": 1798543163.1447344,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
