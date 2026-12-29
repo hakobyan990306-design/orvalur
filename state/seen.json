@@ -1,13 +1,5 @@
 {
  "seen": [
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261226/kuban-patrastvum-e-amn-i-hnaravvor-razmakan-gvortsvoghutjany-wsj-110827952.html",
-  "tg:shamshyan_com/59213",
-  "tg:twentyfournews/336835",
-  "tg:RadarARM/84043",
-  "News.am:https://news.am/hy/news/1083738",
-  "Hetq:https://hetq.am/hy/article/186580",
-  "Factor.am:https://factor.am/?p=1094310",
-  "Aravot.am:https://www.aravot.am/?p=1602844",
   "168.am:https://168.am/?p=2542425",
   "1in.am:https://www.1in.am/?p=3794573",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261226/erevanum-knvojy-tsetsats-ev-atrtshanakvov-sparnacats-tghamardy-kalanavvorvel-e-qk-110828064.html",
@@ -2999,10 +2991,17 @@
   "News.am:https://news.am/hy/news/1084308",
   "tg:RadarARM/84163",
   "1in.am:https://www.1in.am/?p=3795654",
-  "tg:twentyfournews/337347"
+  "tg:twentyfournews/337347",
+  "tg:twentyfournews/337350",
+  "Aravot.am:https://www.aravot.am/?p=1603287",
+  "168.am:https://168.am/?p=2544133",
+  "tg:twentyfournews/337349",
+  "Aravot.am:https://www.aravot.am/?p=1603289",
+  "168.am:https://168.am/?p=2543804",
+  "tg:twentyfournews/337348",
+  "1in.am:https://www.1in.am/?p=3795657"
  ],
  "titles": [
-  "Հունաստանում փոթորիկ է մոլեգնել․ սողանքներ, ջրհեղեղներ և լաստանավային երթևեկության խափանումներ",
   "Գերմանիան ՄԱԿ-ի կոչից հետո էլ Սիրիա է արտաքսել մորն ու 4-ամյա դստերը",
   "Իրաքը ռազմածովային և ՀՕՊ ուժերի նոր հրամանատարներ է նշանակել «Քաթաիբ Հեզբոլլահ» խմբավորման հետ լարվածության ֆոնին",
   "Կես մետրն էլ բավական է․ Արտետան՝ Ռեալի աններելի դասի և ԱՊԼ-ի ու ՉԼ-ի տարբերության մասին",
@@ -3301,7 +3300,8 @@
   "Չինաստանը ՄԱԿ-ի Անվտանգության խորհրդի նիստում ԱՄՆ-ին կոչ է արել դադարեցնելու Կուբայի դեմ ռազմական գործողությունը",
   "Հունվարի 1-ից Բրիտանիայում ծխախոտ չեն վաճառի 2009-ից հետո ծնվածներին",
   "Հաքերն առևանգել է Gemini արհեստական ​​բանականության մոդելի ծրագրային կոդը․ Google",
-  "Ֆրանսիայի Պետական խորհուրդը չեղարկել է Վրաստանը «անվտանգ երկրների» ցուցակում թողնելու որոշումը"
+  "Ֆրանսիայի Պետական խորհուրդը չեղարկել է Վրաստանը «անվտանգ երկրների» ցուցակում թողնելու որոշումը",
+  "Գերմանիայում տեղի ունեցած պայթյունի և շենքի փլուզման հետևանքով զոհերի թիվը հասել է երեքի"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,8 +3319,21 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {},
- "last_post": 1798569913.3609102,
+ "pending": {
+  "Armsport.am:https://armsport.am/?p=617518": {
+   "score": 5,
+   "since": 1798570625.9241052
+  },
+  "News.am:https://news.am/hy/news/1084304": {
+   "score": 5,
+   "since": 1798570625.9241052
+  },
+  "Factor.am:https://factor.am/?p=1095038": {
+   "score": 5,
+   "since": 1798570625.9241052
+  }
+ },
+ "last_post": 1798570637.0219204,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
