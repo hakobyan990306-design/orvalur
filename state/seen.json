@@ -1,24 +1,5 @@
 {
  "seen": [
-  "News.am:https://news.am/hy/news/1083626",
-  "News.am:https://news.am/hy/news/1083624",
-  "News.am:https://news.am/hy/news/1083682",
-  "News.am:https://news.am/hy/news/1083681",
-  "News.am:https://news.am/hy/news/1083680",
-  "News.am:https://news.am/hy/news/1083634",
-  "News.am:https://news.am/hy/news/1083679",
-  "News.am:https://news.am/hy/news/1083642",
-  "News.am:https://news.am/hy/news/1083678",
-  "News.am:https://news.am/hy/news/1083644",
-  "News.am:https://news.am/hy/news/1083677",
-  "News.am:https://news.am/hy/news/1083676",
-  "News.am:https://news.am/hy/news/1083645",
-  "168.am:https://168.am/?p=2541822",
-  "168.am:https://168.am/?p=2541883",
-  "168.am:https://168.am/?p=2542201",
-  "168.am:https://168.am/?p=2542213",
-  "168.am:https://168.am/?p=2542198",
-  "168.am:https://168.am/?p=2541792",
   "168.am:https://168.am/?p=2542190",
   "168.am:https://168.am/?p=2542192",
   "168.am:https://168.am/?p=2541702",
@@ -2999,11 +2980,28 @@
   "News.am:https://news.am/hy/video/1084226",
   "Armsport.am:https://armsport.am/?p=617485",
   "1in.am:https://www.1in.am/?p=3795505",
-  "News.am:https://news.am/hy/news/1084225"
+  "News.am:https://news.am/hy/news/1084225",
+  "tg:twentyfournews/337296",
+  "News.am:https://news.am/hy/news/1084238",
+  "Hetq:https://hetq.am/hy/article/186614",
+  "Factor.am:https://factor.am/?p=1094901",
+  "168.am:https://168.am/?p=2543887",
+  "1in.am:https://www.1in.am/?p=3795511",
+  "tg:twentyfournews/337295",
+  "168.am:https://168.am/?p=2543884",
+  "1in.am:https://www.1in.am/?p=3795529",
+  "tg:twentyfournews/337294",
+  "News.am:https://news.am/hy/news/1084237",
+  "168.am:https://168.am/?p=2543862",
+  "tg:twentyfournews/337293",
+  "News.am:https://news.am/hy/news/1084236",
+  "tg:twentyfournews/337292",
+  "News.am:https://news.am/hy/news/1084235",
+  "News.am:https://news.am/hy/news/1084146",
+  "Aravot.am:https://www.aravot.am/?p=1603243",
+  "News.am:https://news.am/hy/news/1084227"
  ],
  "titles": [
-  "Անդոնի Իրաոլան քննադատել է մրցավարին «Լիվերպուլ»-«Հալ Սիթի» ոչ-ոքիից հետո",
-  "Հայաստանի շրջափակման գինը բարձրանում է",
   "Ճապոնիայի Հոկայդո կղզում հրդեհը ոչնչացրել է հինգ շենք․ երկու մարդ զոհվել է, երեքն անհետ կորել են",
   "Ռուսաստանի ԶՈւ-ն վերահսկողության է տակ վերցրել Սվյատոգորովկան, Լիմանը և Նովոկասյանովկան",
   "Դավիթը Բաքվում այսօր գերեվարված է, բայց հոգով՝ ազատ. Դավիթ Իշխանյանի ծննդյան օրն է",
@@ -3301,7 +3299,9 @@
   "ՍԴ-ն քննության է ընդունել Արթուր Սարգսյանի և պատգամավորների կարգավիճակի վերաբերյալ դիմումը",
   "Աղմկահարույց լուր, որին շատերը հավատացին․ Մեսսիի անվան շուրջ անսպասելի շրջադարձ է եղել",
   "Ռումինիան 60 մլն եվրո է հատկացրել Ուկրաինայի համար ամերիկյան սպառազինության գնումների նպատակով",
-  "Մեծ Բրիտանիան հայտարարել է, որ Կուբայում ԱՄՆ-ի գործողությանն աջակցելու հիմքեր չկան"
+  "Մեծ Բրիտանիան հայտարարել է, որ Կուբայում ԱՄՆ-ի գործողությանն աջակցելու հիմքեր չկան",
+  "Ստամբուլում 11 հարկանի շենքը փլուզվել է ավտոմայրուղու վրա",
+  "Իսրայելի ոստիկանությունը կձերբակալի «Մահ արաբներին» կարգախոսն օգտագործող անձանց"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798550761.158509,
+ "last_post": 1798551609.9543545,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
