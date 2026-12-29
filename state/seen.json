@@ -1,23 +1,5 @@
 {
  "seen": [
-  "168.am:https://168.am/?p=2542269",
-  "1in.am:https://www.1in.am/?p=3794454",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261226/erevanum-amusinnerin-danakaharel-e-tghamardu-vordin-ngn-n-herqum-e-kvoghvoputi-varkatsy-110825668.html",
-  "tg:shamshyan_com/59208",
-  "168.am:https://168.am/?p=2542339",
-  "tg:shamshyan_com/59206",
-  "tg:fastsport_am/2308",
-  "tg:shamshyan_com/59204",
-  "tg:fastsport_am/2307",
-  "tg:fastsport_am/2310",
-  "tg:shamshyan_com/59209",
-  "tg:twentyfournews/336824",
-  "tg:factoram/76477",
-  "Armsport.am:https://armsport.am/?p=617189",
-  "Aravot.am:https://www.aravot.am/?p=1602838",
-  "168.am:https://168.am/?p=2542342",
-  "1in.am:https://www.1in.am/?p=3794407",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261226/eduard-vardanjany-nvatshel-e-aca-i-chempivonakan-gvotin-110825943.html",
   "News.am:https://news.am/hy/news/1083724",
   "Aravot.am:https://www.aravot.am/?p=1602837",
   "News.am:https://news.am/hy/news/1083722",
@@ -2999,11 +2981,27 @@
   "Armsport.am:https://armsport.am/?p=617509",
   "168.am:https://168.am/?p=2544100",
   "Aravot.am:https://www.aravot.am/?p=1603270",
-  "1in.am:https://www.1in.am/?p=3795564"
+  "1in.am:https://www.1in.am/?p=3795564",
+  "tg:twentyfournews/337335",
+  "tg:RadarARM/84160",
+  "News.am:https://news.am/hy/news/1084289",
+  "Factor.am:https://factor.am/?p=1095029",
+  "Aravot.am:https://www.aravot.am/?p=1603272",
+  "168.am:https://168.am/?p=2544105",
+  "1in.am:https://www.1in.am/?p=3795594",
+  "tg:twentyfournews/337334",
+  "News.am:https://news.am/hy/news/1084294",
+  "Factor.am:https://factor.am/?p=1095027",
+  "Aravot.am:https://www.aravot.am/?p=1603271",
+  "168.am:https://168.am/?p=2544102",
+  "1in.am:https://www.1in.am/?p=3795616",
+  "tg:shamshyan_com/59381",
+  "168.am:https://168.am/?p=2543542",
+  "tg:shamshyan_com/59385",
+  "tg:shamshyan_com/59384",
+  "Armsport.am:https://armsport.am/?p=617506"
  ],
  "titles": [
-  "Ջրանջատում՝ Դիլիջանի, Էջմիածնի և Երևանի մի շարք հասցեներում",
-  "Էսլամի. Իրանը մտադիր չէ կասեցնել միջուկային գործունեությունը ԱՄՆ-ի և Իսրայելի հարվածներից հետո",
   "Հնդկաստանում ձնահյուսի հետևանքով 7 մարդ է զոհվել",
   "Վթարային ջրանջատում Դիլիջան քաղաքում",
   "Իռլանդիան 2027 թվականին նոր քայլեր է նախատեսում Հյուսիսային Իռլանդիայի հետ միավորմանը նախապատրաստվելու համար",
@@ -3301,7 +3299,9 @@
   "Հունվարի 1-ից փուլային եղանակով կներդրվի ՀԴՄ-ի վրա ապրանքի անվանման և ԱՏԳ ԱԱ ծածկագրի, ծառայության անվանման և կոդի տպագրման պահանջը․ ՊԵԿ",
   "Ո՞վ է դեռ ավելի թանկ. Transfermarkt-ը թարմացրել է Մեսսիի և Ռոնալդուի տրանսֆերային արժեքները",
   "Վենսը, Ուիթքոֆը և Իսրայելի ազգային անվտանգության հարցերով խորհրդականը Ցինցինատիում կքննարկեն Իրանի հարցը. TOI",
-  "Կորոնավիրուսի նոր տարբերակը տարածվում է ավելի քան 20 երկրում"
+  "Կորոնավիրուսի նոր տարբերակը տարածվում է ավելի քան 20 երկրում",
+  "Վարդենյաց լեռնանցքը կցորդով տրանսպորտային միջոցների համար փակ է",
+  "Պաշտոնական․ Ռեալի ֆուտբոլիստը վարձակալությամբ տեղափոխվել է այլ ակումբ"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,13 +3319,8 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {
-  "Armsport.am:https://armsport.am/?p=617506": {
-   "score": 5,
-   "since": 1798563307.0634434
-  }
- },
- "last_post": 1798564640.8579872,
+ "pending": {},
+ "last_post": 1798565366.125394,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
@@ -3333,5 +3328,5 @@
  "top_used": {
   "2026-12-29": 15
  },
- "last_sport": 1798564230.956856
+ "last_sport": 1798565366.1253998
 }
