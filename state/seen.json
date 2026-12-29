@@ -1,18 +1,5 @@
 {
  "seen": [
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261225/arcakhum-vandalizmi-1000-ic-aveli-depq-e-grancvel-2020-ic-i-ver-patgamavvory-manramasnel-e-110804574.html",
-  "tg:twentyfournews/336679",
-  "168.am:https://168.am/?p=2541841",
-  "Hetq:https://hetq.am/hy/article/186483",
-  "1in.am:https://www.1in.am/?p=3794071",
-  "tg:twentyfournews/336681",
-  "News.am:https://news.am/hy/news/1083560",
-  "Hetq:https://hetq.am/hy/article/186482",
-  "tg:shamshyan_com/59160",
-  "News.am:https://news.am/hy/news/1083563",
-  "Factor.am:https://factor.am/?p=1094090",
-  "1in.am:https://www.1in.am/?p=3794107",
-  "Factor.am:https://factor.am/?p=1094083",
   "Aravot.am:https://www.aravot.am/?p=1602673",
   "168.am:https://168.am/?p=2541849",
   "News.am:https://news.am/hy/news/1083568",
@@ -2999,10 +2986,22 @@
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261229/merkasarujc-ev-dzjun-hajastanum-pak-ev-dzhvarancaneli-tshanaparhner-kan-110888716.html",
   "tg:twentyfournews/337194",
   "tg:twentyfournews/337196",
-  "Armsport.am:https://armsport.am/?p=617377"
+  "Armsport.am:https://armsport.am/?p=617377",
+  "tg:twentyfournews/337200",
+  "Factor.am:https://factor.am/?p=1094723",
+  "Aravot.am:https://www.aravot.am/?p=1603126",
+  "168.am:https://168.am/?p=2543504",
+  "1in.am:https://www.1in.am/?p=3795361",
+  "tg:twentyfournews/337199",
+  "Aravot.am:https://www.aravot.am/?p=1603139",
+  "168.am:https://168.am/?p=2543500",
+  "1in.am:https://www.1in.am/?p=3795381",
+  "tg:twentyfournews/337198",
+  "1in.am:https://www.1in.am/?p=3795374",
+  "tg:twentyfournews/337197",
+  "News.am:https://news.am/hy/news/1084118"
  ],
  "titles": [
-  "Կուբարսին նշել է՝ ինչ է պակասում Բարսելոնային Չեմպիոնների լիգան հաղթելու համար",
   "Մահվան ելքով վրաերթ՝ Երևանում․ փաստաբանը «Kia»-ով վրաերթի է ենթարկել 28-ամյա հետիոտնին․ վերջինս հիվանդանոցում մահացել է․ ՖՈՏՈՌԵՊՈՐՏԱԺ",
   "Հայաստանը՝ Ելիսեյան պալատի ճանապարհին",
   "«Քաթաիբ Հեզբոլլահը» Իրաքի քաղաքացիներին կոչ է արել հեռու մնալ ԱՄՆ դեսպանատնից և հանել գումարը հաշիվներից",
@@ -3301,7 +3300,8 @@
   "Ինտերը թոփ տրանսֆեր է նախատեսում․ Մարոտան հանդիպել է ֆուտբոլիստի գործակալի հետ",
   "«Ժողովուրդ» . «Հրազդանի» ցեմենտի գործարանը Նարեկ Նալբանդյանի փոխարեն գնել է «ԱՄԻՕ» Բանկը",
   "Ռոնալդուն ասել է՝ որ ֆուտբոլիստին է երկրպագում իր որդին",
-  "Չելսիի ֆուտբոլիստն ԱՊԼ–ի պատմական ռեկորդ է գրանցել"
+  "Չելսիի ֆուտբոլիստն ԱՊԼ–ի պատմական ռեկորդ է գրանցել",
+  "«Ժողովուրդ». Պաշտոնյաների հարազատների բիզնեսները՝ պետական գնումների սահմանափակման տակ. պատգամավորները բացառություն են"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3325,7 +3325,7 @@
    "since": 1798517534.6626875
   }
  },
- "last_post": 1798522115.030433,
+ "last_post": 1798523029.008366,
  "digest_last": {
   "ՀԷՑ": 1798466253.1797261,
   "Վեոլիա Ջուր": 1795366029.3648093
