@@ -1,16 +1,5 @@
 {
  "seen": [
-  "Aravot.am:https://www.aravot.am/?p=1602673",
-  "168.am:https://168.am/?p=2541849",
-  "News.am:https://news.am/hy/news/1083568",
-  "Aravot.am:https://www.aravot.am/?p=1602656",
-  "tg:twentyfournews/336682",
-  "Hetq:https://hetq.am/hy/article/186484",
-  "168.am:https://168.am/?p=2541852",
-  "News.am:https://news.am/hy/news/1083564",
-  "tg:twentyfournews/336683",
-  "tg:shamshyan_com/59161",
-  "tg:fastsport_am/2283",
   "tg:RadarARM/84010",
   "Aravot.am:https://www.aravot.am/?p=1602675",
   "168.am:https://168.am/?p=2541862",
@@ -2999,10 +2988,20 @@
   "tg:twentyfournews/337198",
   "1in.am:https://www.1in.am/?p=3795374",
   "tg:twentyfournews/337197",
-  "News.am:https://news.am/hy/news/1084118"
+  "News.am:https://news.am/hy/news/1084118",
+  "tg:shamshyan_com/59335",
+  "tg:twentyfournews/337202",
+  "tg:RadarARM/84128",
+  "Factor.am:https://factor.am/?p=1094730",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261229/erevani-ev-6-marzi-vorvosh-hascener-mi-qani-zhamvov-khvosanqazrkven-110889920.html",
+  "tg:shamshyan_com/59334",
+  "tg:RadarARM/84127",
+  "tg:shamshyan_com/59333",
+  "News.am:https://news.am/hy/video/1084119",
+  "1in.am:https://www.1in.am/?p=3795378",
+  "tg:twentyfournews/337201"
  ],
  "titles": [
-  "Մահվան ելքով վրաերթ՝ Երևանում․ փաստաբանը «Kia»-ով վրաերթի է ենթարկել 28-ամյա հետիոտնին․ վերջինս հիվանդանոցում մահացել է․ ՖՈՏՈՌԵՊՈՐՏԱԺ",
   "Հայաստանը՝ Ելիսեյան պալատի ճանապարհին",
   "«Քաթաիբ Հեզբոլլահը» Իրաքի քաղաքացիներին կոչ է արել հեռու մնալ ԱՄՆ դեսպանատնից և հանել գումարը հաշիվներից",
   "Վիրավոր արագիլի ձախ թևում փամփուշտի պարկուճ է հայտնաբերվել․ ԲԸՏՄ-ն դիմել է ՆԳՆ-ին",
@@ -3301,7 +3300,8 @@
   "«Ժողովուրդ» . «Հրազդանի» ցեմենտի գործարանը Նարեկ Նալբանդյանի փոխարեն գնել է «ԱՄԻՕ» Բանկը",
   "Ռոնալդուն ասել է՝ որ ֆուտբոլիստին է երկրպագում իր որդին",
   "Չելսիի ֆուտբոլիստն ԱՊԼ–ի պատմական ռեկորդ է գրանցել",
-  "«Ժողովուրդ». Պաշտոնյաների հարազատների բիզնեսները՝ պետական գնումների սահմանափակման տակ. պատգամավորները բացառություն են"
+  "«Ժողովուրդ». Պաշտոնյաների հարազատների բիզնեսները՝ պետական գնումների սահմանափակման տակ. պատգամավորները բացառություն են",
+  "ԱՄՆ-ում հզոր փոթորկի հետևանքով մարդիկ են զոհվել"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3325,7 +3325,7 @@
    "since": 1798517534.6626875
   }
  },
- "last_post": 1798523029.008366,
+ "last_post": 1798523942.971421,
  "digest_last": {
   "ՀԷՑ": 1798466253.1797261,
   "Վեոլիա Ջուր": 1795366029.3648093
