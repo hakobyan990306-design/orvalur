@@ -1,23 +1,5 @@
 {
  "seen": [
-  "Armsport.am:https://armsport.am/?p=614474",
-  "News.am:https://news.am/hy/news/1083650",
-  "Hetq:https://hetq.am/hy/article/186573",
-  "Factor.am:https://factor.am/?p=1094181",
-  "Aravot.am:https://www.aravot.am/?p=1602790",
-  "168.am:https://168.am/?p=2542144",
-  "1in.am:https://www.1in.am/?p=3794188",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261225/rusastany-stugum-e-nerkrvvogh-khndzvornery-arajinn-ardzaganqel-en-vrastann-u-adrbejany-110820227.html",
-  "tg:twentyfournews/336760",
-  "News.am:https://news.am/hy/news/1083657",
-  "168.am:https://168.am/?p=2542141",
-  "tg:shamshyan_com/59187",
-  "tg:twentyfournews/336763",
-  "Aravot.am:https://www.aravot.am/?p=1602792",
-  "168.am:https://168.am/?p=2542034",
-  "1in.am:https://www.1in.am/?p=3794191",
-  "tg:shamshyan_com/59186",
-  "168.am:https://168.am/?p=2542146",
   "168.am:https://168.am/?p=2541868",
   "tg:fastsportstv/27306",
   "Factor.am:https://factor.am/?p=1094257",
@@ -2999,10 +2981,27 @@
   "News.am:https://news.am/hy/news/1084128",
   "News.am:https://news.am/hy/news/1084204",
   "News.am:https://news.am/hy/news/1084203",
-  "News.am:https://news.am/hy/news/1084197"
+  "News.am:https://news.am/hy/news/1084197",
+  "tg:shamshyan_com/59365",
+  "tg:RadarARM/84148",
+  "tg:mil_armenia/20034",
+  "News.am:https://news.am/hy/news/1084116",
+  "Hetq:https://hetq.am/hy/article/186612",
+  "Factor.am:https://factor.am/?p=1094917",
+  "Aravot.am:https://www.aravot.am/?p=1603230",
+  "168.am:https://168.am/?p=2543709",
+  "1in.am:https://www.1in.am/?p=3795493",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261229/irani-navtaqimiakan-hzvorutjunnery-ambvoghjutjamb-kverakangnven-minchev-mart-110910508.html",
+  "tg:twentyfournews/337276",
+  "News.am:https://news.am/hy/news/1084209",
+  "Hetq:https://hetq.am/hy/article/186572",
+  "Factor.am:https://factor.am/?p=1094830",
+  "Aravot.am:https://www.aravot.am/?p=1603229",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261229/tarvon-margarjany-chi-yndunum-iren-arajadrvats-meghadranqy-pastaban-110910035.html",
+  "Aravot.am:https://www.aravot.am/?p=1603227",
+  "tg:twentyfournews/337277"
  ],
  "titles": [
-  "Հայաստանն առաջին անգամ կստանձնի ԵԱՀԿ նախագահությունը՝ 2030 թվականին",
   "Նորմալ եմ համարում, որ Հայաստանը կարող է Ադրբեջանից գազ գնել. Արարատ Միրզոյան",
   "BBC. Թուրքիան ուժեղացրել է ՀԱՄԱՍ-ի առաջնորդի թիկնապահական պաշտպանությունը՝ Իսրայելի կողմից մահափորձի մտավախության պատճառով",
   "Իսրայելի բանակը հայտնել է Գազայի հատվածում ՀԱՄԱՍ-ի ռազմական շտաբի ղեկավարին սպանելու մասին",
@@ -3301,7 +3300,8 @@
   "Իլոն Մասկը՝ Օլդ Թրաֆորդի փրկի՞չ․ միլիարդատերը կարող է ֆինանսավորել ՄՅՈւ-ին",
   "❗️Դատավորների միության ժողովը տապալվում է։ Շուրջ 230 դատավոր եւ ոչ դատավոր անդամի ծանուցում",
   "Թրամփը նախապես Պուտինին չի տեղեկացրել Կուբային հարվածելու ծրագրերի մասին",
-  "Պապոյան. Այս տարվա 11 ամսում 15.4 %-ով ավելի գինի է արտահանվել, քան ողջ 2020թ.-ին"
+  "Պապոյան. Այս տարվա 11 ամսում 15.4 %-ով ավելի գինի է արտահանվել, քան ողջ 2020թ.-ին",
+  "‼️‼️‼️Նիկոլ Փաշինյանի որոշմամբ ՍԱՏՄ ղեկավար Տիգրան Պետրոսյանը և իր տեղակալ Արա Եղոյանը ազատվել են աշխատանքից։"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798544634.8229918,
+ "last_post": 1798545895.821751,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
