@@ -1,17 +1,5 @@
 {
  "seen": [
-  "Aravot.am:https://www.aravot.am/?p=1602708",
-  "168.am:https://168.am/?p=2541834",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261225/rus-ughghapar-ekeghecin-zvoravar-aleqsandr-suvvorvovin-dasel-e-srberi-sharqy-110811598.html",
-  "tg:twentyfournews/336709",
-  "News.am:https://news.am/hy/video/1083604",
-  "Factor.am:https://factor.am/?p=1094163",
-  "Aravot.am:https://www.aravot.am/?p=1602706",
-  "News.am:https://news.am/hy/news/1083605",
-  "Factor.am:https://factor.am/?p=1094109",
-  "News.am:https://news.am/hy/news/1083603",
-  "News.am:https://news.am/hy/news/1083593",
-  "tg:shamshyan_com/59168",
   "tg:twentyfournews/336715",
   "tg:RadarARM/84015",
   "tg:fastsportstv/27310",
@@ -2999,10 +2987,21 @@
   "168.am:https://168.am/?p=2543606",
   "tg:shamshyan_com/59346",
   "Factor.am:https://factor.am/?p=1094812",
-  "News.am:https://news.am/hy/news/1084151"
+  "News.am:https://news.am/hy/news/1084151",
+  "tg:twentyfournews/337229",
+  "tg:factoram/76510",
+  "News.am:https://news.am/hy/news/1084159",
+  "Factor.am:https://factor.am/?p=1094786",
+  "168.am:https://168.am/?p=2543531",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261229/anna-hakvobjani-kazmakerpats-yntriqi-shrjanakum-2075-mln-dram-e-havaqvel-110896300.html",
+  "tg:twentyfournews/337228",
+  "News.am:https://news.am/hy/news/1084158",
+  "168.am:https://168.am/?p=2543618",
+  "168.am:https://168.am/?p=2543615",
+  "168.am:https://168.am/?p=2543612",
+  "168.am:https://168.am/?p=2543528"
  ],
  "titles": [
-  "Լեհաստանը հայտնել է Բալթիկ ծովի երկնքում ռուսական Իլ-20 ինքնաթիռի կալանման մասին",
   "Նիգերիայում Սուրբ Ծննդյան տոնին սննդամթերքի բաշխման ժամանակ առաջացած հրմշտոցի հետևանքով առնվազն 20 մարդ է զոհվել, հայտնում է Associated Press-ը։",
   "Ձյուն, հորդառատ անձրևներ և առափնյա ջրհեղեղներ․ նոր փոթորիկ է սպառնում ԱՄՆ արևելքին",
   "Թեհրանը հարևան երկրներին կոչ է անում զգոն լինել արտաքին ուժերի միջամտության հարցում",
@@ -3301,7 +3300,8 @@
   "«Turkish Airlines»–ը կկրկնապատկի Ստամբուլ–Երևան չվերթերի հաճախականությունը",
   "Խոշոր ավտովթար՝ Սարալանջ - Սարի թաղ ճանապարհին․ բախվել են «Lixiang»-ը, «Porsche Cayenne»-ը և «Opel»-ը․ վերջինը հայտնվել է բնակչի հողամասում․ կան վիրավորներ․ օպերատիվ են գործել Երևանի շտապբուժօգնության",
   "Բաքվում հայ 2 գերիները հանդիպել են հարազատներին // Միրզոյանը՝ հանրաքվեի հարցով համաձայնության մասին. ԼՈՒՐԵՐ",
-  "ԱՄՆ-ը կարող է Կուբայից դուրս բերել իր դեսպանատան աշխատակիցներին"
+  "ԱՄՆ-ը կարող է Կուբայից դուրս բերել իր դեսպանատան աշխատակիցներին",
+  "ԱՄՆ-ն նախազգուշացրել է քաղաքացիներին հրաժարվել Կուբա մեկնելուց"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798532494.7054312,
+ "last_post": 1798533113.17969,
  "digest_last": {
   "ՀԷՑ": 1798466253.1797261,
   "Վեոլիա Ջուր": 1795366029.3648093
