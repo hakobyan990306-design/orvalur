@@ -1,21 +1,5 @@
 {
  "seen": [
-  "tg:twentyfournews/336690",
-  "tg:fastsportstv/27290",
-  "News.am:https://news.am/hy/news/1083576",
-  "Aravot.am:https://www.aravot.am/?p=1602684",
-  "168.am:https://168.am/?p=2541894",
-  "News.am:https://news.am/hy/news/1083575",
-  "168.am:https://168.am/?p=2541891",
-  "168.am:https://168.am/?p=2541877",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261225/pluzum-cheljabinski-marzi-hanqahvorum-erku-hanqapvor-e-mahacel-110807622.html",
-  "tg:shamshyan_com/59163",
-  "tg:twentyfournews/336693",
-  "tg:fastsportstv/27304",
-  "Factor.am:https://factor.am/?p=1094128",
-  "Aravot.am:https://www.aravot.am/?p=1602688",
-  "168.am:https://168.am/?p=2541907",
-  "1in.am:https://www.1in.am/?p=3794166",
   "tg:factoram/76463",
   "tg:fastsportstv/27294",
   "News.am:https://news.am/hy/news/1083578",
@@ -2999,12 +2983,25 @@
   "tg:twentyfournews/337210",
   "News.am:https://news.am/hy/news/1084124",
   "News.am:https://news.am/hy/news/1084102",
-  "tg:factoram/76508"
+  "tg:factoram/76508",
+  "tg:fastsportstv/27302",
+  "Factor.am:https://factor.am/?p=1094719",
+  "Aravot.am:https://www.aravot.am/?p=1603156",
+  "168.am:https://168.am/?p=2543520",
+  "1in.am:https://www.1in.am/?p=3795364",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261229/arman-tsarukjany-hashtecrel-e-erevanum-tsetskrtuq-sarqats-shara-buletin-ev-giga-chikadzein-110891637.html",
+  "tg:twentyfournews/337211",
+  "News.am:https://news.am/hy/news/1084133",
+  "Factor.am:https://factor.am/?p=1094744",
+  "Aravot.am:https://www.aravot.am/?p=1603144",
+  "168.am:https://168.am/?p=2543537",
+  "News.am:https://news.am/hy/news/1084131",
+  "tg:twentyfournews/337212",
+  "tg:RadarARM/84132",
+  "News.am:https://news.am/hy/news/1084134",
+  "News.am:https://news.am/hy/news/1084122"
  ],
  "titles": [
-  "Բարսելոնան առաջ է անցել Ռեալից Հալանդի համար պայքարում․ TEAMtalk",
-  "Մալդիվներում Սուրբծննդյան տոնակատարությունների արգելքը սկանդալ է առաջացրել․ իշխանությունները ներքին ստուգում են սկսել",
-  "Գերմանիայում հետաքննում են սպա կենտրոնում տեղի ունեցած հրաձգությունը․ ոստիկանությունը ստուգում է հանցավոր կլանի հնարավոր առնչությունը",
   "Լեոնարդո Բոնուչիին առաջարկել են գլխավորել «Լեչչեն»",
   "Իտալիան կարող է դադարեցնել Ուկրաինա նոր սպառազինության մատակարարումները մինչև Մելոնիի կառավարության լիազորությունների ավարտը",
   "Ford-ը 100 տարվա արտադրությունից հետո կփակի Քյոլնի ավտոգործարանը․ 2 300 մարդ կկորցնի աշխատանքը",
@@ -3301,7 +3298,10 @@
   "Կորուստը մեծ է և անդառնալի․ շնորհակալ ենք ցուցաբերած աջակցության համար․ Արսեն Ջուլֆալակյան",
   "ՄԱԿ-ի Անվտանգության խորհուրդն արտահերթ նիստում կքննարկի Կուբային ԱՄՆ-ի հասցրած հարվածը",
   "Զելենսկին զգուշացրել է, որ հրադադարի երկրորդ փուլից առաջ Ռուսաստանը շուրջ 70 հրթիռով զանգվածային հարված է նախապատրաստում",
-  "Հազարավոր ցուցարարներ դուրս են եկել Եվրոպայի տարբեր քաղաքների փողոցներ՝ դատապարտելու Կուբայի դեմ ԱՄՆ-ի հարվածները"
+  "Հազարավոր ցուցարարներ դուրս են եկել Եվրոպայի տարբեր քաղաքների փողոցներ՝ դատապարտելու Կուբայի դեմ ԱՄՆ-ի հարվածները",
+  "Անդրեասյանն այցելել է Հայոց ցեղասպանության զոհերի հուշահամալիր․ ամփոփվել են կատարված աշխատանքները",
+  "Անհնար է խոսել երկրի զարգացման մասին, երբ մայրաքաղաքը խեղդվում է. Գոհար Ղումաշյան",
+  "Լավրովը շուտով կայցելի Ադրբեջան"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3323,13 +3323,9 @@
   "1in.am:https://www.1in.am/?p=3795245": {
    "score": 6,
    "since": 1798517534.6626875
-  },
-  "News.am:https://news.am/hy/news/1084122": {
-   "score": 5,
-   "since": 1798525761.2706702
   }
  },
- "last_post": 1798526363.4091573,
+ "last_post": 1798527055.9816673,
  "digest_last": {
   "ՀԷՑ": 1798466253.1797261,
   "Վեոլիա Ջուր": 1795366029.3648093
