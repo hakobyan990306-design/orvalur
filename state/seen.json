@@ -1,20 +1,5 @@
 {
  "seen": [
-  "tg:RadarARM/84012",
-  "tg:mil_armenia/20026",
-  "News.am:https://news.am/hy/news/1083574",
-  "Factor.am:https://factor.am/?p=1094091",
-  "Aravot.am:https://www.aravot.am/?p=1602697",
-  "1in.am:https://www.1in.am/?p=3794169",
-  "tg:RadarARM/84011",
-  "Factor.am:https://factor.am/?p=1094132",
-  "168.am:https://168.am/?p=2541916",
-  "1in.am:https://www.1in.am/?p=3794151",
-  "Aravot.am:https://www.aravot.am/?p=1602690",
-  "tg:twentyfournews/336696",
-  "168.am:https://168.am/?p=2541888",
-  "tg:twentyfournews/336695",
-  "168.am:https://168.am/?p=2541910",
   "tg:twentyfournews/336694",
   "168.am:https://168.am/?p=2541775",
   "tg:twentyfournews/336699",
@@ -2999,11 +2984,24 @@
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261229/aranc-qarsiti-321-meqena-e-hajtnabervel-1-shabatum-ngn-n-tvjalner-e-hajtnel-110891787.html",
   "168.am:https://168.am/?p=2543551",
   "168.am:https://168.am/?p=2543557",
-  "Aravot.am:https://www.aravot.am/?p=1603157"
+  "Aravot.am:https://www.aravot.am/?p=1603157",
+  "tg:shamshyan_com/59339",
+  "tg:twentyfournews/337216",
+  "News.am:https://news.am/hy/news/1084136",
+  "Factor.am:https://factor.am/?p=1094752",
+  "Aravot.am:https://www.aravot.am/?p=1603160",
+  "168.am:https://168.am/?p=2543570",
+  "tg:twentyfournews/337215",
+  "1in.am:https://www.1in.am/?p=3795370",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261229/netanjahun-hrazharvel-e-durs-gal-varchapeti-nstavajric-minchev-ir-tan-nvorvogman-avarty-zlm-110893190.html",
+  "tg:twentyfournews/337214",
+  "Armsport.am:https://armsport.am/?p=617466",
+  "1in.am:https://www.1in.am/?p=3795393",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261229/hvormuzi-neghucum-3-navtajin-lcanav-e-pajtel-110893292.html",
+  "1in.am:https://www.1in.am/?p=3795401",
+  "168.am:https://168.am/?p=2543526"
  ],
  "titles": [
-  "Իտալիան կարող է դադարեցնել Ուկրաինա նոր սպառազինության մատակարարումները մինչև Մելոնիի կառավարության լիազորությունների ավարտը",
-  "Ford-ը 100 տարվա արտադրությունից հետո կփակի Քյոլնի ավտոգործարանը․ 2 300 մարդ կկորցնի աշխատանքը",
   "Խոշոր ավտովթար՝ Արարատի մարզում․ Զորակ բնակավայրում բախվել են «Mercedes»-ը և «Toyota»-ն․ վերջինը բախվել է բնակչի տան քարե պատնեշին և փլուզել այն․ կան վիրավորներ․ «Toyota»-ն հաշվառված է Մասիսի համայնքա",
   "Իրանն ԱՄՆ-ի հետ հրադադարի շուրջ լուրջ բանակցություններ չի վարում․ Արաղչի",
   "7 միլիարդ դոլարի պահուստ. ինչի՞ է պատրաստվում Կենտրոնական բանկը",
@@ -3301,7 +3299,9 @@
   "Անդրեասյանն այցելել է Հայոց ցեղասպանության զոհերի հուշահամալիր․ ամփոփվել են կատարված աշխատանքները",
   "Անհնար է խոսել երկրի զարգացման մասին, երբ մայրաքաղաքը խեղդվում է. Գոհար Ղումաշյան",
   "Լավրովը շուտով կայցելի Ադրբեջան",
-  "Եթե Մարգարայի անցակետն ամբողջությամբ պատրաստ է, ապա ինչո՞ւ է անհրաժեշտ քննարկել դրա տեղափոխման հնարավորությունը. «Ժողովուրդ»"
+  "Եթե Մարգարայի անցակետն ամբողջությամբ պատրաստ է, ապա ինչո՞ւ է անհրաժեշտ քննարկել դրա տեղափոխման հնարավորությունը. «Ժողովուրդ»",
+  "Հորմուզի նեղուցում 3 նավթային լցանավ է պայթել",
+  "Նավթի գներն աճել են"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,13 +3319,8 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {
-  "1in.am:https://www.1in.am/?p=3795245": {
-   "score": 6,
-   "since": 1798517534.6626875
-  }
- },
- "last_post": 1798527601.98131,
+ "pending": {},
+ "last_post": 1798528699.3330789,
  "digest_last": {
   "ՀԷՑ": 1798466253.1797261,
   "Վեոլիա Ջուր": 1795366029.3648093
