@@ -1,26 +1,5 @@
 {
  "seen": [
-  "tg:twentyfournews/336809",
-  "News.am:https://news.am/hy/news/1083700",
-  "tg:twentyfournews/336810",
-  "Aravot.am:https://www.aravot.am/?p=1602824",
-  "News.am:https://news.am/hy/news/1083702",
-  "News.am:https://news.am/hy/news/1083701",
-  "tg:shamshyan_com/59199",
-  "tg:twentyfournews/336811",
-  "Aravot.am:https://www.aravot.am/?p=1602825",
-  "168.am:https://168.am/?p=2542240",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261226/arajika-orerin-iraqic-hajastan-heghuk-gazi-khmbaqanak-knerkrvi-zhvoghvovurd-110823334.html",
-  "News.am:https://news.am/hy/news/1083707",
-  "News.am:https://news.am/hy/news/1083706",
-  "News.am:https://news.am/hy/news/1083705",
-  "News.am:https://news.am/hy/news/1083721",
-  "tg:twentyfournews/336814",
-  "Armsport.am:https://armsport.am/?p=617181",
-  "Hetq:https://hetq.am/hy/article/186574",
-  "Factor.am:https://factor.am/?p=1094282",
-  "Aravot.am:https://www.aravot.am/?p=1602829",
-  "168.am:https://168.am/?p=2542256",
   "tg:twentyfournews/336813",
   "Aravot.am:https://www.aravot.am/?p=1602828",
   "tg:twentyfournews/336812",
@@ -2999,12 +2978,30 @@
   "News.am:https://news.am/hy/news/1084271",
   "Aravot.am:https://www.aravot.am/?p=1603258",
   "168.am:https://168.am/?p=2544022",
-  "tg:fastsport_am/2343"
+  "tg:fastsport_am/2343",
+  "tg:shamshyan_com/59375",
+  "tg:RadarARM/84158",
+  "Factor.am:https://factor.am/?p=1095015",
+  "Aravot.am:https://www.aravot.am/?p=1603264",
+  "168.am:https://168.am/?p=2544036",
+  "1in.am:https://www.1in.am/?p=3795550",
+  "tg:shamshyan_com/59374",
+  "tg:twentyfournews/337321",
+  "News.am:https://news.am/hy/news/1084274",
+  "Factor.am:https://factor.am/?p=1095013",
+  "168.am:https://168.am/?p=2543957",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261229/a1-y-herqum-e-avinjani-khvosnaki-hajtararutjuny-ajl-arajark-zlm-in-chi-arvel-110920732.html",
+  "tg:twentyfournews/337320",
+  "168.am:https://168.am/?p=2544031",
+  "News.am:https://news.am/hy/news/1084272",
+  "168.am:https://168.am/?p=2544024",
+  "News.am:https://news.am/hy/video/1084277",
+  "News.am:https://news.am/hy/news/1084273",
+  "tg:fastsport_am/2342",
+  "tg:twentyfournews/337322",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261229/satm-nakhkin-ghekavari-masnakcutjamb-mijadepi-veraberjal-ngn-n-haghvordum-e-nerkajacrel-110921415.html"
  ],
  "titles": [
-  "Հյուսիսային Կորեայի առաջնորդ Կիմ Չեն Ընը շուրջ 6 հազար զինծառայողների հետ մասնակցել է խմբակային լուսանկարման, որը համարվում է պատմության մեջ ամենազանգվածային խմբակային լուսանկարներից մեկը։",
-  "79 տարեկանում մահացել է գեղասահքի ԽՍՀՄ վաստակավոր մարզիչ Տատյանա Տարասովան։ Այս մասին հայտնել է Ալեքսեյ Տարասովը։",
-  "NASA-ի արխիվում Ai-ն միջուկային պայթյունի հետքեր է հայտնաբերել",
   "Մեսսին՝ Հայաստանի ԱԲ գործարանի ներդրո՞ղ․ ինչ է պատմել Firebird AI-ի ղեկավարը",
   "Պաշտոնական․ Վանն ավարտել է համագործակցությունը գլխավոր մարզչի հետ",
   "Մհեր Սեդրակյանը եւ նրան փոխկապակցված անձինք Հայաստանին կվերադարձնեն 2.8 մլրդ դրամի գույք և դրամական միջոց",
@@ -3301,7 +3298,10 @@
   "Բարսելոնայի առաջատարը վերադարձել է կատալոնական դերբիից առաջ",
   "Թրամփը հայտնել է Բելառուսում 1400 ռուս և ուկրաինացի ռազմագերիների փոխանակման մասին",
   "Կոտ դ’Իվուարը 750 զինծառայող է ուղարկում Հայիթի՝ զինված խմբավորումների դեմ պայքարելու",
-  "«Վալենսիան» ցանկանում է վարձակալել Դովբիկին 17 մլն եվրո գնման իրավունքով"
+  "«Վալենսիան» ցանկանում է վարձակալել Դովբիկին 17 մլն եվրո գնման իրավունքով",
+  "Գուտերիշն Անվտանգության խորհրդի արտակարգ նիստում ԱՄՆ-ին և Կուբային ուղիղ երկխոսության կոչ է արել՝ սրման վտանգի ֆոնին",
+  "Տոտենհեմը պայմանավորվել է նշանակել Պիերո Աուզիլիոյին տնօրենի պաշտոնում",
+  "Դեկտեմբերի 30-ի ուշ երեկոյան և դեկտեմբերի 31-ին հանրապետության ամբողջ տարածքում կտեղա ձյուն, հայտնել է Գագիկ Սուրենյանը:"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,16 +3320,12 @@
   "Sputnik Արմենիա"
  ],
  "pending": {
-  "tg:fastsport_am/2342": {
-   "score": 5,
-   "since": 1798557815.1442776
-  },
   "tg:fastsport_am/2341": {
    "score": 5,
    "since": 1798557815.1442776
   }
  },
- "last_post": 1798558736.0044527,
+ "last_post": 1798560114.6905434,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
@@ -3337,5 +3333,5 @@
  "top_used": {
   "2026-12-29": 15
  },
- "last_sport": 1798558736.0044575
+ "last_sport": 1798559884.8482275
 }
