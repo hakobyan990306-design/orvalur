@@ -1,22 +1,5 @@
 {
  "seen": [
-  "tg:twentyfournews/336773",
-  "168.am:https://168.am/?p=2542184",
-  "Armsport.am:https://armsport.am/?p=617146",
-  "tg:twentyfournews/336776",
-  "tg:factoram/76474",
-  "News.am:https://news.am/hy/news/1083675",
-  "Factor.am:https://factor.am/?p=1094272",
-  "Aravot.am:https://www.aravot.am/?p=1602802",
-  "168.am:https://168.am/?p=2542084",
-  "1in.am:https://www.1in.am/?p=3794255",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261225/kievy-sksel-e-shantazhi-entarkel-ir-arevmtjan-hvovanavvornerin-zakharvova-110821099.html",
-  "tg:factoram/76473",
-  "Armsport.am:https://armsport.am/?p=617153",
-  "tg:twentyfournews/336784",
-  "tg:twentyfournews/336783",
-  "tg:twentyfournews/336782",
-  "tg:twentyfournews/336781",
   "tg:twentyfournews/336780",
   "tg:twentyfournews/336779",
   "tg:twentyfournews/336778",
@@ -2999,10 +2982,26 @@
   "168.am:https://168.am/?p=2543846",
   "tg:twentyfournews/337285",
   "News.am:https://news.am/hy/news/1084148",
-  "tg:fastsportstv/27306"
+  "tg:fastsportstv/27306",
+  "tg:twentyfournews/337289",
+  "tg:RadarARM/84153",
+  "tg:mil_armenia/20040",
+  "News.am:https://news.am/hy/news/1084117",
+  "Factor.am:https://factor.am/?p=1094935",
+  "Aravot.am:https://www.aravot.am/?p=1603235",
+  "168.am:https://168.am/?p=2543859",
+  "1in.am:https://www.1in.am/?p=3795490",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261229/petq-e-hasarakutjany-hajtnel-tsakhseri-masin-vor-kheteven-em-in-mianaluc-hetvo-galuzin-110913349.html",
+  "tg:twentyfournews/337288",
+  "News.am:https://news.am/hy/news/1084224",
+  "Factor.am:https://factor.am/?p=1094925",
+  "Aravot.am:https://www.aravot.am/?p=1603242",
+  "1in.am:https://www.1in.am/?p=3795502",
+  "News.am:https://news.am/hy/news/1084222",
+  "tg:twentyfournews/337286",
+  "tg:twentyfournews/337287"
  ],
  "titles": [
-  "Մորգենթաու. «Գոյություն ունի հայ ժողովրդին ոչնչացնելու համակարգված ծրագիր». ԱՄՆ դեսպանի բացառիկ վկայությունը՝ 1915թ. Հայոց ցեղասպանության մասին",
   "Սերբիայում բացվել են արտահերթ նախագահական ընտրությունների ընտրատեղամասերը",
   "Նեպալի լեռներում ուղղաթիռի կործանման հետևանքով չորս մարդ է զոհվել",
   "Ռոբերտ Քոչարյանի և որդու կալանքի ժամկետը մեկ ամսով երկարացվեց",
@@ -3301,7 +3300,8 @@
   "Նիգերիայում ինքնաթիռ է կործանվել",
   "Մեծանուն ըմբիշ Լևոն Ջուլֆալակյանի մարմինը բերեցին Կոնդի Սուրբ Հովհաննես եկեղեցի",
   "Պերուի իշխանությունները Էլ Նինյոյի պատճառով էներգետիկայի ոլորտում արտակարգ դրություն են հայտարարել մինչև մայիսի վերջ",
-  "💣💥 ԱՊԼ-ի 16-րդ տուրի կենտրոնական խաղում «Արսենալը» հյուրընկալելու է «Մանչեսթեր Յունայթեդին», որը հաղթանակով է ավարտել «Էմիրեյթս» կատարած նախորդ այցը:"
+  "💣💥 ԱՊԼ-ի 16-րդ տուրի կենտրոնական խաղում «Արսենալը» հյուրընկալելու է «Մանչեսթեր Յունայթեդին», որը հաղթանակով է ավարտել «Էմիրեյթս» կատարած նախորդ այցը:",
+  "ՍԴ-ն քննության է ընդունել Արթուր Սարգսյանի և պատգամավորների կարգավիճակի վերաբերյալ դիմումը"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798548922.7518127,
+ "last_post": 1798549551.0517344,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
