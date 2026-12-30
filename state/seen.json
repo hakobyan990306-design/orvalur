@@ -1,20 +1,5 @@
 {
  "seen": [
-  "tg:factoram/76483",
-  "News.am:https://news.am/hy/news/1083769",
-  "Hetq:https://hetq.am/hy/article/186481",
-  "Factor.am:https://factor.am/?p=1094333",
-  "168.am:https://168.am/?p=2542538",
-  "1in.am:https://www.1in.am/?p=3794600",
-  "News.am:https://news.am/hy/news/1083785",
-  "News.am:https://news.am/hy/news/1083784",
-  "News.am:https://news.am/hy/news/1083782",
-  "News.am:https://news.am/hy/news/1083783",
-  "tg:shamshyan_com/59232",
-  "tg:twentyfournews/336865",
-  "Armsport.am:https://armsport.am/?p=617224",
-  "Aravot.am:https://www.aravot.am/?p=1602867",
-  "168.am:https://168.am/?p=2542586",
   "tg:shamshyan_com/59231",
   "tg:twentyfournews/336864",
   "168.am:https://168.am/?p=2542435",
@@ -2999,12 +2984,24 @@
   "News.am:https://news.am/hy/news/1084333",
   "News.am:https://news.am/hy/news/1084332",
   "News.am:https://news.am/hy/news/1084358",
-  "News.am:https://news.am/hy/news/1084334"
+  "News.am:https://news.am/hy/news/1084334",
+  "tg:shamshyan_com/59392",
+  "tg:twentyfournews/337378",
+  "News.am:https://news.am/hy/news/1084351",
+  "Aravot.am:https://www.aravot.am/?p=1603294",
+  "1in.am:https://www.1in.am/?p=3795729",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261230/kubaji-aperi-mvot-nkatvel-e-amerikjan-erku-razmakan-inqnatir-110931513.html",
+  "tg:shamshyan_com/59391",
+  "News.am:https://news.am/hy/news/1084365",
+  "Aravot.am:https://www.aravot.am/?p=1603292",
+  "168.am:https://168.am/?p=2544232",
+  "News.am:https://news.am/hy/news/1084364",
+  "News.am:https://news.am/hy/news/1084363",
+  "Hetq:https://hetq.am/hy/article/186581",
+  "Factor.am:https://factor.am/?p=1095053",
+  "168.am:https://168.am/?p=2544185"
  ],
  "titles": [
-  "ԶԼՄ-ներ․ Իսրայելի 136 նախկին պաշտոնյաներ զգուշացրել են քաղաքացիական պատերազմի սպառնալիքի մասին",
-  "Թրամփ․ ԱՄՆ-ն «Կուբան ազատագրելու հնարավորություն» ունի",
-  "Վանաձորում այսօր 3 ժամով գազ չի լինի",
   "Թրամփը հրաժարվել է ստորագրել Չինաստանի նկատմամբ արտահանման վերահսկողությունը խստացնող օրինագիծը",
   "Թրամփ․ Իրանը «շատ վտանգավոր ուղի է բռնում»",
   "Ռուսաստանի Սմոլենսկ քաղաքի ավիացիոն գործարանում խոշոր հրդեհ է բռնկվել։",
@@ -3301,7 +3298,10 @@
   "Լորուտ բնակավայրում տուն է այրվել",
   "🟨 Հնդկաստանի հյուսիսում առատ ձյան պատճառով մահացել է 27 մարդ։ Նրանցից 23-ը ձնահոսքի տակ են մնացել։",
   "Ի՞նչ գրաֆիկով է աշխատելու Երևանի հասարակական տրանսպորտը տոնական օրերին",
-  "Լավրով․ Ռուսաստանը, Ադրբեջանը և կասպյան մյուս երկրները դեմ են ԱՄՆ-ի գործողություններին"
+  "Լավրով․ Ռուսաստանը, Ադրբեջանը և կասպյան մյուս երկրները դեմ են ԱՄՆ-ի գործողություններին",
+  "Վիճաբանության ընթացքում որդին վնասել է ամուսիններին․ նա ձերբակալվել է",
+  "Փամբակ գետում անհետացած աղջկա մարմինը հայտնաբերած ջրասուզակն արժանացել է «Մեր ժամանակների հերոսը» մրցանակին",
+  "ԱՄՆ-ի հարվածներից հետո Ռուբիոն հեռախոսազրույց է ունեցել Ռաուլ Կաստրոյի թոռան հետ․ CNN"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798611813.6268482,
+ "last_post": 1798613105.4379153,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
