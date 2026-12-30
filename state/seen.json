@@ -1,21 +1,5 @@
 {
  "seen": [
-  "Hetq:https://hetq.am/hy/article/186588",
-  "168.am:https://168.am/?p=2542833",
-  "tg:twentyfournews/337002",
-  "News.am:https://news.am/hy/news/1083854",
-  "168.am:https://168.am/?p=2542831",
-  "tg:twentyfournews/337001",
-  "Armsport.am:https://armsport.am/?p=617330",
-  "News.am:https://news.am/hy/news/1083853",
-  "168.am:https://168.am/?p=2542828",
-  "News.am:https://news.am/hy/news/1083916",
-  "168.am:https://168.am/?p=2542823",
-  "News.am:https://news.am/hy/news/1083838",
-  "168.am:https://168.am/?p=2529189",
-  "News.am:https://news.am/hy/news/1083915",
-  "168.am:https://168.am/?p=2539172",
-  "168.am:https://168.am/?p=2542124",
   "168.am:https://168.am/?p=2541803",
   "Armsport.am:https://armsport.am/?p=617336",
   "Hetq:https://hetq.am/hy/article/186590",
@@ -2999,11 +2983,25 @@
   "tg:twentyfournews/337499",
   "168.am:https://168.am/?p=2544516",
   "Armsport.am:https://armsport.am/?p=617578",
-  "1in.am:https://www.1in.am/?p=3795939"
+  "1in.am:https://www.1in.am/?p=3795939",
+  "tg:shamshyan_com/59425",
+  "tg:twentyfournews/337503",
+  "Armsport.am:https://armsport.am/?p=617581",
+  "News.am:https://news.am/hy/news/1084521",
+  "Factor.am:https://factor.am/?p=1094881",
+  "Aravot.am:https://www.aravot.am/?p=1603453",
+  "168.am:https://168.am/?p=2543967",
+  "1in.am:https://www.1in.am/?p=3795942",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261230/gagik-khachatrjani-khapanman-mijvocy-mnac-anpvopvokh-na-evs-2-amis-kmna-qkhum-110961953.html",
+  "tg:shamshyan_com/59424",
+  "tg:twentyfournews/337502",
+  "News.am:https://news.am/hy/news/1084520",
+  "168.am:https://168.am/?p=2544518",
+  "News.am:https://news.am/hy/video/1084518",
+  "tg:RadarARM/84197",
+  "News.am:https://news.am/hy/news/1084507"
  ],
  "titles": [
-  "Պուտինը Ստուբի հետ զրույցում ռուսական հրթիռի՝ Ֆինլանդիայի օդային տարածքի խախտումը բացատրել է տեխնիկական անսարքությամբ",
-  "Ադրբեջանն ազատ է արձակել երեք տարվա ազատազրկման դատապարտված ՌԴ քաղաքացուն, որը ձերբակալվել էր 2025թ.՝ Բաքվի ու Մոսկվայի կոնֆլիկտի ֆոնին",
   "Շտապօգնության աշխատակիցները բողոքում են, իսկ ղեկավարությունը՝ Aghababyan’s Restaurant-ում Նոր տարի նշում․ Անուշ Պողոսյան",
   "Մեծագույնը․ Ռոնալդուն հատուկ մրցանակի է արժանացել",
   "Վճռաբեկ դատարանի նախկին նախագահին ու ընտանիքի անդամներին հրավիրել են ապօրինի ծագում ունեցող գույքի բռնագանձման գործերով վարչություն",
@@ -3301,7 +3299,9 @@
   "Աղբյուր․ Նեյմարը կարևոր որոշում է կայացրել",
   "Լեհաստանը թռիչքների սահմանափակումներ կսահմանի Բելառուսի և Ուկրաինայի հետ սահմանների մոտ",
   "Ռեա՞լ, թե՞՝Բարսելոնա․ Որ ակումբն է Լա լիգայում ամենաշատը տուժել VAR-ի սխալ որոշումներից",
-  "ՀՀ տարածքում կան փակ և դժվարանցանելի ավտոճանապարհներ"
+  "ՀՀ տարածքում կան փակ և դժվարանցանելի ավտոճանապարհներ",
+  "🟨 Դատարանը 2 ամսով երկարաձգել է Գագիկ Խաչատրյանի կալանքը։",
+  "Հվ. Կորեան 70 տարվա մեջ առաջին անգամ դադարեցնում է միջազգային որդեգրման պրակտիկան՝ երեխաների առևանգման սկանդալից հետո"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798648596.345358,
+ "last_post": 1798649407.5796232,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
