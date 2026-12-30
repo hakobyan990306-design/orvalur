@@ -1,17 +1,5 @@
 {
  "seen": [
-  "News.am:https://news.am/hy/news/1083850",
-  "Aravot.am:https://www.aravot.am/?p=1602911",
-  "168.am:https://168.am/?p=2542682",
-  "1in.am:https://www.1in.am/?p=3794519",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261227/10-tari-hanun-3-vajrkjani-vardanjan-eghbajrnery-pvokhum-en-krkesi-masin-patkeracumnery-110807499.html",
-  "tg:twentyfournews/336920",
-  "1in.am:https://www.1in.am/?p=3794650",
-  "News.am:https://news.am/hy/video/1083849",
-  "News.am:https://news.am/hy/news/1083848",
-  "News.am:https://news.am/hy/news/1083836",
-  "Factor.am:https://factor.am/?p=1094355",
-  "tg:RadarARM/84059",
   "tg:fastsportstv/27316",
   "Factor.am:https://factor.am/?p=1094363",
   "168.am:https://168.am/?p=2542689",
@@ -2999,11 +2987,21 @@
   "1in.am:https://www.1in.am/?p=3795865",
   "News.am:https://news.am/hy/news/1084341",
   "tg:twentyfournews/337444",
-  "tg:factoram/76533"
+  "tg:factoram/76533",
+  "tg:twentyfournews/337445",
+  "tg:mil_armenia/20067",
+  "News.am:https://news.am/hy/news/1084438",
+  "Aravot.am:https://www.aravot.am/?p=1603383",
+  "168.am:https://168.am/?p=2544421",
+  "1in.am:https://www.1in.am/?p=3795885",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261230/ukrainaji-razmakan-hetakhuzutjan-3-gvortsakal-datapartvel-e-lvokvomvotivneri-hrkizman-hamar-110944081.html",
+  "News.am:https://news.am/hy/news/1084437",
+  "168.am:https://168.am/?p=2544343",
+  "1in.am:https://www.1in.am/?p=3795797",
+  "News.am:https://news.am/hy/news/1084436",
+  "News.am:https://news.am/hy/news/1084340"
  ],
  "titles": [
-  "Հայաստանում մարզպետարանները չեն կրճատվի. ՏԿԵ նախարար",
-  "ՀՀ վարչապետը, ԿԳՄՍ նախարարը և ՀՖՖ փոխնախագահը մասնակցել են Իջևանի մարզադաշտի հիմնարկեքին",
   "Տիգրան Մկրտչյանը՝ Արգենտինայում ՀՀ արտակարգ և լիազոր դեսպան",
   "Տղաս մինչև վերջ կռվել ա, սնայպերի հարվածից ա զոհվել, կրտսեր սերժանտ էր, իր զինվորների հետ է եղել",
   "Անահիտ Հարությունյանը՝ Իսպանիայի Թագավորությունում ՀՀ արտակարգ և լիազոր դեսպան",
@@ -3301,7 +3299,9 @@
   "Ուկրաինացի ռազմագերիներով առաջին ինքնաթիռը վայրէջք է կատարել բելառուսական Գոմելում․ սպասվում է գերիների փոխանակում",
   "Արեգնազ Մանուկյան. Չէի պատկերացնի, որ ինձանից Անդրանիկ Թևանյանի դեմ կեղծ ցուցմունք կորզելու այդպիսի քստմնելի մեթոդ կընտրվի",
   "Ծավ գյուղի խմելու ջրի մոտակայքում ապօրինի հանքարդյունաբերական աշխատանքներ են իրականացվել",
-  "ԹՐԻՓՓ-ի երկաթգիծն ու ավտոմոբիլային ճանապարհը կնախագծի ֆրանսիական ընկերություն․ ՏԵՍԱՆՅՈՒԹ"
+  "ԹՐԻՓՓ-ի երկաթգիծն ու ավտոմոբիլային ճանապարհը կնախագծի ֆրանսիական ընկերություն․ ՏԵՍԱՆՅՈՒԹ",
+  "Երևանում ծափերով և արցունքներով վերջին հրաժեշտը լեգենդար մարզիկ Լևոն Ջուլֆալակյանին",
+  "Ճապոնիայում մահապատժի են ենթարկել հաշմանդամություն ունեցող անձանց հաստատությունում 19 մարդ սպանած տղամարդուն"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798626542.101607,
+ "last_post": 1798627465.2975,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
