@@ -1,16 +1,5 @@
 {
  "seen": [
-  "168.am:https://168.am/?p=2542856",
-  "tg:shamshyan_com/59283",
-  "tg:twentyfournews/337019",
-  "tg:shamshyan_com/59284",
-  "tg:RadarARM/84075",
-  "Factor.am:https://factor.am/?p=1094411",
-  "168.am:https://168.am/?p=2542859",
-  "1in.am:https://www.1in.am/?p=3794962",
-  "tg:twentyfournews/337024",
-  "Factor.am:https://factor.am/?p=1094396",
-  "Aravot.am:https://www.aravot.am/?p=1602954",
   "tg:twentyfournews/337023",
   "News.am:https://news.am/hy/news/1083942",
   "tg:twentyfournews/337022",
@@ -2999,10 +2988,20 @@
   "168.am:https://168.am/?p=2544536",
   "Armsport.am:https://armsport.am/?p=617584",
   "News.am:https://news.am/hy/news/1084525",
-  "1in.am:https://www.1in.am/?p=3795963"
+  "1in.am:https://www.1in.am/?p=3795963",
+  "tg:twentyfournews/337522",
+  "Armsport.am:https://armsport.am/?p=617592",
+  "News.am:https://news.am/hy/news/1084540",
+  "Factor.am:https://factor.am/?p=1095361",
+  "Aravot.am:https://www.aravot.am/?p=1603466",
+  "168.am:https://168.am/?p=2544425",
+  "1in.am:https://www.1in.am/?p=3795966",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261230/iranum-zinjalneri-4-khmbavvorum-e-chezvoqacvel-110963913.html",
+  "News.am:https://news.am/hy/news/1084527",
+  "tg:shamshyan_com/59431",
+  "Aravot.am:https://www.aravot.am/?p=1603467"
  ],
  "titles": [
-  "Կանադան, Բրազիլիան և Մեքսիկան պատրաստակամ են նպաստելու Կուբայի և ԱՄՆ-ի միջև երկխոսությանը",
   "Ինտերը թոփ տրանսֆեր է նախատեսում․ Մարոտան հանդիպել է ֆուտբոլիստի գործակալի հետ",
   "«Ժողովուրդ» . «Հրազդանի» ցեմենտի գործարանը Նարեկ Նալբանդյանի փոխարեն գնել է «ԱՄԻՕ» Բանկը",
   "Ռոնալդուն ասել է՝ որ ֆուտբոլիստին է երկրպագում իր որդին",
@@ -3301,7 +3300,8 @@
   "Հունաստանի վարչապետն արգելել է նախարարներին ցուցմունք տալ դատարանում. Predatorgate-ի սկանդալը",
   "27 տարեկանում հանկարծամահ է եղել աշխարհի չեմպիոն Քրիստինա Ստեփանյանը",
   "Ֆրանսիան Նորմանդիայում հատուկ ստորաբաժանում կստեղծի՝ ներգաղթյալներ տեղափոխող նավակները կանգնեցնելու համար",
-  "Ռուսաստանի հարվածների հետևանքով Ուկրաինայում 223 հանքափոր մնացել է ստորգետնյա հանքում"
+  "Ռուսաստանի հարվածների հետևանքով Ուկրաինայում 223 հանքափոր մնացել է ստորգետնյա հանքում",
+  "Մարիա Խրոպալովան, որը ՌԴ պահանջով ՀՀ-ում մոտ 3 ամիս գտնվում էր հանձնման նպատակով կալանքի տակ` ազատ է արձակվել. ՀՔԱՎ"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798655802.2675722,
+ "last_post": 1798656588.6209033,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
