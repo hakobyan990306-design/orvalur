@@ -1,17 +1,5 @@
 {
  "seen": [
-  "tg:RadarARM/84071",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/2027-tvakanin-hajkakan-aek-y-elektraenergiaji-artadrutjuny-kavelacni-600-mln-kvtzh-vov-110777900.html",
-  "1in.am:https://www.1in.am/?p=3794523",
-  "News.am:https://news.am/hy/news/1083923",
-  "News.am:https://news.am/hy/news/1083926",
-  "tg:twentyfournews/337012",
-  "tg:RadarARM/84073",
-  "168.am:https://168.am/?p=2542847",
-  "1in.am:https://www.1in.am/?p=3794951",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/6-mard-tuzhel-e-dvoni-rvostvovi-vra-ukrainaji-zangvatsajin-hardzakman-hetevanqvov-110847753.html",
-  "tg:twentyfournews/337011",
-  "168.am:https://168.am/?p=2542843",
   "1in.am:https://www.1in.am/?p=3794954",
   "tg:twentyfournews/337010",
   "168.am:https://168.am/?p=2542845",
@@ -2999,11 +2987,21 @@
   "Hetq:https://hetq.am/hy/article/186589",
   "Hetq:https://hetq.am/hy/article/186590",
   "Armsport.am:https://armsport.am/?p=617572",
-  "1in.am:https://www.1in.am/?p=3795984"
+  "1in.am:https://www.1in.am/?p=3795984",
+  "tg:twentyfournews/337509",
+  "tg:fastsportstv/27328",
+  "News.am:https://news.am/hy/video/1084529",
+  "Factor.am:https://factor.am/?p=1095350",
+  "168.am:https://168.am/?p=2529198",
+  "tg:twentyfournews/337508",
+  "News.am:https://news.am/hy/news/1084517",
+  "168.am:https://168.am/?p=2544538",
+  "1in.am:https://www.1in.am/?p=3795996",
+  "1in.am:https://www.1in.am/?p=3795951",
+  "Armsport.am:https://armsport.am/?p=617411",
+  "News.am:https://news.am/hy/news/1084524"
  ],
  "titles": [
-  "Աղբյուր․ Հայաստանի հավաքականը հնարավոր է ընկերական հանդիպում անցկացնի ԱԱ–ի մասնակից թիմի հետ",
-  "Հոսանքազրկումներ՝ դեկտեմբերի 29-ին",
   "Թուրքիան ավարտել է մինչև ՀՀ սահման երկաթուղու շինարարությունը, Հանրային հեռուստաընկերության եթերում հայտարարել է ՀՀ ԱԳՄԱ նախարար Արարատ Միրզոյանը։",
   "Կուբային ԱՄՆ-ի հասցրած հարվածները Զախարովան անձնական ողբերգություն է անվանել",
   "🟨 Ըստ ադրբեջանական ԶԼՄ-ների՝ Ադրբեջանում պահվող հայ գերիներ Գարիկ Մարտիրոսյանին և Մելիքսեթ Փաշայանին թույլատրել են տեսակցել ընտանիքի անդամների հետ։",
@@ -3301,7 +3299,9 @@
   "Հունվարի 1-ից ճանապարհային երթևեկության մի շարք խախտումների համար տուգանքները կավելանան",
   "Հոսանքազրկումներ՝ Երևանում և մարզերում",
   "Վինիսիուսը որոշում է կայացրել իր ապագայի վերաբերյալ",
-  "Տոկաևի 2026 թ․ գործունեության պաշտոնական ամփոփագրում հատուկ առանձնացվել է ԹՐԻՓՓ-ը"
+  "Տոկաևի 2026 թ․ գործունեության պաշտոնական ամփոփագրում հատուկ առանձնացվել է ԹՐԻՓՓ-ը",
+  "Հալանդի ապագայի հարցում Մադրիդում հետաքրքիր կարծիք է ձևավորվել",
+  "Թրամփը ստորագրել է պատերազմների, ահաբեկչական գործողությունների և մարդկանց մահվան վրա խաղադրույքներն արգելող օրենքը"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,13 +3319,8 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {
-  "News.am:https://news.am/hy/news/1084524": {
-   "score": 5,
-   "since": 1798651074.5793908
-  }
- },
- "last_post": 1798651728.7338424,
+ "pending": {},
+ "last_post": 1798652141.8882964,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
@@ -3333,5 +3328,5 @@
  "top_used": {
   "2026-12-30": 15
  },
- "last_sport": 1798651514.4701424
+ "last_sport": 1798652008.5635638
 }
