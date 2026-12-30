@@ -1,20 +1,5 @@
 {
  "seen": [
-  "168.am:https://168.am/?p=2542271",
-  "1in.am:https://www.1in.am/?p=3794485",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261226/voch-voqi-votery-chenq-ynknum-bajc-10-tari-eatm-shukajin-pvokharinvogh-chi-lini-nakhkin-pashtvonja-110815890.html",
-  "168.am:https://168.am/?p=2542555",
-  "News.am:https://news.am/hy/news/1083765",
-  "News.am:https://news.am/hy/news/1083767",
-  "Hetq:https://hetq.am/hy/article/186581",
-  "tg:shamshyan_com/59229",
-  "1in.am:https://www.1in.am/?p=3794597",
-  "tg:shamshyan_com/59230",
-  "tg:factoram/76482",
-  "1in.am:https://www.1in.am/?p=3794503",
-  "tg:twentyfournews/336861",
-  "tg:twentyfournews/336862",
-  "tg:RadarARM/84047",
   "tg:factoram/76483",
   "News.am:https://news.am/hy/news/1083769",
   "Hetq:https://hetq.am/hy/article/186481",
@@ -2999,10 +2984,24 @@
   "News.am:https://news.am/hy/news/1084352",
   "tg:twentyfournews/337376",
   "tg:RadarARM/84170",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261230/inch-grafikvov-e-ashkhatelu-erevani-hasarakakan-transpvorty-tvonakan-orerin-110930601.html"
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261230/inch-grafikvov-e-ashkhatelu-erevani-hasarakakan-transpvorty-tvonakan-orerin-110930601.html",
+  "tg:twentyfournews/337377",
+  "Factor.am:https://factor.am/?p=1095066",
+  "168.am:https://168.am/?p=2544228",
+  "1in.am:https://www.1in.am/?p=3795683",
+  "News.am:https://news.am/hy/news/1084360",
+  "168.am:https://168.am/?p=2544225",
+  "1in.am:https://www.1in.am/?p=3795723",
+  "News.am:https://news.am/hy/news/1084345",
+  "News.am:https://news.am/hy/news/1084344",
+  "News.am:https://news.am/hy/news/1084362",
+  "News.am:https://news.am/hy/news/1084361",
+  "News.am:https://news.am/hy/news/1084333",
+  "News.am:https://news.am/hy/news/1084332",
+  "News.am:https://news.am/hy/news/1084358",
+  "News.am:https://news.am/hy/news/1084334"
  ],
  "titles": [
-  "Ուսանողական շարժման թեկնածու Սաիչիչը Սերբիայի նախագահական ընտրություններում առաջատար է՝ ձայների 86,6%-ով",
   "ԶԼՄ-ներ․ Իսրայելի 136 նախկին պաշտոնյաներ զգուշացրել են քաղաքացիական պատերազմի սպառնալիքի մասին",
   "Թրամփ․ ԱՄՆ-ն «Կուբան ազատագրելու հնարավորություն» ունի",
   "Վանաձորում այսօր 3 ժամով գազ չի լինի",
@@ -3301,7 +3300,8 @@
   "🟨 Հյուսիսային Կորեան 2026թ. թվային ակտիվների ոլորտում աշխատող արտասահմանյան ընկերություններից կրիպտոարժույթների գողության միջոցով հափշտակել է ռեկորդային 7 մլրդ դոլար։",
   "Լորուտ բնակավայրում տուն է այրվել",
   "🟨 Հնդկաստանի հյուսիսում առատ ձյան պատճառով մահացել է 27 մարդ։ Նրանցից 23-ը ձնահոսքի տակ են մնացել։",
-  "Ի՞նչ գրաֆիկով է աշխատելու Երևանի հասարակական տրանսպորտը տոնական օրերին"
+  "Ի՞նչ գրաֆիկով է աշխատելու Երևանի հասարակական տրանսպորտը տոնական օրերին",
+  "Լավրով․ Ռուսաստանը, Ադրբեջանը և կասպյան մյուս երկրները դեմ են ԱՄՆ-ի գործողություններին"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798611291.3304589,
+ "last_post": 1798611813.6268482,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
