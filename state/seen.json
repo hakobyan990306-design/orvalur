@@ -1,18 +1,5 @@
 {
  "seen": [
-  "tg:shamshyan_com/59231",
-  "tg:twentyfournews/336864",
-  "168.am:https://168.am/?p=2542435",
-  "tg:twentyfournews/336863",
-  "News.am:https://news.am/hy/news/1083771",
-  "1in.am:https://www.1in.am/?p=3794478",
-  "1in.am:https://www.1in.am/?p=3794693",
-  "News.am:https://news.am/hy/news/1083787",
-  "tg:shamshyan_com/59233",
-  "tg:twentyfournews/336867",
-  "tg:mil_armenia/20011",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261226/sahmanadrutjan-pvopvokhutjan-karmir-gitsy-nakhabann-u-arajin-glukhn-ensrbuhi-galjan-110833997.html",
-  "tg:twentyfournews/336866",
   "News.am:https://news.am/hy/video/1083788",
   "Armsport.am:https://armsport.am/?p=617218",
   "Hetq:https://hetq.am/hy/article/186517",
@@ -2999,10 +2986,22 @@
   "News.am:https://news.am/hy/news/1084363",
   "Hetq:https://hetq.am/hy/article/186581",
   "Factor.am:https://factor.am/?p=1095053",
-  "168.am:https://168.am/?p=2544185"
+  "168.am:https://168.am/?p=2544185",
+  "News.am:https://news.am/hy/news/1084366",
+  "Hetq:https://hetq.am/hy/article/186620",
+  "Factor.am:https://factor.am/?p=1095060",
+  "Aravot.am:https://www.aravot.am/?p=1603296",
+  "Aravot.am:https://www.aravot.am/?p=1603297",
+  "168.am:https://168.am/?p=2544208",
+  "1in.am:https://www.1in.am/?p=3795738",
+  "tg:twentyfournews/337380",
+  "tg:twentyfournews/337379",
+  "tg:twentyfournews/337382",
+  "tg:twentyfournews/337381",
+  "1in.am:https://www.1in.am/?p=3795732",
+  "168.am:https://168.am/?p=2544250"
  ],
  "titles": [
-  "Թրամփը հրաժարվել է ստորագրել Չինաստանի նկատմամբ արտահանման վերահսկողությունը խստացնող օրինագիծը",
   "Թրամփ․ Իրանը «շատ վտանգավոր ուղի է բռնում»",
   "Ռուսաստանի Սմոլենսկ քաղաքի ավիացիոն գործարանում խոշոր հրդեհ է բռնկվել։",
   "Վանաձորում կդադարեցվի գազամատակարարումը",
@@ -3301,7 +3300,8 @@
   "Լավրով․ Ռուսաստանը, Ադրբեջանը և կասպյան մյուս երկրները դեմ են ԱՄՆ-ի գործողություններին",
   "Վիճաբանության ընթացքում որդին վնասել է ամուսիններին․ նա ձերբակալվել է",
   "Փամբակ գետում անհետացած աղջկա մարմինը հայտնաբերած ջրասուզակն արժանացել է «Մեր ժամանակների հերոսը» մրցանակին",
-  "ԱՄՆ-ի հարվածներից հետո Ռուբիոն հեռախոսազրույց է ունեցել Ռաուլ Կաստրոյի թոռան հետ․ CNN"
+  "ԱՄՆ-ի հարվածներից հետո Ռուբիոն հեռախոսազրույց է ունեցել Ռաուլ Կաստրոյի թոռան հետ․ CNN",
+  "‼️‼️‼️Էրեբունու զինկոմին ձերբակալել են 300 դոլար կաշառք ստանալու ժամանակ. նա զորակոչիկի պետք է «ազատեր»"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,13 +3320,13 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798613105.4379153,
+ "last_post": 1798613637.1764438,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
  },
  "top_used": {
-  "2026-12-30": 5
+  "2026-12-30": 6
  },
  "last_sport": 1798608155.9907475
 }
