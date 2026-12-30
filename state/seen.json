@@ -1,20 +1,5 @@
 {
  "seen": [
-  "tg:shamshyan_com/59241",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261227/mirzvojany-havanakan-e-hamarum-adrbejanic-hh-i-hamar-gaz-gnely-110837244.html",
-  "Armsport.am:https://armsport.am/?p=617257",
-  "News.am:https://news.am/hy/news/1083818",
-  "News.am:https://news.am/hy/news/1083817",
-  "tg:twentyfournews/336898",
-  "tg:RadarARM/84056",
-  "News.am:https://news.am/hy/news/1083820",
-  "168.am:https://168.am/?p=2542642",
-  "1in.am:https://www.1in.am/?p=3794769",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261227/rd-n-aknkalum-e-eatm-shrjanaknerum-hajastani-het-karucvoghakan-hamagvortsakcutjun-agn-110838016.html",
-  "tg:twentyfournews/336897",
-  "Factor.am:https://factor.am/?p=1094339",
-  "1in.am:https://www.1in.am/?p=3794783",
-  "Factor.am:https://factor.am/?p=1094341",
   "Armsport.am:https://armsport.am/?p=617253",
   "tg:twentyfournews/336900",
   "tg:RadarARM/84057",
@@ -2999,11 +2984,24 @@
   "News.am:https://news.am/hy/news/1084407",
   "1in.am:https://www.1in.am/?p=3795782",
   "1in.am:https://www.1in.am/?p=3795756",
-  "tg:RadarARM/84181"
+  "tg:RadarARM/84181",
+  "tg:twentyfournews/337422",
+  "tg:factoram/76532",
+  "Hetq:https://hetq.am/hy/article/186624",
+  "1in.am:https://www.1in.am/?p=3795631",
+  "tg:fastsport_am/2347",
+  "tg:twentyfournews/337421",
+  "Aravot.am:https://www.aravot.am/?p=1603329",
+  "168.am:https://168.am/?p=2544359",
+  "tg:twentyfournews/337420",
+  "168.am:https://168.am/?p=2544315",
+  "tg:fastsport_am/2345",
+  "News.am:https://news.am/hy/video/1084411",
+  "News.am:https://news.am/hy/news/1084413",
+  "Aravot.am:https://www.aravot.am/?p=1603332",
+  "168.am:https://168.am/?p=2544362"
  ],
  "titles": [
-  "ՊԱՐԶԱԲԱՆՈՒՄ․ Բադալյանների լիտվական FastEX Europe ընկերությունը ֆինանսական ծանր վիճակում փոխել է տնօրենին",
-  "🟨 TRIPP ընկերությունն արդեն հիմնվել է, ՀՀ-ն այնտեղ 26% մասնակցություն ունի, ինչը բավական մեծ թիվ է նման նախագծի համար։",
   "Իրանի նախագահն այցելել է պատերազմում զոհված հայազգի Ռոբերտ Լազարի ընտանիքին",
   "Հունվար-նոյեմբերին տնտեսական ակտիվության ցուցանիշը 5,9 տոկոս է կազմել. վիճակագրական կոմիտե",
   "ՌԴ-ին ասել ենք` մեր առաջնահերթությունը երկաթուղու հարցով Երասխն ու Ախուրիկն են. Խուդաթյան. ՏԵՍԱՆՅՈՒԹ",
@@ -3301,7 +3299,9 @@
   "ՄԱԿ-ի Անվտանգության խորհրդի նիստը ցույց է տվել ԱՄՆ-ի ագրեսիայի դատապարտումը․ Կուբայի ԱԳՆ",
   "Խոշոր ավտովթար՝ Գեղարքունիքի մարզում. բախվել են «Jeep»-ը և «Lexus»-ը. վերջինը կողաշրջվել է. վիրավորներին առաջինն օգնության են հասել քաղաքացիները և հանրապետական շտապօգնության Մարտունու կայանի բժիշկները",
   "Հութիները հայտարարել են Սաուդյան Արաբիայի էներգետիկ օբյեկտներին և Աբհայի օդանավակայանին հարվածներ հասցնելու մասին",
-  "🟨 Ադրբեջանի հետ քննարկել ենք այդ հարցը, որ օրենքով սահմանված տեսակցության հնարավորություններ կան, և քննարկման արդյունքում առաջին այցելությունը եղել է։"
+  "🟨 Ադրբեջանի հետ քննարկել ենք այդ հարցը, որ օրենքով սահմանված տեսակցության հնարավորություններ կան, և քննարկման արդյունքում առաջին այցելությունը եղել է։",
+  "Ադրբեջանի ցամաքային սահմանները կշարունակեն փակ լինել ևս վեց ամիս",
+  "Եթե ուզում ենք պետություն ունենալ, պետք է հրաժարվենք Անկախության հռչակագրից. Փաշինյան"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,14 +3319,51 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {},
- "last_post": 1798621306.0710654,
+ "pending": {
+  "tg:fastsport_am/2348": {
+   "score": 5,
+   "since": 1798621835.0032218
+  },
+  "News.am:https://news.am/hy/news/1084343": {
+   "score": 5,
+   "since": 1798621835.0032218
+  },
+  "Factor.am:https://factor.am/?p=1095104": {
+   "score": 5,
+   "since": 1798621835.0032218
+  },
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261230/pashinjany-pndum-e-artagaghty-dadarel-e-nergaght-e-sksvel-110937568.html": {
+   "score": 5,
+   "since": 1798621835.0032218
+  },
+  "News.am:https://news.am/hy/news/1084414": {
+   "score": 5,
+   "since": 1798621835.0032218
+  },
+  "Factor.am:https://factor.am/?p=1095132": {
+   "score": 5,
+   "since": 1798621835.0032218
+  },
+  "tg:fastsport_am/2346": {
+   "score": 5,
+   "since": 1798621835.0032218
+  },
+  "News.am:https://news.am/hy/news/1084410": {
+   "score": 6,
+   "since": 1798621835.0032218
+  },
+  "tg:twentyfournews/337419": {
+   "score": 6,
+   "since": 1798621835.0032218
+  }
+ },
+ "last_post": 1798622038.4151495,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
  },
  "top_used": {
-  "2026-12-30": 12
+  "2026-12-30": 14
  },
  "last_sport": 1798619111.7325578
 }
