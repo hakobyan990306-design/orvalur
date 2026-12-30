@@ -1,20 +1,5 @@
 {
  "seen": [
-  "1in.am:https://www.1in.am/?p=3794959",
-  "News.am:https://news.am/hy/news/1083932",
-  "168.am:https://168.am/?p=2542851",
-  "News.am:https://news.am/hy/news/1083922",
-  "News.am:https://news.am/hy/news/1083924",
-  "tg:shamshyan_com/59281",
-  "News.am:https://news.am/hy/video/1083933",
-  "Hetq:https://hetq.am/hy/article/186529",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/bzhishky-nshel-e-amanvorja-tramadrutjan-bacakajutjan-pattsharn-u-khvorhurd-tvel-inch-anel-110848515.html",
-  "tg:shamshyan_com/59280",
-  "tg:twentyfournews/337014",
-  "1in.am:https://www.1in.am/?p=3794971",
-  "tg:twentyfournews/337015",
-  "Factor.am:https://factor.am/?p=1094391",
-  "168.am:https://168.am/?p=2542872",
   "1in.am:https://www.1in.am/?p=3794965",
   "168.am:https://168.am/?p=2542865",
   "tg:shamshyan_com/59282",
@@ -2999,10 +2984,24 @@
   "Aravot.am:https://www.aravot.am/?p=1603462",
   "tg:shamshyan_com/59429",
   "168.am:https://168.am/?p=2544039",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261230/lgvovum-ukrainaji-zinuzhi-harvatsic-mahacatsneri-tivy-hasel-e-15-i-110963277.html"
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261230/lgvovum-ukrainaji-zinuzhi-harvatsic-mahacatsneri-tivy-hasel-e-15-i-110963277.html",
+  "tg:shamshyan_com/59430",
+  "tg:twentyfournews/337514",
+  "News.am:https://news.am/hy/news/1084522",
+  "Hetq:https://hetq.am/hy/article/186639",
+  "Factor.am:https://factor.am/?p=1095354",
+  "Aravot.am:https://www.aravot.am/?p=1603460",
+  "168.am:https://168.am/?p=2544543",
+  "1in.am:https://www.1in.am/?p=3795987",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261230/rvobert-qvocharjani-zarkerakajin-tshnshumy-ktruk-bardzracel-e-hajastan-dashinqn-ahazangum-e-110963606.html",
+  "tg:twentyfournews/337513",
+  "Factor.am:https://factor.am/?p=1095352",
+  "168.am:https://168.am/?p=2544542",
+  "1in.am:https://www.1in.am/?p=3795954",
+  "1in.am:https://www.1in.am/?p=3796005",
+  "News.am:https://news.am/hy/news/1084519"
  ],
  "titles": [
-  "ԱՄՆ-ի զինված ուժերը Հորմուզի նեղուցում իրանական հեռակառավարվող նավակ են ոչնչացրել",
   "🎥 Շարա Բուլետն ու Գիգա Չիկաձեն ձեռնամարտի են բռնվել Երևանում կայացած մամուլի ասուլիսի ժամանակ",
   "Արմավիրի, Շիրակի, Կոտայքի, Վայոց ձորի, Գեղարքունիքի մարզերում ձյուն է․ կան փակ և դժվարանցանելի ավտոճանապարհներ",
   "Մեսսիին պատկանող ակումբը կարող է պայմանագիր կնքել Ռեալի նախկին ֆուտբոլիստի հետ",
@@ -3301,7 +3300,8 @@
   "«Այս պահին ՀՀ երկրորդ նախագահ Ռոբերտ Քոչարյանի զարկերակային ճնշումը 215/126 է»",
   "Արտակարգ դեպք՝ Երևանում հայտնի դեսպանատներից մեկում. քաղաքացուն հրելով ու հարվածներ հասցնելով դեսպանատնից դուրս են հանել",
   "Որտեղի՞ց գումարը բավականացնի․ իրենցը միլիոններ են բարձրացնում, մերը՝ 10.000 դրամ. քաղաքացիները դժգոհ են թանկացումներից",
-  "Լգովում Ուկրաինայի զինուժի հարվածից մահացածների թիվը հասել է 15-ի"
+  "Լգովում Ուկրաինայի զինուժի հարվածից մահացածների թիվը հասել է 15-ի",
+  "Հունաստանի վարչապետն արգելել է նախարարներին ցուցմունք տալ դատարանում. Predatorgate-ի սկանդալը"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,17 +3319,8 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {
-  "News.am:https://news.am/hy/news/1084519": {
-   "score": 5,
-   "since": 1798652897.3063412
-  },
-  "Hetq:https://hetq.am/hy/article/186639": {
-   "score": 5,
-   "since": 1798652897.3063412
-  }
- },
- "last_post": 1798653456.2806768,
+ "pending": {},
+ "last_post": 1798653815.2494235,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
