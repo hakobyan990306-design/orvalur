@@ -1,22 +1,5 @@
 {
  "seen": [
-  "tg:twentyfournews/336998",
-  "News.am:https://news.am/hy/news/1083897",
-  "tg:twentyfournews/337000",
-  "News.am:https://news.am/hy/news/1083899",
-  "168.am:https://168.am/?p=2542809",
-  "1in.am:https://www.1in.am/?p=3794923",
-  "News.am:https://news.am/hy/news/1083901",
-  "News.am:https://news.am/hy/news/1083908",
-  "News.am:https://news.am/hy/news/1083906",
-  "News.am:https://news.am/hy/news/1083913",
-  "News.am:https://news.am/hy/news/1083905",
-  "News.am:https://news.am/hy/news/1083904",
-  "News.am:https://news.am/hy/news/1083902",
-  "News.am:https://news.am/hy/news/1083912",
-  "News.am:https://news.am/hy/news/1083910",
-  "News.am:https://news.am/hy/news/1083900",
-  "168.am:https://168.am/?p=2542417",
   "168.am:https://168.am/?p=2542821",
   "168.am:https://168.am/?p=2542817",
   "168.am:https://168.am/?p=2542815",
@@ -2999,11 +2982,26 @@
   "1in.am:https://www.1in.am/?p=3795920",
   "tg:twentyfournews/337493",
   "tg:twentyfournews/337492",
-  "tg:shamshyan_com/59422"
+  "tg:shamshyan_com/59422",
+  "tg:twentyfournews/337498",
+  "Hetq:https://hetq.am/hy/article/186637",
+  "Factor.am:https://factor.am/?p=1095264",
+  "Aravot.am:https://www.aravot.am/?p=1603448",
+  "168.am:https://168.am/?p=2544513",
+  "1in.am:https://www.1in.am/?p=3795936",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261230/hajastanum-gvortsazurk-eritasardnern-aveli-shat-en-sksel-hetaqrqrvel-krtutjamb-110960938.html",
+  "tg:twentyfournews/337497",
+  "News.am:https://news.am/hy/news/1084515",
+  "168.am:https://168.am/?p=2544520",
+  "1in.am:https://www.1in.am/?p=3795929",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261230/putinn-u-trampy-pajmanavvorvel-en-ukrainaji-harcvov-banakcutjunneri-nvor-puli-masin-110960629.html",
+  "168.am:https://168.am/?p=2544510",
+  "1in.am:https://www.1in.am/?p=3795933",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261230/svovvoreq-voch-miajn-karekcel-ajlev-urakhanal-ruben-vardanjany-baqvi-bantic-ugherdz-e-hghel--110960158.html",
+  "Armsport.am:https://armsport.am/?p=617566",
+  "News.am:https://news.am/hy/news/1084502"
  ],
  "titles": [
-  "Արտակարգ դեպք՝ Երևանում․ կառուցապատողի փնթի աշխատանքի հետևանքով բեռնատարը կողաշրջված հայտնվել է շենքի «կատլավանում»․ հարակից տների բնակիչները փլուզման վտանգի պատճառով ստիպված լքել են տները, կառուցապատ",
-  "Թրամփը կրկին սպառնացել է հարվածել Իրանի Փիքաքս լեռան ստորգետնյա օբյեկտին",
   "«Հըզբոլլահը» հաստատել է Բեյրութի մերձակայքում Իսրայելի հարվածից շտաբի պետ Մուհամմեդ Ալի Շարաֆի զոհվելը",
   "Վերին Լարսով երթևեկությունը փակվել է բեռնատարների համար",
   "Պուտինը Ստուբի հետ զրույցում ռուսական հրթիռի՝ Ֆինլանդիայի օդային տարածքի խախտումը բացատրել է տեխնիկական անսարքությամբ",
@@ -3301,7 +3299,9 @@
   "Գալուզինի անհետացած 754 միլիոն դոլարը",
   "Պոգբան կոչով դիմել է ՄՅՈւ-ի լեգենդներին, Էվրան կոշտ հակադարձել է",
   "2026-ի ՀՀ զինված ուժերը․ զորահանդես, վիզուալ կերպափոխում, մահվան դեպքերի աճ, գեներալների պաշտոնանկություններ․ 2027-ին ո՞ւմ դեմ կուղղվի Փաշինյանի վերջնագիրը",
-  "Գերմանիայի ՊՆ ղեկավարը գաղտնի ռազմական պլանը ծածուկ դուրս է բերել՝ նախքան AfD կուսակցության իշխանության գալը. Der Spiegel"
+  "Գերմանիայի ՊՆ ղեկավարը գաղտնի ռազմական պլանը ծածուկ դուրս է բերել՝ նախքան AfD կուսակցության իշխանության գալը. Der Spiegel",
+  "Աղբյուր․ Նեյմարը կարևոր որոշում է կայացրել",
+  "Լեհաստանը թռիչքների սահմանափակումներ կսահմանի Բելառուսի և Ուկրաինայի հետ սահմանների մոտ"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798646153.0436685,
+ "last_post": 1798647565.3073363,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
@@ -3328,5 +3328,5 @@
  "top_used": {
   "2026-12-30": 15
  },
- "last_sport": 1798645791.069937
+ "last_sport": 1798647440.990223
 }
