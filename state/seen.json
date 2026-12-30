@@ -1,19 +1,5 @@
 {
  "seen": [
-  "tg:twentyfournews/336958",
-  "1in.am:https://www.1in.am/?p=3794824",
-  "tg:twentyfournews/336957",
-  "1in.am:https://www.1in.am/?p=3794668",
-  "168.am:https://168.am/?p=2542750",
-  "News.am:https://news.am/hy/news/1083871",
-  "168.am:https://168.am/?p=2542752",
-  "tg:twentyfournews/336963",
-  "Aravot.am:https://www.aravot.am/?p=1602929",
-  "168.am:https://168.am/?p=2542754",
-  "1in.am:https://www.1in.am/?p=3794585",
-  "tg:twentyfournews/336962",
-  "Armsport.am:https://armsport.am/?p=617303",
-  "Factor.am:https://factor.am/?p=1094378",
   "News.am:https://news.am/hy/news/1083873",
   "tg:twentyfournews/336967",
   "News.am:https://news.am/hy/news/1083874",
@@ -2999,12 +2985,23 @@
   "News.am:https://news.am/hy/news/1084465",
   "1in.am:https://www.1in.am/?p=3795770",
   "tg:shamshyan_com/59416",
-  "Factor.am:https://factor.am/?p=1095279"
+  "Factor.am:https://factor.am/?p=1095279",
+  "tg:twentyfournews/337468",
+  "Aravot.am:https://www.aravot.am/?p=1603426",
+  "1in.am:https://www.1in.am/?p=3795901",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261230/irani-ats-neri-pasharnery-hazaravvor-miavvornervov-aveli-en-amn-i-amarajin-gnahatakanic-zlm-110953677.html",
+  "tg:twentyfournews/337467",
+  "Factor.am:https://factor.am/?p=1095284",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261230/hreshtakneri-dzvorum-krakvoc-e-hnchel-14-amja-tghan-hivandanvoc-e-teghapvokhvel-110953556.html",
+  "News.am:https://news.am/hy/video/1084474",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261230/irani-atsneri-pasharnery-hazaravvornervov-gerazancum-en-amn-i-amarajin-gnahatakannery-zlm-110953376.html",
+  "Armsport.am:https://armsport.am/?p=617552",
+  "Factor.am:https://factor.am/?p=1095292",
+  "News.am:https://news.am/hy/news/1084473",
+  "News.am:https://news.am/hy/news/1084468",
+  "168.am:https://168.am/?p=2544365"
  ],
  "titles": [
-  "49 տարի, հնարավոր է՝ 99. Ի՞նչ կստանա Հայաստանը դրա դիմաց",
-  "Ժամը 16։35-ի դրությամբ առատ ձյան, բքի և ցածր տեսանելիության պատճառով որոշ ճանապարհներ փակ են և դժվարանցանելի",
-  "MD. Վինիսիուսը Բարսելոնային խնդրել է իրեն գնել․ ի՞նչ են գրում Իսպանիայում",
   "🟨 Ստամբուլում քանդման աշխատանքների ժամանակ շենքը փլուզվել է ճանապարհի վրա․ զոհերի կամ տուժածների վերաբերյալ դեռևս տեղեկություններ չկան։",
   "Ալիկ Ալեքսանյանն ազատ է արձակվել տնային կալանքից",
   "Ծեծկռտուք` ՍԱՏՄ ղեկավարի և տեղակալի մասնակցությամբ. մանրամասներ դեպքից",
@@ -3301,7 +3298,10 @@
   "ԱՄՆ-ն ներողություն չի խնդրի իր քաղաքացիներին պաշտպանելու նպատակով ուժ կիրառելու համար. Թրամփ",
   "ՊԱՐԶԱԲԱՆՈՒՄ․ Բադալյանների օֆշորային ցանցը՝ ուկրաինական քննության կենտրոնում",
   "Երևանում շուրջ 2 շաբաթ է «Աստղիկ» ԲԿ-ի հարևանությամբ խմելու ջրի խողովակը վնասվել ու ջուրը հոսում է. բնակիչների ահազանգերին միայն արձագանքել է Մալաթիա-Սեբաստիա վարչական շրջանի ղեկավարը, իսկ «Վեոլիա ջու",
-  "Բելառուսի, Ռուսաստանի և Ուկրաինայի ներկայացուցիչները բանակցություններ են անցկացնում"
+  "Բելառուսի, Ռուսաստանի և Ուկրաինայի ներկայացուցիչները բանակցություններ են անցկացնում",
+  "Յամա՞լ, թե՞ Մբապե․ Տրեզեգեն ընտրություն է կատարել",
+  "Ռուսաստանն ու Ուկրաինան սկսել են ռազմագերիների փոխանակումը «700-ը՝ 700-ի դիմաց» սկզբունքով",
+  "Կոլումբիայի նախագահն աջակցել է Կուբայի դեմ ԱՄՆ-ի գործողություններին"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798636838.7841425,
+ "last_post": 1798637707.812402,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
@@ -3328,5 +3328,5 @@
  "top_used": {
   "2026-12-30": 15
  },
- "last_sport": 1798624044.4732378
+ "last_sport": 1798637368.3910813
 }
