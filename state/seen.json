@@ -1,17 +1,5 @@
 {
  "seen": [
-  "News.am:https://news.am/hy/news/1083758",
-  "1in.am:https://www.1in.am/?p=3794677",
-  "tg:shamshyan_com/59225",
-  "tg:twentyfournews/336854",
-  "News.am:https://news.am/hy/news/1083759",
-  "Hetq:https://hetq.am/hy/article/186515",
-  "Factor.am:https://factor.am/?p=1094328",
-  "168.am:https://168.am/?p=2542535",
-  "1in.am:https://www.1in.am/?p=3794421",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261226/aph--iran-dzevachapi-steghtsman-gaghapary-qnnarkman-pulum-e-rd-pvokhartgvortsnakharar-110832516.html",
-  "tg:shamshyan_com/59224",
-  "tg:twentyfournews/336853",
   "168.am:https://168.am/?p=2542543",
   "Armsport.am:https://armsport.am/?p=617208",
   "tg:shamshyan_com/59226",
@@ -2999,11 +2987,21 @@
   "Armsport.am:https://armsport.am/?p=617361",
   "1in.am:https://www.1in.am/?p=3795710",
   "tg:twentyfournews/337368",
-  "tg:twentyfournews/337365"
+  "tg:twentyfournews/337365",
+  "tg:shamshyan_com/59387",
+  "tg:twentyfournews/337373",
+  "Hetq:https://hetq.am/hy/article/186578",
+  "168.am:https://168.am/?p=2544183",
+  "1in.am:https://www.1in.am/?p=3795644",
+  "tg:twentyfournews/337372",
+  "168.am:https://168.am/?p=2544178",
+  "1in.am:https://www.1in.am/?p=3795716",
+  "1in.am:https://www.1in.am/?p=3795713",
+  "tg:twentyfournews/337370",
+  "tg:twentyfournews/337371",
+  "1in.am:https://www.1in.am/?p=3795686"
  ],
  "titles": [
-  "Հոսանքազրկումներ՝ Երևանում և մարզերում",
-  "Հունվարի 1-ից ճանապարհային երթևեկության մի շարք խախտումների համար տուգանքները կավելանան",
   "Վենսն ու Բեսենթը Իրանից պահանջել են մի քանի օրվա ընթացքում ուղիղ բանակցություններ սկսել ԱՄՆ-ի հետ",
   "Շրջադարձ Կատալոնիայում․ ինչո՞ւ է Ֆլիկը կասեցրել 30 միլիոն եվրո գնահատվող պաշտպանի հեռանալը",
   "«Ես կզբաղվեմ»․ Նիկոլ Փաշինյանը՝ «Ռենշին»-ին 14 մլն դոլարով չտուգանելու մասին",
@@ -3301,7 +3299,9 @@
   "Ես չէի ուզում հեռանալ Ինտերից, բայց… Դումֆրիսն անկեղծացել է",
   "Սպասվում է ձյուն, առանձին մարզերում՝ բուք",
   "Թրամփը հայտնել է, որ ԱՄՆ-ն ամեն օր բանակցում է Կուբայի իշխանությունների հետ",
-  "ԱՄՆ-ում օդանավակայանում բախվել են երկու F-16 կործանիչներ:"
+  "ԱՄՆ-ում օդանավակայանում բախվել են երկու F-16 կործանիչներ:",
+  "Թուրքիան ավելացնում է թռիչքները դեպի Հայաստան․ Turkish Airlines-ը Երևան կգա օրական 4 անգամ․ «Ժողովուրդ»",
+  "Լավրովը՝ Բաքու, Միրզոյանը՝ Մոսկվա"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,13 +3319,8 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {
-  "1in.am:https://www.1in.am/?p=3795686": {
-   "score": 5,
-   "since": 1798607236.2558453
-  }
- },
- "last_post": 1798608675.449676,
+ "pending": {},
+ "last_post": 1798609222.1295578,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
