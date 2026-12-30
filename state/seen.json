@@ -1,19 +1,5 @@
 {
  "seen": [
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/erevanum-ev-vorvosh-shrjannerum-dzjun-kga-eghanaki-tesutjun-110844014.html",
-  "tg:twentyfournews/337008",
-  "tg:RadarARM/84070",
-  "News.am:https://news.am/hy/news/1083921",
-  "Hetq:https://hetq.am/hy/article/186528",
-  "tg:twentyfournews/337007",
-  "News.am:https://news.am/hy/news/1083920",
-  "News.am:https://news.am/hy/news/1083919",
-  "News.am:https://news.am/hy/news/1083917",
-  "News.am:https://news.am/hy/news/1083914",
-  "News.am:https://news.am/hy/news/1083911",
-  "tg:twentyfournews/337009",
-  "tg:RadarARM/84072",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/erevanum-u-marzerum-elektraenergiaji-anjatumner-klinen-110847494.html",
   "tg:RadarARM/84071",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/2027-tvakanin-hajkakan-aek-y-elektraenergiaji-artadrutjuny-kavelacni-600-mln-kvtzh-vov-110777900.html",
   "1in.am:https://www.1in.am/?p=3794523",
@@ -2999,13 +2985,23 @@
   "tg:twentyfournews/337504",
   "Factor.am:https://factor.am/?p=1095348",
   "168.am:https://168.am/?p=2544526",
-  "Hetq:https://hetq.am/hy/article/186588"
+  "Hetq:https://hetq.am/hy/article/186588",
+  "tg:twentyfournews/337507",
+  "tg:RadarARM/84198",
+  "News.am:https://news.am/hy/video/1084528",
+  "Aravot.am:https://www.aravot.am/?p=1603449",
+  "168.am:https://168.am/?p=2544532",
+  "tg:twentyfournews/337506",
+  "News.am:https://news.am/hy/video/1084526",
+  "168.am:https://168.am/?p=2544530",
+  "1in.am:https://www.1in.am/?p=3795957",
+  "News.am:https://news.am/hy/news/1084516",
+  "Hetq:https://hetq.am/hy/article/186589",
+  "Hetq:https://hetq.am/hy/article/186590",
+  "Armsport.am:https://armsport.am/?p=617572",
+  "1in.am:https://www.1in.am/?p=3795984"
  ],
  "titles": [
-  "Մեծագույնը․ Ռոնալդուն հատուկ մրցանակի է արժանացել",
-  "Վճռաբեկ դատարանի նախկին նախագահին ու ընտանիքի անդամներին հրավիրել են ապօրինի ծագում ունեցող գույքի բռնագանձման գործերով վարչություն",
-  "Կարիկը կարող է փոխարինել Ռեալի նախկին մարզչին՝ վերջինիս ներկայիս պաշտոնում",
-  "Դեռևս սեպտեմբերին թիվ 49 մանկապարտեզի մեկ այլ խմբում ևս արձանագրվել էին երեխաների նկատմամբ կոպիտ վերաբերմունքի դեպքեր, իսկ դաստիարակը ստացել էր խիստ նկատողություն. Քրիստինա Վարդանյան",
   "Աղբյուր․ Հայաստանի հավաքականը հնարավոր է ընկերական հանդիպում անցկացնի ԱԱ–ի մասնակից թիմի հետ",
   "Հոսանքազրկումներ՝ դեկտեմբերի 29-ին",
   "Թուրքիան ավարտել է մինչև ՀՀ սահման երկաթուղու շինարարությունը, Հանրային հեռուստաընկերության եթերում հայտարարել է ՀՀ ԱԳՄԱ նախարար Արարատ Միրզոյանը։",
@@ -3301,7 +3297,11 @@
   "ՀՀ տարածքում կան փակ և դժվարանցանելի ավտոճանապարհներ",
   "🟨 Դատարանը 2 ամսով երկարաձգել է Գագիկ Խաչատրյանի կալանքը։",
   "Հվ. Կորեան 70 տարվա մեջ առաջին անգամ դադարեցնում է միջազգային որդեգրման պրակտիկան՝ երեխաների առևանգման սկանդալից հետո",
-  "Սարչապետ բնակավայրի տներից մեկում գազաբալոն է պայթել. տուժածները հոսպիտալացվել են"
+  "Սարչապետ բնակավայրի տներից մեկում գազաբալոն է պայթել. տուժածները հոսպիտալացվել են",
+  "Հունվարի 1-ից ճանապարհային երթևեկության մի շարք խախտումների համար տուգանքները կավելանան",
+  "Հոսանքազրկումներ՝ Երևանում և մարզերում",
+  "Վինիսիուսը որոշում է կայացրել իր ապագայի վերաբերյալ",
+  "Տոկաևի 2026 թ․ գործունեության պաշտոնական ամփոփագրում հատուկ առանձնացվել է ԹՐԻՓՓ-ը"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,8 +3319,13 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {},
- "last_post": 1798650171.1816165,
+ "pending": {
+  "News.am:https://news.am/hy/news/1084524": {
+   "score": 5,
+   "since": 1798651074.5793908
+  }
+ },
+ "last_post": 1798651728.7338424,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
@@ -3328,5 +3333,5 @@
  "top_used": {
   "2026-12-30": 15
  },
- "last_sport": 1798648355.3438969
+ "last_sport": 1798651514.4701424
 }
