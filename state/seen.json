@@ -1,21 +1,5 @@
 {
  "seen": [
-  "168.am:https://168.am/?p=2542821",
-  "168.am:https://168.am/?p=2542817",
-  "168.am:https://168.am/?p=2542815",
-  "168.am:https://168.am/?p=2542813",
-  "168.am:https://168.am/?p=2542811",
-  "tg:twentyfournews/337005",
-  "Armsport.am:https://armsport.am/?p=617315",
-  "News.am:https://news.am/hy/news/1083885",
-  "168.am:https://168.am/?p=2542840",
-  "1in.am:https://www.1in.am/?p=3794929",
-  "tg:twentyfournews/337004",
-  "Armsport.am:https://armsport.am/?p=617339",
-  "News.am:https://news.am/hy/news/1083877",
-  "168.am:https://168.am/?p=2542837",
-  "1in.am:https://www.1in.am/?p=3794926",
-  "News.am:https://news.am/hy/news/1083857",
   "Hetq:https://hetq.am/hy/article/186588",
   "168.am:https://168.am/?p=2542833",
   "tg:twentyfournews/337002",
@@ -2999,11 +2983,25 @@
   "1in.am:https://www.1in.am/?p=3795933",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261230/svovvoreq-voch-miajn-karekcel-ajlev-urakhanal-ruben-vardanjany-baqvi-bantic-ugherdz-e-hghel--110960158.html",
   "Armsport.am:https://armsport.am/?p=617566",
-  "News.am:https://news.am/hy/news/1084502"
+  "News.am:https://news.am/hy/news/1084502",
+  "tg:shamshyan_com/59423",
+  "tg:twentyfournews/337501",
+  "tg:factoram/76540",
+  "News.am:https://news.am/hy/news/1084503",
+  "Factor.am:https://factor.am/?p=1095341",
+  "Aravot.am:https://www.aravot.am/?p=1603450",
+  "168.am:https://168.am/?p=2543999",
+  "1in.am:https://www.1in.am/?p=3795948",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261230/gitakcvats-mahapvordzi-e-nmanvum-ajs-ameny-pastabany-qvocharjanin-qkh-tanelu-masin-110961098.html",
+  "tg:twentyfournews/337500",
+  "tg:factoram/76539",
+  "168.am:https://168.am/?p=2544523",
+  "tg:twentyfournews/337499",
+  "168.am:https://168.am/?p=2544516",
+  "Armsport.am:https://armsport.am/?p=617578",
+  "1in.am:https://www.1in.am/?p=3795939"
  ],
  "titles": [
-  "«Հըզբոլլահը» հաստատել է Բեյրութի մերձակայքում Իսրայելի հարվածից շտաբի պետ Մուհամմեդ Ալի Շարաֆի զոհվելը",
-  "Վերին Լարսով երթևեկությունը փակվել է բեռնատարների համար",
   "Պուտինը Ստուբի հետ զրույցում ռուսական հրթիռի՝ Ֆինլանդիայի օդային տարածքի խախտումը բացատրել է տեխնիկական անսարքությամբ",
   "Ադրբեջանն ազատ է արձակել երեք տարվա ազատազրկման դատապարտված ՌԴ քաղաքացուն, որը ձերբակալվել էր 2025թ.՝ Բաքվի ու Մոսկվայի կոնֆլիկտի ֆոնին",
   "Շտապօգնության աշխատակիցները բողոքում են, իսկ ղեկավարությունը՝ Aghababyan’s Restaurant-ում Նոր տարի նշում․ Անուշ Պողոսյան",
@@ -3301,7 +3299,9 @@
   "2026-ի ՀՀ զինված ուժերը․ զորահանդես, վիզուալ կերպափոխում, մահվան դեպքերի աճ, գեներալների պաշտոնանկություններ․ 2027-ին ո՞ւմ դեմ կուղղվի Փաշինյանի վերջնագիրը",
   "Գերմանիայի ՊՆ ղեկավարը գաղտնի ռազմական պլանը ծածուկ դուրս է բերել՝ նախքան AfD կուսակցության իշխանության գալը. Der Spiegel",
   "Աղբյուր․ Նեյմարը կարևոր որոշում է կայացրել",
-  "Լեհաստանը թռիչքների սահմանափակումներ կսահմանի Բելառուսի և Ուկրաինայի հետ սահմանների մոտ"
+  "Լեհաստանը թռիչքների սահմանափակումներ կսահմանի Բելառուսի և Ուկրաինայի հետ սահմանների մոտ",
+  "Ռեա՞լ, թե՞՝Բարսելոնա․ Որ ակումբն է Լա լիգայում ամենաշատը տուժել VAR-ի սխալ որոշումներից",
+  "ՀՀ տարածքում կան փակ և դժվարանցանելի ավտոճանապարհներ"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798647565.3073363,
+ "last_post": 1798648596.345358,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
@@ -3328,5 +3328,5 @@
  "top_used": {
   "2026-12-30": 15
  },
- "last_sport": 1798647440.990223
+ "last_sport": 1798648355.3438969
 }
