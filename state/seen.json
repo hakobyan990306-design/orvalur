@@ -1,18 +1,5 @@
 {
  "seen": [
-  "168.am:https://168.am/?p=2541803",
-  "Armsport.am:https://armsport.am/?p=617336",
-  "Hetq:https://hetq.am/hy/article/186590",
-  "Hetq:https://hetq.am/hy/article/186589",
-  "tg:twentyfournews/337003",
-  "tg:twentyfournews/337006",
-  "tg:RadarARM/84069",
-  "News.am:https://news.am/hy/news/1083918",
-  "News.am:https://news.am/hy/news/1083886",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261227/sarchapet-bnakavajrum-gazabalvon-e-pajtel-kan-tuzhatsner-110847071.html",
-  "Armsport.am:https://armsport.am/?p=617332",
-  "Hetq:https://hetq.am/hy/article/186527",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/irani-pashtpanakan-tsakhsery-2027-t-khasnen-bjujei-grete-13-in-pezeshqian-110847228.html",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/erevanum-ev-vorvosh-shrjannerum-dzjun-kga-eghanaki-tesutjun-110844014.html",
   "tg:twentyfournews/337008",
   "tg:RadarARM/84070",
@@ -2999,10 +2986,22 @@
   "168.am:https://168.am/?p=2544518",
   "News.am:https://news.am/hy/video/1084518",
   "tg:RadarARM/84197",
-  "News.am:https://news.am/hy/news/1084507"
+  "News.am:https://news.am/hy/news/1084507",
+  "tg:shamshyan_com/59427",
+  "tg:twentyfournews/337505",
+  "News.am:https://news.am/hy/news/1084513",
+  "Hetq:https://hetq.am/hy/article/186638",
+  "Factor.am:https://factor.am/?p=1095338",
+  "Aravot.am:https://www.aravot.am/?p=1603456",
+  "168.am:https://168.am/?p=2544528",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261230/petq-che-shtapel-dvolar-gnel-isk-rubli-tntesagety-verlutsum-e-arzhujti-shukan-110875468.html",
+  "tg:shamshyan_com/59426",
+  "tg:twentyfournews/337504",
+  "Factor.am:https://factor.am/?p=1095348",
+  "168.am:https://168.am/?p=2544526",
+  "Hetq:https://hetq.am/hy/article/186588"
  ],
  "titles": [
-  "Շտապօգնության աշխատակիցները բողոքում են, իսկ ղեկավարությունը՝ Aghababyan’s Restaurant-ում Նոր տարի նշում․ Անուշ Պողոսյան",
   "Մեծագույնը․ Ռոնալդուն հատուկ մրցանակի է արժանացել",
   "Վճռաբեկ դատարանի նախկին նախագահին ու ընտանիքի անդամներին հրավիրել են ապօրինի ծագում ունեցող գույքի բռնագանձման գործերով վարչություն",
   "Կարիկը կարող է փոխարինել Ռեալի նախկին մարզչին՝ վերջինիս ներկայիս պաշտոնում",
@@ -3301,7 +3300,8 @@
   "Ռեա՞լ, թե՞՝Բարսելոնա․ Որ ակումբն է Լա լիգայում ամենաշատը տուժել VAR-ի սխալ որոշումներից",
   "ՀՀ տարածքում կան փակ և դժվարանցանելի ավտոճանապարհներ",
   "🟨 Դատարանը 2 ամսով երկարաձգել է Գագիկ Խաչատրյանի կալանքը։",
-  "Հվ. Կորեան 70 տարվա մեջ առաջին անգամ դադարեցնում է միջազգային որդեգրման պրակտիկան՝ երեխաների առևանգման սկանդալից հետո"
+  "Հվ. Կորեան 70 տարվա մեջ առաջին անգամ դադարեցնում է միջազգային որդեգրման պրակտիկան՝ երեխաների առևանգման սկանդալից հետո",
+  "Սարչապետ բնակավայրի տներից մեկում գազաբալոն է պայթել. տուժածները հոսպիտալացվել են"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798649407.5796232,
+ "last_post": 1798650171.1816165,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
