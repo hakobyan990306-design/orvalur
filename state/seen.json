@@ -1,22 +1,5 @@
 {
  "seen": [
-  "1in.am:https://www.1in.am/?p=3794665",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261227/mahacel-e-geghasahqi-khshm-vastakavvor-marzich-tatjana-tarasvovan-110843555.html",
-  "News.am:https://news.am/hy/news/1083868",
-  "tg:twentyfournews/336944",
-  "Armsport.am:https://armsport.am/?p=617300",
-  "tg:twentyfournews/336948",
-  "News.am:https://news.am/hy/news/1083861",
-  "Aravot.am:https://www.aravot.am/?p=1602923",
-  "168.am:https://168.am/?p=2542371",
-  "1in.am:https://www.1in.am/?p=3794617",
-  "tg:twentyfournews/336947",
-  "News.am:https://news.am/hy/news/1083870",
-  "168.am:https://168.am/?p=2542731",
-  "1in.am:https://www.1in.am/?p=3794759",
-  "Hetq:https://hetq.am/hy/article/186522",
-  "tg:twentyfournews/336946",
-  "tg:twentyfournews/336949",
   "tg:RadarARM/84062",
   "News.am:https://news.am/hy/news/1083862",
   "Hetq:https://hetq.am/hy/article/186523",
@@ -2999,11 +2982,26 @@
   "168.am:https://168.am/?p=2544368",
   "1in.am:https://www.1in.am/?p=3795741",
   "News.am:https://news.am/hy/news/1084453",
-  "Aravot.am:https://www.aravot.am/?p=1603409"
+  "Aravot.am:https://www.aravot.am/?p=1603409",
+  "tg:twentyfournews/337457",
+  "tg:RadarARM/84189",
+  "Armsport.am:https://armsport.am/?p=617549",
+  "News.am:https://news.am/hy/news/1084457",
+  "Aravot.am:https://www.aravot.am/?p=1603417",
+  "168.am:https://168.am/?p=2544460",
+  "1in.am:https://www.1in.am/?p=3795837",
+  "tg:twentyfournews/337456",
+  "Aravot.am:https://www.aravot.am/?p=1603411",
+  "168.am:https://168.am/?p=2544458",
+  "168.am:https://168.am/?p=2544455",
+  "168.am:https://168.am/?p=2544452",
+  "Factor.am:https://factor.am/?p=1095247",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261230/ukrainaji-zinuzhy-harvatsel-e-zapvorvozhiei-marzi-bnakeli-shenqeric-mekin-2-zvoh-ka-110950226.html",
+  "News.am:https://news.am/hy/news/1084458",
+  "168.am:https://168.am/?p=2544461",
+  "tg:shamshyan_com/59413"
  ],
  "titles": [
-  "Կուբայի վրա ԱՄՆ-ի հարվածները խախտում են միջազգային իրավունքը․ Մակրոն",
-  "Իրանը երկուշաբթի հայտարարել է, որ «հաղորդագրություն» է ստացել Միացյալ Նահանգներից։ Այս հայտարարությունը հնչել է այն բանից հետո, երբ ԶԼՄ-ները հայտնել էին ԱՄՆ փոխնախագահ Ջեյ Դի Վենսի և ֆինանսների նախարա",
   "Գերմանիայում բնակելի շենք է փլուզվել",
   "Հայտնի է դարձել 2027 թվականի ամռանը Ռեալի հնարավոր առաջին տրանսֆերը",
   "Թրամփը հայտարարել է, որ հարվածներից հետո Կուբան «պատրաստ է բանակցությունների»",
@@ -3301,7 +3299,9 @@
   "Դժբախտ պատահարի հետևանքով արցախցու զոհվելու դեպքով եղբոր ձերբակալությունը դատարանը ոչ իրավաչափ ճանաչեց",
   "Հյուսիսկորեացի հաքերները մեկ տարվա ընթացքում ռեկորդային՝ 7 միլիարդ դոլարի կրիպտոարժույթ են գողացել",
   "ԻԻՀ դեսպանության խորհրդական Ադել Խանիի շնորհավորական ուղերձ է հղել Ամանորի և Սուրբ Ծննդյան առթիվ",
-  "Նույնիսկ փոքր ճայթուկի պայթյունը կարող է հանգեցնել լսողության խանգարման, տեսողության կորստի, ծանր վնասվածքների և հաշմանդամության. ԱՆ"
+  "Նույնիսկ փոքր ճայթուկի պայթյունը կարող է հանգեցնել լսողության խանգարման, տեսողության կորստի, ծանր վնասվածքների և հաշմանդամության. ԱՆ",
+  "Ուկրաինայի զինուժը հարվածել է Զապորոժիեի մարզի բնակելի շենքերից մեկին. 2 զոհ կա",
+  "Հաստատվել է սոցփաթեթի գումարները 2027 թ. հուլիսի 1-ից հետո ազատորեն տնօրինելու կարգը"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798632976.5707922,
+ "last_post": 1798633904.4272718,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
