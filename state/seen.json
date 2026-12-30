@@ -1,24 +1,5 @@
 {
  "seen": [
-  "tg:fastsportstv/27316",
-  "Factor.am:https://factor.am/?p=1094363",
-  "168.am:https://168.am/?p=2542689",
-  "1in.am:https://www.1in.am/?p=3794656",
-  "News.am:https://news.am/hy/news/1083844",
-  "168.am:https://168.am/?p=2542684",
-  "tg:twentyfournews/336923",
-  "tg:twentyfournews/336925",
-  "tg:twentyfournews/336924",
-  "News.am:https://news.am/hy/news/1083837",
-  "tg:twentyfournews/336927",
-  "168.am:https://168.am/?p=2542692",
-  "1in.am:https://www.1in.am/?p=3794653",
-  "tg:twentyfournews/336926",
-  "1in.am:https://www.1in.am/?p=3794830",
-  "Armsport.am:https://armsport.am/?p=617291",
-  "News.am:https://news.am/hy/news/1083839",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261227/amanvori-shemin-aranc-pargevavtshari-inchu-chen-vtsharum-shtapognutjan-ashkhatakicnerin-110842069.html",
-  "News.am:https://news.am/hy/news/1083858",
   "Factor.am:https://factor.am/?p=1094358",
   "Aravot.am:https://www.aravot.am/?p=1602914",
   "168.am:https://168.am/?p=2542695",
@@ -2999,10 +2980,28 @@
   "168.am:https://168.am/?p=2544343",
   "1in.am:https://www.1in.am/?p=3795797",
   "News.am:https://news.am/hy/news/1084436",
-  "News.am:https://news.am/hy/news/1084340"
+  "News.am:https://news.am/hy/news/1084340",
+  "tg:shamshyan_com/59407",
+  "tg:RadarARM/84186",
+  "News.am:https://news.am/hy/news/1084445",
+  "Hetq:https://hetq.am/hy/article/186628",
+  "Factor.am:https://factor.am/?p=1095233",
+  "Aravot.am:https://www.aravot.am/?p=1603387",
+  "168.am:https://168.am/?p=2538342",
+  "1in.am:https://www.1in.am/?p=3795800",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261230/mied-y-patrast-e-vorvoshumner-kajacnel-khachatrjani-gvortservov-sakajn-dzgdzgum-e-pastaban-110945430.html",
+  "tg:shamshyan_com/59406",
+  "tg:twentyfournews/337446",
+  "News.am:https://news.am/hy/news/1084443",
+  "Hetq:https://hetq.am/hy/article/186627",
+  "Factor.am:https://factor.am/?p=1095210",
+  "News.am:https://news.am/hy/news/1084441",
+  "tg:shamshyan_com/59404",
+  "News.am:https://news.am/hy/news/1084440",
+  "tg:shamshyan_com/59405",
+  "tg:twentyfournews/337447"
  ],
  "titles": [
-  "Տիգրան Մկրտչյանը՝ Արգենտինայում ՀՀ արտակարգ և լիազոր դեսպան",
   "Տղաս մինչև վերջ կռվել ա, սնայպերի հարվածից ա զոհվել, կրտսեր սերժանտ էր, իր զինվորների հետ է եղել",
   "Անահիտ Հարությունյանը՝ Իսպանիայի Թագավորությունում ՀՀ արտակարգ և լիազոր դեսպան",
   "Թրամփը նախազգուշացրել է Չինաստան չիպերի մատակարարումը սահմանափակող օրենքի պատճառով Երրորդ համաշխարհային պատերազմի վտանգի մասին",
@@ -3301,7 +3300,8 @@
   "Ծավ գյուղի խմելու ջրի մոտակայքում ապօրինի հանքարդյունաբերական աշխատանքներ են իրականացվել",
   "ԹՐԻՓՓ-ի երկաթգիծն ու ավտոմոբիլային ճանապարհը կնախագծի ֆրանսիական ընկերություն․ ՏԵՍԱՆՅՈՒԹ",
   "Երևանում ծափերով և արցունքներով վերջին հրաժեշտը լեգենդար մարզիկ Լևոն Ջուլֆալակյանին",
-  "Ճապոնիայում մահապատժի են ենթարկել հաշմանդամություն ունեցող անձանց հաստատությունում 19 մարդ սպանած տղամարդուն"
+  "Ճապոնիայում մահապատժի են ենթարկել հաշմանդամություն ունեցող անձանց հաստատությունում 19 մարդ սպանած տղամարդուն",
+  "Հռոմի պապը կոչ է արել ԱՄՆ-ին ու Կուբային կառուցողական երկխոսություն սկսել"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798627465.2975,
+ "last_post": 1798628228.9104931,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
