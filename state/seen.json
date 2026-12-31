@@ -1,22 +1,5 @@
 {
  "seen": [
-  "News.am:https://news.am/hy/news/1083988",
-  "Factor.am:https://factor.am/?p=1094505",
-  "Aravot.am:https://www.aravot.am/?p=1603009",
-  "168.am:https://168.am/?p=2543004",
-  "tg:twentyfournews/337071",
-  "168.am:https://168.am/?p=2543001",
-  "News.am:https://news.am/hy/news/1083989",
-  "News.am:https://news.am/hy/news/1083987",
-  "News.am:https://news.am/hy/news/1083985",
-  "Hetq:https://hetq.am/hy/article/186541",
-  "Factor.am:https://factor.am/?p=1094475",
-  "168.am:https://168.am/?p=2543007",
-  "Hetq:https://hetq.am/hy/article/186542",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/erevann-u-ankaran-arajyntac-unen-2rd-kamrji-karucman-qnnarkumnerum-khudatjan-110859412.html",
-  "tg:shamshyan_com/59297",
-  "tg:RadarARM/84093",
-  "tg:factoram/76493",
   "News.am:https://news.am/hy/news/1083991",
   "Factor.am:https://factor.am/?p=1094498",
   "Aravot.am:https://www.aravot.am/?p=1603010",
@@ -2999,12 +2982,26 @@
   "1in.am:https://www.1in.am/?p=3796127",
   "News.am:https://news.am/hy/news/1084591",
   "News.am:https://news.am/hy/news/1084584",
-  "Hetq:https://hetq.am/hy/article/186594"
+  "Hetq:https://hetq.am/hy/article/186594",
+  "tg:twentyfournews/337566",
+  "Hetq:https://hetq.am/hy/article/186595",
+  "Factor.am:https://factor.am/?p=1095420",
+  "Aravot.am:https://www.aravot.am/?p=1603502",
+  "168.am:https://168.am/?p=2544658",
+  "1in.am:https://www.1in.am/?p=3795999",
+  "tg:twentyfournews/337565",
+  "Hetq:https://hetq.am/hy/article/186540",
+  "Aravot.am:https://www.aravot.am/?p=1603501",
+  "168.am:https://168.am/?p=2544610",
+  "Hetq:https://hetq.am/hy/article/186539",
+  "Aravot.am:https://www.aravot.am/?p=1603499",
+  "168.am:https://168.am/?p=2544650",
+  "Aravot.am:https://www.aravot.am/?p=1603498",
+  "News.am:https://news.am/hy/news/1084588",
+  "Hetq:https://hetq.am/hy/article/186538",
+  "News.am:https://news.am/hy/news/1084586"
  ],
  "titles": [
-  "Ռանիերին՝ «Նապոլիի», Իտալիայի հավաքականի և «Ռոմայում» առկա լարվածության մասին",
-  "Ռուբիոն փետրվարին գաղտնի հանդիպում է անցկացրել Կուբայի ներկայացուցիչների հետ. WSJ",
-  "Լույսի անջատումներ՝ Արմավիրի մարզ, դեկտեմբերի 29-ին; Արարատի մարզ, դեկտեմբերի 29-ին; Վայոց ձորի մարզ, դեկտեմբերի 29-ին",
   "🟨 Երևանի նախկին քաղաքապետ Տ.Մ.-ն [Տարոն Մարգարյան] օտարման ոչ ենթակա 3 հողակտորներն օտարել է ֆիզիկական անձանց: ",
   "Հայաստանում սննդամթերքի և խմիչքների արտադրության ծավալն աճել է 8,3 տոկոսով․ Պապոյան",
   "Մեր սցենարն այնպիսին է, որ չեն հանվելու ռուսական սահմանափակումները. Կհանվեն՝ ավելի լավ, դրանք այլևս կարևոր չեն. Պապոյան",
@@ -3301,7 +3298,10 @@
   "Թրամփն արգելել է չինական ավտոմեքենաների ներմուծումը",
   "Հանրապետական շտապօգնության ծառայության որակը նոր մակարդակի է բերվելու. 1-03-ի բոլոր կանչերին պատասխանելու են միայն բժիշկներ",
   "Ինդոնեզիայում 6,0 մագնիտուդով երկրաշարժ է տեղի ունեցել",
-  "ՊԵԿ-ը ադամանդների 721 մլն դրամի ստվերային շրջանառություն է բացահայտել"
+  "ՊԵԿ-ը ադամանդների 721 մլն դրամի ստվերային շրջանառություն է բացահայտել",
+  "Հորմուզի նեղուցում գիշերը յոթ տանկեր է պայթել",
+  "Հայաստանում գրանցված աշխատատեղերի նոր ռեկորդ է արձանագրվել",
+  "Պենտագոնը Թուրքիայից մանրամասներ է ակնկալում Ս-400 համակարգերի դուրսբերման վերաբերյալ"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,13 +3319,8 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {
-  "News.am:https://news.am/hy/news/1084586": {
-   "score": 5,
-   "since": 1798705028.2307665
-  }
- },
- "last_post": 1798705345.0267375,
+ "pending": {},
+ "last_post": 1798706395.9877753,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
