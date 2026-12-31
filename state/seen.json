@@ -1,18 +1,5 @@
 {
  "seen": [
-  "News.am:https://news.am/hy/news/1084046",
-  "Factor.am:https://factor.am/?p=1094633",
-  "Aravot.am:https://www.aravot.am/?p=1603060",
-  "168.am:https://168.am/?p=2543287",
-  "1in.am:https://www.1in.am/?p=3795100",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/alik-aleqsanjani-khapanman-mijvocy-pvokhvel-e-na-azat-e-ardzakvel-110869405.html",
-  "tg:factoram/76500",
-  "Factor.am:https://factor.am/?p=1094627",
-  "Aravot.am:https://www.aravot.am/?p=1603056",
-  "168.am:https://168.am/?p=2543281",
-  "digest:ena:7bb2dfc2d642",
-  "ena:7bb2dfc2d642",
-  "ena:ab770cae94c5",
   "ena:28e7d6700a55",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/amn-zui-het-gvortsakcutjunn-anpataskhan-chi-mna-ihpkn-zgushacrel-e-lcanaverin-110869243.html",
   "168.am:https://168.am/?p=2543245",
@@ -2999,11 +2986,22 @@
   "News.am:https://news.am/hy/news/1084665",
   "News.am:https://news.am/hy/video/1084660",
   "News.am:https://news.am/hy/news/1084661",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261231/lgvovum-ukrainaji-zu-i-harvatsic-zvohvats-vostikanneri-tvum-3-bazmazavak-majr-ka-110984990.html"
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261231/lgvovum-ukrainaji-zu-i-harvatsic-zvohvats-vostikanneri-tvum-3-bazmazavak-majr-ka-110984990.html",
+  "tg:twentyfournews/337625",
+  "News.am:https://news.am/hy/video/1084668",
+  "Aravot.am:https://www.aravot.am/?p=1603581",
+  "168.am:https://168.am/?p=2544733",
+  "1in.am:https://www.1in.am/?p=3796237",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261231/hh-2-rd-nakhagah-rvobert-qvocharjanin-ajl-khuc-en-teghapvokhel-pastaban-110985549.html",
+  "tg:fastsport_am/2368",
+  "News.am:https://news.am/hy/news/1084667",
+  "168.am:https://168.am/?p=2544712",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261231/hh-3-rd-u-4-rd-nakhagahnern-amanvorja-ugherdzner-en-hghel-110985171.html",
+  "News.am:https://news.am/hy/news/1084666",
+  "tg:fastsport_am/2369",
+  "Aravot.am:https://www.aravot.am/?p=1603578"
  ],
  "titles": [
-  "«Սպայկայից» մինչև նորաստեղծ ընկերություններ․ ո՞ւմ բաժին հասան գյուղմթերքի արտահանման համար հատկացված 17.2 մլրդ դրամները",
-  "🟨 Պուտինը հեռախոսազրույց է ունեցել Կուբայի նախագահ Միգել Դիաս-Կանելի հետ։",
   "Լեհաստանի վարչապետը զգուշացրել է ՆԱՏՕ-ի դաշնակիցներին պառակտելու Ռուսաստանի փորձերի մասին",
   "Թրամփը սաստկացրել է ներգաղթյալների որսը. ICE-ի կենտրոններում մահերի թիվը հասել է պատմական առավելագույնի. The Guardian",
   "Թրամփը նշել է Իրանի հետ հակամարտությունը դադարեցնելու պայմանը",
@@ -3301,7 +3299,9 @@
   "«Ռոբերտ Քոչարյանի ապօրինի կալանքի կրման վայրը փոխարինվեց համեմատաբար ավելի մեծ խցով». Տաթեւիկ Սողոյան",
   "ԱՄՆ-ում հաստատել են թուրքական «Գորշ գայլերի» պատկանելությունն ահաբեկչական կազմակերպություններին",
   "Դատախազության միլիարդանոց զեղչը․ հաշտության գինը՝ 1,6 միլիարդ",
-  "Լգովում Ուկրաինայի ԶՈւ-ի հարվածից զոհված ոստիկանների թվում 3 բազմազավակ մայր կա"
+  "Լգովում Ուկրաինայի ԶՈւ-ի հարվածից զոհված ոստիկանների թվում 3 բազմազավակ մայր կա",
+  "Ջեյմի Կարագերը քննադատել է «Լիվերպուլին»՝ 5-2 հաշվով հաղթանակից հետո",
+  "Գալիք տարին մեկնարկում ենք բնապահպանական կարևոր բարեփոխմամբ՝ պոլիէթիլենային տոպրակների և մեկանգամյա օգտագործման պլաստիկե սպասքի շրջանառության սահմանափակումներով. Համբարձում Մաթևոսյան"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,8 +3319,17 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {},
- "last_post": 1798728833.0697544,
+ "pending": {
+  "tg:fastsport_am/2367": {
+   "score": 5,
+   "since": 1798729729.3004036
+  },
+  "tg:fastsport_am/2366": {
+   "score": 5,
+   "since": 1798729729.3004036
+  }
+ },
+ "last_post": 1798729926.006337,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
@@ -3328,5 +3337,5 @@
  "top_used": {
   "2026-12-31": 15
  },
- "last_sport": 1798727002.1061702
+ "last_sport": 1798729742.001207
 }
