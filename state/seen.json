@@ -1,15 +1,5 @@
 {
  "seen": [
-  "tg:fastsport_am/2330",
-  "tg:twentyfournews/337068",
-  "tg:RadarARM/84091",
-  "News.am:https://news.am/hy/news/1083980",
-  "Hetq:https://hetq.am/hy/article/186593",
-  "Aravot.am:https://www.aravot.am/?p=1602996",
-  "1in.am:https://www.1in.am/?p=3795091",
-  "tg:twentyfournews/337067",
-  "tg:RadarARM/84090",
-  "News.am:https://news.am/hy/news/1083982",
   "Hetq:https://hetq.am/hy/article/186537",
   "Factor.am:https://factor.am/?p=1094492",
   "Aravot.am:https://www.aravot.am/?p=1602944",
@@ -2999,12 +2989,19 @@
   "tg:twentyfournews/337551",
   "News.am:https://news.am/hy/news/1084566",
   "Armsport.am:https://armsport.am/?p=617608",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261231/depi-lars-ev-hh-sahmanajin-ancaket-tanvogh-tshanaparhnery-pak-en-bernatarneri-hamar-110969383.html"
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261231/depi-lars-ev-hh-sahmanajin-ancaket-tanvogh-tshanaparhnery-pak-en-bernatarneri-hamar-110969383.html",
+  "tg:twentyfournews/337555",
+  "News.am:https://news.am/hy/news/1084578",
+  "Factor.am:https://factor.am/?p=1095400",
+  "Aravot.am:https://www.aravot.am/?p=1603489",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261231/hajtni-en-kajtsaknajin-u-arag-shakhmati-ashkharhi-chempivonnery-110969886.html",
+  "168.am:https://168.am/?p=2544608",
+  "News.am:https://news.am/hy/news/1084577",
+  "Armsport.am:https://armsport.am/?p=617633",
+  "168.am:https://168.am/?p=2543939",
+  "News.am:https://news.am/hy/news/1084576"
  ],
  "titles": [
-  "Խոշոր ավտովթար՝ Սարալանջ - Սարի թաղ ճանապարհին․ բախվել են «Lixiang»-ը, «Porsche Cayenne»-ը և «Opel»-ը․ վերջինը հայտնվել է բնակչի հողամասում․ կան վիրավորներ․ օպերատիվ են գործել Երևանի շտապբուժօգնության",
-  "Բաքվում հայ 2 գերիները հանդիպել են հարազատներին // Միրզոյանը՝ հանրաքվեի հարցով համաձայնության մասին. ԼՈՒՐԵՐ",
-  "ԱՄՆ-ը կարող է Կուբայից դուրս բերել իր դեսպանատան աշխատակիցներին",
   "ԱՄՆ-ն նախազգուշացրել է քաղաքացիներին հրաժարվել Կուբա մեկնելուց",
   "Պաշտոնական․ Հայաստանի հավաքականի կիսապաշտպանը նոր ակումբ ունի",
   "Դատախազությունն ընթացք է տվել ՀՀ-ում 102-րդ ռազմաբազայի ծառայողների կողմից ՌԴ քաղաքացու ենթադրյալ առևանգման փորձի մասին հաղորդմանը",
@@ -3301,7 +3298,10 @@
   "Սյունեցի Անի Ավետիսյանը, ով զինված ադրբեջանցուց պաշտպանել է իր երեխաներին ու վիրավորում ստացել, «Ողջ մնալու արվեստ» ռազմահայրենասիրական հասարակական կազմակերպության կողմից պարգևատրվել է «Մարտական վիրավ",
   "Իսրայելի բանակը բերվել է բարձր մարտական պատրաստության՝ Իրանի դեմ ԱՄՆ-ի հնարավոր հարվածների պատճառով",
   "Իտալական ակումբը գերազանցել է Ռեալին, Բարսելոնային և Ման․Սիթիին հետաքրքիր ցուցանիշով",
-  "Դեպի «Լարս» և ՀՀ սահմանային անցակետ տանող ճանապարհները փակ են բեռնատարների համար"
+  "Դեպի «Լարս» և ՀՀ սահմանային անցակետ տանող ճանապարհները փակ են բեռնատարների համար",
+  "Կուրտուան Ռեալին հուշել է՝ որ դարպասապահին ձեռք բերել որպես իր հետնորդ",
+  "«Արթիկ» ՔԿՀ-ում հորած պանրի միջից խուզարկությամբ հայտնաբերվել են թմրամիջոցի նմանվող զանգվածներով բազմաթիվ փաթեթներ",
+  "ՌԴ դեսպան Կոպիրկինն ամանորյա շնորհավորանքում հրաժեշտ է տվել Հայաստանին"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,19 +3319,14 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {
-  "Armsport.am:https://armsport.am/?p=617633": {
-   "score": 5,
-   "since": 1798701358.4118276
-  }
- },
- "last_post": 1798702032.2944078,
+ "pending": {},
+ "last_post": 1798702641.3381832,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
  },
  "top_used": {
-  "2026-12-31": 11
+  "2026-12-31": 12
  },
- "last_sport": 1798701808.3947792
+ "last_sport": 1798702276.8896978
 }
