@@ -1,16 +1,5 @@
 {
  "seen": [
-  "Aravot.am:https://www.aravot.am/?p=1603075",
-  "168.am:https://168.am/?p=2543275",
-  "1in.am:https://www.1in.am/?p=3795013",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/mahacel-e-levvon-julfalakjany-110871643.html",
-  "tg:shamshyan_com/59307",
-  "tg:twentyfournews/337124",
-  "News.am:https://news.am/hy/news/1084050",
-  "Aravot.am:https://www.aravot.am/?p=1603070",
-  "168.am:https://168.am/?p=2543306",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/kuban-khzum-e-amni-het-divanagitakan-haraberutjunnery-110871608.html",
-  "News.am:https://news.am/hy/video/1084049",
   "Armsport.am:https://armsport.am/?p=617369",
   "tg:shamshyan_com/59313",
   "tg:shamshyan_com/59314",
@@ -2999,10 +2988,20 @@
   "News.am:https://news.am/hy/video/1084673",
   "tg:twentyfournews/337629",
   "tg:fastsport_am/2366",
-  "tg:shamshyan_com/59474"
+  "tg:shamshyan_com/59474",
+  "tg:twentyfournews/337632",
+  "tg:RadarARM/84219",
+  "tg:factoram/76549",
+  "News.am:https://news.am/hy/news/1084678",
+  "Aravot.am:https://www.aravot.am/?p=1603585",
+  "168.am:https://168.am/?p=2544723",
+  "1in.am:https://www.1in.am/?p=3796346",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261231/erablurum-mvomavarutjun-e-110985978.html",
+  "tg:twentyfournews/337631",
+  "tg:twentyfournews/337630",
+  "News.am:https://news.am/hy/news/1084677"
  ],
  "titles": [
-  "Բարսելոնայի առաջատարը վերադարձել է կատալոնական դերբիից առաջ",
   "Թրամփը հայտնել է Բելառուսում 1400 ռուս և ուկրաինացի ռազմագերիների փոխանակման մասին",
   "Կոտ դ’Իվուարը 750 զինծառայող է ուղարկում Հայիթի՝ զինված խմբավորումների դեմ պայքարելու",
   "«Վալենսիան» ցանկանում է վարձակալել Դովբիկին 17 մլն եվրո գնման իրավունքով",
@@ -3301,7 +3300,8 @@
   "Պրեմիեր լիգայի հանձնաժողովը Մագուայրի 11-մետրանոցը սխալ է որակել",
   "Խափանված հարթակ, անպատասխան զանգեր. ինչպես է ՄՔԾ-ն արդարացնում «ՀայՓասի» աշխատանքը",
   "ՀՖՖ նախագահ Դենիս Ջորկաեֆը ներկայացրել է հայկական ֆուտբոլի 2027-ի տեսլականը",
-  "Այսօր՝ դեկտեմբերի 31-ին, Արարատի մարզի Մասիս խոշորացված համայնքի Նորաբաց բնակավայրում մոտ 150-ից ավելի տներ, այդ թվում՝ կրպակներ, առևտրի կետեր, մնացել են առանց հոսանքի․ բնակիչները նշում են՝ վճարումներ"
+  "Այսօր՝ դեկտեմբերի 31-ին, Արարատի մարզի Մասիս խոշորացված համայնքի Նորաբաց բնակավայրում մոտ 150-ից ավելի տներ, այդ թվում՝ կրպակներ, առևտրի կետեր, մնացել են առանց հոսանքի․ բնակիչները նշում են՝ վճարումներ",
+  "Փոխվեց սպшնության փորձի տեղն ու ժամը․ Արթուր Սուքոյան"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798731680.577212,
+ "last_post": 1798732466.9872127,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
