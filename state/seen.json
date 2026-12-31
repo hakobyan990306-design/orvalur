@@ -1,16 +1,5 @@
 {
  "seen": [
-  "News.am:https://news.am/hy/news/1083962",
-  "Aravot.am:https://www.aravot.am/?p=1602974",
-  "168.am:https://168.am/?p=2542879",
-  "1in.am:https://www.1in.am/?p=3795040",
-  "tg:twentyfournews/337045",
-  "News.am:https://news.am/hy/news/1083964",
-  "168.am:https://168.am/?p=2542946",
-  "News.am:https://news.am/hy/news/1083959",
-  "News.am:https://news.am/hy/news/1083957",
-  "News.am:https://news.am/hy/news/1083954",
-  "Factor.am:https://factor.am/?p=1094453",
   "tg:twentyfournews/337050",
   "News.am:https://news.am/hy/video/1083966",
   "Factor.am:https://factor.am/?p=1094472",
@@ -2999,10 +2988,20 @@
   "News.am:https://news.am/hy/news/1084558",
   "tg:twentyfournews/337540",
   "News.am:https://news.am/hy/news/1084557",
-  "News.am:https://news.am/hy/news/1084556"
+  "News.am:https://news.am/hy/news/1084556",
+  "tg:shamshyan_com/59436",
+  "tg:twentyfournews/337541",
+  "tg:RadarARM/84203",
+  "168.am:https://168.am/?p=2544601",
+  "1in.am:https://www.1in.am/?p=3796021",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261231/turqiajum-zbvosashrjajin-avtvobusn-ynkel-e-dzvory-23-mard-mahacel-e-26-y-viravvorvel-110965161.html",
+  "News.am:https://news.am/hy/news/1084561",
+  "168.am:https://168.am/?p=2544599",
+  "1in.am:https://www.1in.am/?p=3796106",
+  "News.am:https://news.am/hy/video/1084560",
+  "News.am:https://news.am/hy/news/1084554"
  ],
  "titles": [
-  "Եթե Մարգարայի անցակետն ամբողջությամբ պատրաստ է, ապա ինչո՞ւ է անհրաժեշտ քննարկել դրա տեղափոխման հնարավորությունը. «Ժողովուրդ»",
   "Հորմուզի նեղուցում 3 նավթային լցանավ է պայթել",
   "Նավթի գներն աճել են",
   "Եվս 8 գոլ խփիր ու ավարտիր կարիերադ․ ինչ է առաջարկել Ջորջինան Ռոնալդուին և ինչ է պատասխանել պորտուգալացին",
@@ -3301,7 +3300,8 @@
   "Առաջարկ, որը կարող է փոխել ֆուտբոլի պատմությունը. Սիմեոնեն՝ ռեկորդային սցենարի կենտրոնում",
   "Արգենտինայում ծայրահեղ շոգի հետևանքով առնվազն 50 մարդ է մահացել",
   "Անտոնիու Գուտերեշը լքել է ՄԱԿ-ի կենտրոնակայանը գլխավոր քարտուղարի պաշտոնում տասը տարի աշխատելուց հետո",
-  "ՄԱԿ-ի գնահատմամբ՝ ծովում զոհվել է 4 400 միգրանտ"
+  "ՄԱԿ-ի գնահատմամբ՝ ծովում զոհվել է 4 400 միգրանտ",
+  "Իրանի ռազմածովային ուժերը հայտնել են Հորմուզի նեղուցում մեկ օրվա ընթացքում վեցերորդ լցանավի՝ ականի վրա պայթելու մասին"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,17 +3319,8 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {
-  "News.am:https://news.am/hy/video/1084560": {
-   "score": 5,
-   "since": 1798694948.0463676
-  },
-  "News.am:https://news.am/hy/news/1084554": {
-   "score": 6,
-   "since": 1798694948.0463676
-  }
- },
- "last_post": 1798695314.8608503,
+ "pending": {},
+ "last_post": 1798695879.989792,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
