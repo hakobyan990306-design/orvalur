@@ -1,13 +1,5 @@
 {
  "seen": [
-  "News.am:https://news.am/hy/news/1084011",
-  "Factor.am:https://factor.am/?p=1094563",
-  "168.am:https://168.am/?p=2543107",
-  "168.am:https://168.am/?p=2543129",
-  "tg:shamshyan_com/59303",
-  "tg:twentyfournews/337096",
-  "News.am:https://news.am/hy/news/1084018",
-  "Factor.am:https://factor.am/?p=1094573",
   "Aravot.am:https://www.aravot.am/?p=1603019",
   "168.am:https://168.am/?p=2543057",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/datakhazy-mijnvordec-gagik-khachatrjani-kalanqi-zhamkety-erkaradzgel-3-amsvov-110863077.html",
@@ -2999,11 +2991,17 @@
   "1in.am:https://www.1in.am/?p=3796185",
   "tg:fastsport_am/2362",
   "News.am:https://news.am/hy/video/1084621",
-  "tg:fastsport_am/2365"
+  "tg:fastsport_am/2365",
+  "tg:twentyfournews/337597",
+  "tg:RadarARM/84213",
+  "News.am:https://news.am/hy/news/1084624",
+  "Factor.am:https://factor.am/?p=1095453",
+  "168.am:https://168.am/?p=2544643",
+  "1in.am:https://www.1in.am/?p=3796215",
+  "tg:fastsport_am/2361",
+  "Aravot.am:https://www.aravot.am/?p=1603524"
  ],
  "titles": [
-  "‼️‼️‼️Նիկոլ Փաշինյանի որոշմամբ ՍԱՏՄ ղեկավար Տիգրան Պետրոսյանը և իր տեղակալ Արա Եղոյանը ազատվել են աշխատանքից։",
-  "Հերթական ողբերգական դեպքը՝ Կոտայքի մարզում. «Բաղրամյանշին» ԲԲԸ-ի էլեկտրիկը վերամբարձ կռունկից վայր է ընկել և տեղում մահացել․ ժամանել են Կոտայքի ոստիկանապետն ու Աբովյանի քննչական բաժնի պետը",
   "«Մեղադրանքն ամբողջությամբ հերյուրանք է»․ Սամվել Կարապետյանի գործով նախաքննությունն ավարտվել է. «Փաստինֆո»",
   "Տերմինալներից գողություններ կատարած խումբ է հայտնաբերվել․ չորս անձ ձերբակալվել է",
   "ԱՄՆ-ի հարվածների հետևանքով Կուբայում ութ շենք է վնասվել կամ ավերվել. The New York Times",
@@ -3301,7 +3299,9 @@
   "Կազանում հրդեհ է բռնկվել պոլիէթիլենի արտադրության և պահեստավորման պահեստում, հայտնում է Թաթարստանի դատախազությունը։",
   "Հրանտ Դինքի սպանության առեղծվածային 2,6 վայրկյանը",
   "Կենտրոնական բանկը փոփոխել է ռեպո գործառնությունների համար պարտատոմսերի ընդունելիության չափանիշները",
-  "⚽ Ipswich Town FC 0–4 Chelsea FC"
+  "⚽ Ipswich Town FC 0–4 Chelsea FC",
+  "🤝 Newcastle United FC 2–2 Nottingham Forest FC",
+  "Կայծակնային շախմատի տղամարդկանց առաջնությունում աշխարհի չեմպիոնի կոչումը նվաճել է Մագնուս Կարլսենը"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,16 +3320,16 @@
   "Sputnik Արմենիա"
  ],
  "pending": {
-  "tg:fastsport_am/2361": {
-   "score": 7,
-   "since": 1798715117.5664287
-  },
   "tg:fastsport_am/2360": {
    "score": 7,
    "since": 1798715117.5664287
+  },
+  "Armsport.am:https://armsport.am/?p=617667": {
+   "score": 5,
+   "since": 1798716024.289907
   }
  },
- "last_post": 1798715130.003561,
+ "last_post": 1798716187.2570393,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
@@ -3337,5 +3337,5 @@
  "top_used": {
   "2026-12-31": 15
  },
- "last_sport": 1798715130.0035653
+ "last_sport": 1798716034.9983265
 }
