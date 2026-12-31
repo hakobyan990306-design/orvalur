@@ -1,17 +1,5 @@
 {
  "seen": [
-  "tg:twentyfournews/337048",
-  "168.am:https://168.am/?p=2542893",
-  "1in.am:https://www.1in.am/?p=3795046",
-  "News.am:https://news.am/hy/news/1083961",
-  "1in.am:https://www.1in.am/?p=3795043",
-  "tg:shamshyan_com/59291",
-  "tg:twentyfournews/337049",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/hradzgutjun-amn-i-sikhakan-tatsharum-7-mard-tuzhel-e-110856727.html",
-  "News.am:https://news.am/hy/video/1083963",
-  "Armsport.am:https://armsport.am/?p=617354",
-  "News.am:https://news.am/hy/news/1083970",
-  "Factor.am:https://factor.am/?p=1094458",
   "Aravot.am:https://www.aravot.am/?p=1602991",
   "168.am:https://168.am/?p=2542907",
   "1in.am:https://www.1in.am/?p=3795058",
@@ -2999,10 +2987,21 @@
   "tg:twentyfournews/337542",
   "Aravot.am:https://www.aravot.am/?p=1603476",
   "168.am:https://168.am/?p=2544616",
-  "Armsport.am:https://armsport.am/?p=617597"
+  "Armsport.am:https://armsport.am/?p=617597",
+  "tg:shamshyan_com/59438",
+  "tg:twentyfournews/337544",
+  "tg:RadarARM/84204",
+  "News.am:https://news.am/hy/news/1084565",
+  "Factor.am:https://factor.am/?p=1095388",
+  "168.am:https://168.am/?p=2529216",
+  "1in.am:https://www.1in.am/?p=3796112",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261231/amanvorja-hrashqn-apahvovvats-e-surenjany-kesoric-hetvo-teghumneri-tulacman-masin-110967137.html",
+  "News.am:https://news.am/hy/news/1084564",
+  "Factor.am:https://factor.am/?p=1095384",
+  "168.am:https://168.am/?p=2544605",
+  "News.am:https://news.am/hy/news/1084555"
  ],
  "titles": [
-  "Նավթի գներն աճել են",
   "Եվս 8 գոլ խփիր ու ավարտիր կարիերադ․ ինչ է առաջարկել Ջորջինան Ռոնալդուին և ինչ է պատասխանել պորտուգալացին",
   "Գերմանիայում քառահարկ բնակելի շենք է փլուզվել․ 2 մարդ զոհվել է, ևս 11-ն անհետ կորել են",
   "Մոսկվայում ձերբակալել են ՏՏ ընկերության ղեկավարի, որն աշխատել է Ուկրաինայի համար",
@@ -3301,7 +3300,8 @@
   "Անտոնիու Գուտերեշը լքել է ՄԱԿ-ի կենտրոնակայանը գլխավոր քարտուղարի պաշտոնում տասը տարի աշխատելուց հետո",
   "ՄԱԿ-ի գնահատմամբ՝ ծովում զոհվել է 4 400 միգրանտ",
   "Իրանի ռազմածովային ուժերը հայտնել են Հորմուզի նեղուցում մեկ օրվա ընթացքում վեցերորդ լցանավի՝ ականի վրա պայթելու մասին",
-  "Եկեք նաև դարպասներն ավելի լայն դարձնենք․ Կապելոն արձագանքել է Դել Պիերոյի առաջարկին"
+  "Եկեք նաև դարպասներն ավելի լայն դարձնենք․ Կապելոն արձագանքել է Դել Պիերոյի առաջարկին",
+  "WP. Թրամփը Թայվանը համարում է ԱՄՆ-ի և Չինաստանի հարաբերություններում լարվածություն առաջացնող գործոն"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798697716.3376985,
+ "last_post": 1798698617.9853776,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
