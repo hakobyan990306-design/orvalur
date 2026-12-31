@@ -1,20 +1,5 @@
 {
  "seen": [
-  "ena:6c1b1111d6fb",
-  "168.am:https://168.am/?p=2543221",
-  "Factor.am:https://factor.am/?p=1094530",
-  "Aravot.am:https://www.aravot.am/?p=1603039",
-  "168.am:https://168.am/?p=2543234",
-  "tg:shamshyan_com/59311",
-  "tg:twentyfournews/337117",
-  "tg:mil_armenia/20022",
-  "News.am:https://news.am/hy/news/1084035",
-  "Hetq:https://hetq.am/hy/article/186602",
-  "Factor.am:https://factor.am/?p=1094619",
-  "Aravot.am:https://www.aravot.am/?p=1603049",
-  "1in.am:https://www.1in.am/?p=3795164",
-  "tg:shamshyan_com/59310",
-  "tg:twentyfournews/337116",
   "tg:RadarARM/84098",
   "News.am:https://news.am/hy/news/1084039",
   "Hetq:https://hetq.am/hy/article/186601",
@@ -2999,11 +2984,24 @@
   "tg:shamshyan_com/59468",
   "News.am:https://news.am/hy/news/1084648",
   "News.am:https://news.am/hy/news/1084650",
-  "Armsport.am:https://armsport.am/?p=617658"
+  "Armsport.am:https://armsport.am/?p=617658",
+  "tg:twentyfournews/337617",
+  "tg:mil_armenia/20084",
+  "Armsport.am:https://armsport.am/?p=617674",
+  "Hetq:https://hetq.am/hy/article/186545",
+  "Aravot.am:https://www.aravot.am/?p=1603565",
+  "168.am:https://168.am/?p=2544697",
+  "1in.am:https://www.1in.am/?p=3796267",
+  "tg:twentyfournews/337616",
+  "News.am:https://news.am/hy/video/1084653",
+  "1in.am:https://www.1in.am/?p=3796227",
+  "1in.am:https://www.1in.am/?p=3796343",
+  "News.am:https://news.am/hy/news/1084627",
+  "tg:twentyfournews/337615",
+  "tg:shamshyan_com/59470",
+  "Factor.am:https://factor.am/?p=1095465"
  ],
  "titles": [
-  "Ստամբուլում 11 հարկանի շենքը փլուզվել է ավտոմայրուղու վրա",
-  "Իսրայելի ոստիկանությունը կձերբակալի «Մահ արաբներին» կարգախոսն օգտագործող անձանց",
   "Հայաստանում Ռուսաստանի դեսպանության նախկին խորհրդական-դեսպանորդը դարձել է Լիխտենշտեյնում ՌԴ դեսպան",
   "Երևանի քաղաքապետարանը «Ա1+»-ին պահանջել է 7 օրում ազատել զբաղեցրած տարածքը",
   "Շիրակի մարզպետը 585 մլն 912 հազար դրամ պարգևավճար է տվել աշխատակիցներին",
@@ -3301,7 +3299,9 @@
   "ՅՈՒՆԵՍԿՕ-ի Համաշխարհային ժառանգության նախնական ցանկում ընդգրկվել է «Արենի-1 (Թռչունների) քարանձավ",
   "Նախագահ Քոչարյանի առողջական վիճակում փոփոխություններ չկան. զարկերակային ճնշումը մինչ այս պահը շարունակում է կտրուկ տատանվել",
   "Մոնղոլիայում 11-ամյա տղան դարձել է բուդդայականների գերագույն հոգևոր առաջնորդը",
-  "Պոչետինոն կանչել է Ռեշֆորդին իր աշխատասենյակ․ հայտնի է՝ ինչի մասին են խոսել նրանք"
+  "Պոչետինոն կանչել է Ռեշֆորդին իր աշխատասենյակ․ հայտնի է՝ ինչի մասին են խոսել նրանք",
+  "Անօդաչու թռչող սարքը հարվածել է Սուդանի հյուրանոցներից մեկին․ զոհվել է Al Jazeera-ի օպերատորը",
+  "Երևանի Կիևյան փողոցում բազմաթիվ ծառեր են տապալվել"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,21 +3319,8 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {
-  "tg:shamshyan_com/59470": {
-   "score": 6,
-   "since": 1798723323.758504
-  },
-  "tg:twentyfournews/337615": {
-   "score": 6,
-   "since": 1798723323.758504
-  },
-  "1in.am:https://www.1in.am/?p=3796343": {
-   "score": 5,
-   "since": 1798723323.758504
-  }
- },
- "last_post": 1798723335.1031687,
+ "pending": {},
+ "last_post": 1798724477.7054584,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
