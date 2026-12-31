@@ -1,19 +1,5 @@
 {
  "seen": [
-  "News.am:https://news.am/hy/news/1083991",
-  "Factor.am:https://factor.am/?p=1094498",
-  "Aravot.am:https://www.aravot.am/?p=1603010",
-  "168.am:https://168.am/?p=2542987",
-  "1in.am:https://www.1in.am/?p=3795037",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/kremln-ardzaganqel-e-kubajin-hascvats-amn-i-harvatsin-110860415.html",
-  "tg:shamshyan_com/59296",
-  "tg:twentyfournews/337075",
-  "tg:factoram/76492",
-  "168.am:https://168.am/?p=2543013",
-  "tg:shamshyan_com/59295",
-  "tg:twentyfournews/337074",
-  "168.am:https://168.am/?p=2543010",
-  "tg:shamshyan_com/59294",
   "168.am:https://168.am/?p=2542983",
   "tg:shamshyan_com/59293",
   "digest:ena:86f5038d05c3",
@@ -2999,11 +2985,23 @@
   "Aravot.am:https://www.aravot.am/?p=1603498",
   "News.am:https://news.am/hy/news/1084588",
   "Hetq:https://hetq.am/hy/article/186538",
-  "News.am:https://news.am/hy/news/1084586"
+  "News.am:https://news.am/hy/news/1084586",
+  "tg:shamshyan_com/59450",
+  "tg:twentyfournews/337568",
+  "Armsport.am:https://armsport.am/?p=617638",
+  "News.am:https://news.am/hy/news/1084592",
+  "Factor.am:https://factor.am/?p=1095406",
+  "Aravot.am:https://www.aravot.am/?p=1603504",
+  "168.am:https://168.am/?p=2538271",
+  "1in.am:https://www.1in.am/?p=3796151",
+  "tg:shamshyan_com/59449",
+  "tg:twentyfournews/337567",
+  "News.am:https://news.am/hy/video/1084598",
+  "News.am:https://news.am/hy/news/1084596",
+  "Hetq:https://hetq.am/hy/article/186541",
+  "Hetq:https://hetq.am/hy/article/186542"
  ],
  "titles": [
-  "🟨 Երևանի նախկին քաղաքապետ Տ.Մ.-ն [Տարոն Մարգարյան] օտարման ոչ ենթակա 3 հողակտորներն օտարել է ֆիզիկական անձանց: ",
-  "Հայաստանում սննդամթերքի և խմիչքների արտադրության ծավալն աճել է 8,3 տոկոսով․ Պապոյան",
   "Մեր սցենարն այնպիսին է, որ չեն հանվելու ռուսական սահմանափակումները. Կհանվեն՝ ավելի լավ, դրանք այլևս կարևոր չեն. Պապոյան",
   "«Դա պետք է ունենար իդեալական ինքնասպանության տեսք»․ Աննա Հակոբյանն իր դեմ մահափորձի մասին",
   "Ռուսաստանը սպառնացել է հարվածներ հասցնել Լեհաստանին և Ռումինիային",
@@ -3301,7 +3299,9 @@
   "ՊԵԿ-ը ադամանդների 721 մլն դրամի ստվերային շրջանառություն է բացահայտել",
   "Հորմուզի նեղուցում գիշերը յոթ տանկեր է պայթել",
   "Հայաստանում գրանցված աշխատատեղերի նոր ռեկորդ է արձանագրվել",
-  "Պենտագոնը Թուրքիայից մանրամասներ է ակնկալում Ս-400 համակարգերի դուրսբերման վերաբերյալ"
+  "Պենտագոնը Թուրքիայից մանրամասներ է ակնկալում Ս-400 համակարգերի դուրսբերման վերաբերյալ",
+  "Հայաստանից ցորենի արտահանման արգելքը կերկարաձգվի",
+  "Անհայտ կորած քաղաքացիական անձանց ընտանիքները միանվագ կստանան 3 միլիոն 600 հազար դրամ, որից հետո աջակցությունը կդադարեցվի"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,13 +3320,13 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798706395.9877753,
+ "last_post": 1798707011.074527,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
  },
  "top_used": {
-  "2026-12-31": 13
+  "2026-12-31": 14
  },
  "last_sport": 1798703686.420831
 }
