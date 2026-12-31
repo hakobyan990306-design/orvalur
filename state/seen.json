@@ -1,18 +1,5 @@
 {
  "seen": [
-  "ena:28e7d6700a55",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/amn-zui-het-gvortsakcutjunn-anpataskhan-chi-mna-ihpkn-zgushacrel-e-lcanaverin-110869243.html",
-  "168.am:https://168.am/?p=2543245",
-  "tg:shamshyan_com/59312",
-  "tg:twentyfournews/337123",
-  "Factor.am:https://factor.am/?p=1094600",
-  "168.am:https://168.am/?p=2543272",
-  "1in.am:https://www.1in.am/?p=3795209",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/baqun-azat-e-ardzakel-peterburgci-usanvogh-dmitri--fjvodvorvovin-rusastani-agn-110870338.html",
-  "tg:twentyfournews/337122",
-  "News.am:https://news.am/hy/news/1084047",
-  "Aravot.am:https://www.aravot.am/?p=1603065",
-  "168.am:https://168.am/?p=2543226",
   "1in.am:https://www.1in.am/?p=3794977",
   "tg:twentyfournews/337121",
   "168.am:https://168.am/?p=2543288",
@@ -2999,12 +2986,22 @@
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261231/hh-3-rd-u-4-rd-nakhagahnern-amanvorja-ugherdzner-en-hghel-110985171.html",
   "News.am:https://news.am/hy/news/1084666",
   "tg:fastsport_am/2369",
-  "Aravot.am:https://www.aravot.am/?p=1603578"
+  "Aravot.am:https://www.aravot.am/?p=1603578",
+  "tg:twentyfournews/337626",
+  "Armsport.am:https://armsport.am/?p=617653",
+  "News.am:https://news.am/hy/news/1084672",
+  "Factor.am:https://factor.am/?p=1095478",
+  "Aravot.am:https://www.aravot.am/?p=1603583",
+  "168.am:https://168.am/?p=2544737",
+  "1in.am:https://www.1in.am/?p=3796258",
+  "News.am:https://news.am/hy/video/1084670",
+  "168.am:https://168.am/?p=2544695",
+  "1in.am:https://www.1in.am/?p=3796264",
+  "tg:shamshyan_com/59473",
+  "tg:fastsport_am/2367",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261231/khapanvats-hartak-anpataskhan-zanger-inchpes-e-mqts-n-ardaracnum-hajpasi-ashkhatanqy-110958802.html"
  ],
  "titles": [
-  "Լեհաստանի վարչապետը զգուշացրել է ՆԱՏՕ-ի դաշնակիցներին պառակտելու Ռուսաստանի փորձերի մասին",
-  "Թրամփը սաստկացրել է ներգաղթյալների որսը. ICE-ի կենտրոններում մահերի թիվը հասել է պատմական առավելագույնի. The Guardian",
-  "Թրամփը նշել է Իրանի հետ հակամարտությունը դադարեցնելու պայմանը",
   "Ոստիկանությունը հանցագործության մասին հաղորդում է ներկայացրել ՔՊ-ական նախկին պաշտոնյաների մասնակցությամբ դեպքի փաստով",
   "Թմրամիջոցների դեմ պայքարող ոստիկանին մեղադրում են թմրամիջոց վաճառելու մեջ",
   "Բարսելոնայի առաջատարը վերադարձել է կատալոնական դերբիից առաջ",
@@ -3301,7 +3298,10 @@
   "Դատախազության միլիարդանոց զեղչը․ հաշտության գինը՝ 1,6 միլիարդ",
   "Լգովում Ուկրաինայի ԶՈւ-ի հարվածից զոհված ոստիկանների թվում 3 բազմազավակ մայր կա",
   "Ջեյմի Կարագերը քննադատել է «Լիվերպուլին»՝ 5-2 հաշվով հաղթանակից հետո",
-  "Գալիք տարին մեկնարկում ենք բնապահպանական կարևոր բարեփոխմամբ՝ պոլիէթիլենային տոպրակների և մեկանգամյա օգտագործման պլաստիկե սպասքի շրջանառության սահմանափակումներով. Համբարձում Մաթևոսյան"
+  "Գալիք տարին մեկնարկում ենք բնապահպանական կարևոր բարեփոխմամբ՝ պոլիէթիլենային տոպրակների և մեկանգամյա օգտագործման պլաստիկե սպասքի շրջանառության սահմանափակումներով. Համբարձում Մաթևոսյան",
+  "Արտակարգ դեպք՝ Լոռու մարզում. ոստիկանության ծառայողը հրազենային վնասվածքով տեղափոխվել է «Վանաձոր» բժշկական կենտրոն. բժիշկների շնորհիվ հնարավոր է եղել նրա կյանքը փրկել",
+  "Պրեմիեր լիգայի հանձնաժողովը Մագուայրի 11-մետրանոցը սխալ է որակել",
+  "Խափանված հարթակ, անպատասխան զանգեր. ինչպես է ՄՔԾ-ն արդարացնում «ՀայՓասի» աշխատանքը"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,16 +3320,12 @@
   "Sputnik Արմենիա"
  ],
  "pending": {
-  "tg:fastsport_am/2367": {
-   "score": 5,
-   "since": 1798729729.3004036
-  },
   "tg:fastsport_am/2366": {
    "score": 5,
    "since": 1798729729.3004036
   }
  },
- "last_post": 1798729926.006337,
+ "last_post": 1798731086.9108355,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
@@ -3337,5 +3333,5 @@
  "top_used": {
   "2026-12-31": 15
  },
- "last_sport": 1798729742.001207
+ "last_sport": 1798730846.0375555
 }
