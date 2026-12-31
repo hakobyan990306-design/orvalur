@@ -1,16 +1,5 @@
 {
  "seen": [
-  "News.am:https://news.am/hy/news/1084031",
-  "Hetq:https://hetq.am/hy/article/186545",
-  "1in.am:https://www.1in.am/?p=3795206",
-  "tg:shamshyan_com/59308",
-  "tg:twentyfournews/337108",
-  "168.am:https://168.am/?p=2543216",
-  "1in.am:https://www.1in.am/?p=3795121",
-  "tg:twentyfournews/337107",
-  "168.am:https://168.am/?p=2543182",
-  "digest:ena:7822136de3fe",
-  "ena:7822136de3fe",
   "ena:6c1b1111d6fb",
   "168.am:https://168.am/?p=2543221",
   "Factor.am:https://factor.am/?p=1094530",
@@ -2999,10 +2988,20 @@
   "Factor.am:https://factor.am/?p=1095462",
   "News.am:https://news.am/hy/news/1084606",
   "News.am:https://news.am/hy/news/1084645",
-  "News.am:https://news.am/hy/news/1084644"
+  "News.am:https://news.am/hy/news/1084644",
+  "News.am:https://news.am/hy/news/1084652",
+  "Aravot.am:https://www.aravot.am/?p=1603562",
+  "168.am:https://168.am/?p=2544720",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261231/2027-tvakany-shat-burn-qaghaqakan-tari-e-linelu-ishkhan-saghateljan-110948902.html",
+  "tg:shamshyan_com/59469",
+  "News.am:https://news.am/hy/news/1084651",
+  "Aravot.am:https://www.aravot.am/?p=1603560",
+  "tg:shamshyan_com/59468",
+  "News.am:https://news.am/hy/news/1084648",
+  "News.am:https://news.am/hy/news/1084650",
+  "Armsport.am:https://armsport.am/?p=617658"
  ],
  "titles": [
-  "Մեծ Բրիտանիան հայտարարել է, որ Կուբայում ԱՄՆ-ի գործողությանն աջակցելու հիմքեր չկան",
   "Ստամբուլում 11 հարկանի շենքը փլուզվել է ավտոմայրուղու վրա",
   "Իսրայելի ոստիկանությունը կձերբակալի «Մահ արաբներին» կարգախոսն օգտագործող անձանց",
   "Հայաստանում Ռուսաստանի դեսպանության նախկին խորհրդական-դեսպանորդը դարձել է Լիխտենշտեյնում ՌԴ դեսպան",
@@ -3301,7 +3300,8 @@
   "Մինչ Հայաստանը նախագծում է TRIPP-ը, Բաքուն ու Աստանան սահմանում են խաղի կանոնները",
   "ՅՈՒՆԵՍԿՕ-ի Համաշխարհային ժառանգության նախնական ցանկում ընդգրկվել է «Արենի-1 (Թռչունների) քարանձավ",
   "Նախագահ Քոչարյանի առողջական վիճակում փոփոխություններ չկան. զարկերակային ճնշումը մինչ այս պահը շարունակում է կտրուկ տատանվել",
-  "Մոնղոլիայում 11-ամյա տղան դարձել է բուդդայականների գերագույն հոգևոր առաջնորդը"
+  "Մոնղոլիայում 11-ամյա տղան դարձել է բուդդայականների գերագույն հոգևոր առաջնորդը",
+  "Պոչետինոն կանչել է Ռեշֆորդին իր աշխատասենյակ․ հայտնի է՝ ինչի մասին են խոսել նրանք"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,8 +3319,21 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {},
- "last_post": 1798721501.0018604,
+ "pending": {
+  "tg:shamshyan_com/59470": {
+   "score": 6,
+   "since": 1798723323.758504
+  },
+  "tg:twentyfournews/337615": {
+   "score": 6,
+   "since": 1798723323.758504
+  },
+  "1in.am:https://www.1in.am/?p=3796343": {
+   "score": 5,
+   "since": 1798723323.758504
+  }
+ },
+ "last_post": 1798723335.1031687,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
@@ -3328,5 +3341,5 @@
  "top_used": {
   "2026-12-31": 15
  },
- "last_sport": 1798718269.11981
+ "last_sport": 1798723335.1031744
 }
