@@ -1,25 +1,5 @@
 {
  "seen": [
-  "168.am:https://168.am/?p=2543061",
-  "168.am:https://168.am/?p=2543097",
-  "168.am:https://168.am/?p=2543078",
-  "168.am:https://168.am/?p=2543086",
-  "168.am:https://168.am/?p=2543091",
-  "tg:twentyfournews/337093",
-  "tg:RadarARM/84095",
-  "News.am:https://news.am/hy/news/1083931",
-  "Factor.am:https://factor.am/?p=1094568",
-  "Aravot.am:https://www.aravot.am/?p=1603018",
-  "1in.am:https://www.1in.am/?p=3794992",
-  "tg:twentyfournews/337092",
-  "168.am:https://168.am/?p=2543051",
-  "tg:twentyfournews/337091",
-  "News.am:https://news.am/hy/news/1084013",
-  "168.am:https://168.am/?p=2543125",
-  "tg:twentyfournews/337090",
-  "News.am:https://news.am/hy/news/1084012",
-  "168.am:https://168.am/?p=2543047",
-  "Armsport.am:https://armsport.am/?p=617365",
   "News.am:https://news.am/hy/news/1084011",
   "Factor.am:https://factor.am/?p=1094563",
   "168.am:https://168.am/?p=2543107",
@@ -2999,10 +2979,29 @@
   "1in.am:https://www.1in.am/?p=3796189",
   "tg:twentyfournews/337592",
   "1in.am:https://www.1in.am/?p=3796192",
-  "Factor.am:https://factor.am/?p=1095448"
+  "Factor.am:https://factor.am/?p=1095448",
+  "tg:twentyfournews/337596",
+  "News.am:https://news.am/hy/news/1084492",
+  "Hetq:https://hetq.am/hy/article/186640",
+  "Factor.am:https://factor.am/?p=1092390",
+  "Aravot.am:https://www.aravot.am/?p=1603522",
+  "168.am:https://168.am/?p=2544645",
+  "1in.am:https://www.1in.am/?p=3796210",
+  "tg:fastsport_am/2364",
+  "tg:twentyfournews/337595",
+  "News.am:https://news.am/hy/video/1084623",
+  "Factor.am:https://factor.am/?p=1095450",
+  "168.am:https://168.am/?p=2544663",
+  "1in.am:https://www.1in.am/?p=3796213",
+  "tg:fastsport_am/2363",
+  "tg:twentyfournews/337594",
+  "News.am:https://news.am/hy/video/1084622",
+  "1in.am:https://www.1in.am/?p=3796185",
+  "tg:fastsport_am/2362",
+  "News.am:https://news.am/hy/video/1084621",
+  "tg:fastsport_am/2365"
  ],
  "titles": [
-  "Պապոյան. Այս տարվա 11 ամսում 15.4 %-ով ավելի գինի է արտահանվել, քան ողջ 2020թ.-ին",
   "‼️‼️‼️Նիկոլ Փաշինյանի որոշմամբ ՍԱՏՄ ղեկավար Տիգրան Պետրոսյանը և իր տեղակալ Արա Եղոյանը ազատվել են աշխատանքից։",
   "Հերթական ողբերգական դեպքը՝ Կոտայքի մարզում. «Բաղրամյանշին» ԲԲԸ-ի էլեկտրիկը վերամբարձ կռունկից վայր է ընկել և տեղում մահացել․ ժամանել են Կոտայքի ոստիկանապետն ու Աբովյանի քննչական բաժնի պետը",
   "«Մեղադրանքն ամբողջությամբ հերյուրանք է»․ Սամվել Կարապետյանի գործով նախաքննությունն ավարտվել է. «Փաստինֆո»",
@@ -3301,7 +3300,8 @@
   "WSJ․ ԱՄՆ-ն սկսել է ուսումնասիրել ռուսական ԱԹՍ-ները՝ իր միջուկային օբյեկտները պաշտպանելու համար",
   "Կազանում հրդեհ է բռնկվել պոլիէթիլենի արտադրության և պահեստավորման պահեստում, հայտնում է Թաթարստանի դատախազությունը։",
   "Հրանտ Դինքի սպանության առեղծվածային 2,6 վայրկյանը",
-  "Կենտրոնական բանկը փոփոխել է ռեպո գործառնությունների համար պարտատոմսերի ընդունելիության չափանիշները"
+  "Կենտրոնական բանկը փոփոխել է ռեպո գործառնությունների համար պարտատոմսերի ընդունելիության չափանիշները",
+  "⚽ Ipswich Town FC 0–4 Chelsea FC"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,8 +3319,17 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {},
- "last_post": 1798713630.966667,
+ "pending": {
+  "tg:fastsport_am/2361": {
+   "score": 7,
+   "since": 1798715117.5664287
+  },
+  "tg:fastsport_am/2360": {
+   "score": 7,
+   "since": 1798715117.5664287
+  }
+ },
+ "last_post": 1798715130.003561,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
@@ -3328,5 +3337,5 @@
  "top_used": {
   "2026-12-31": 15
  },
- "last_sport": 1798712837.1510344
+ "last_sport": 1798715130.0035653
 }
