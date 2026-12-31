@@ -1,17 +1,5 @@
 {
  "seen": [
-  "tg:mil_armenia/20037",
-  "News.am:https://news.am/hy/news/1084010",
-  "Aravot.am:https://www.aravot.am/?p=1603013",
-  "168.am:https://168.am/?p=2543104",
-  "1in.am:https://www.1in.am/?p=3794980",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/uzhi-tsragrvats-ev-chartvonvats-kirarum-rd-agnn-datapartel-e-kubaji-dem-amerikjan-harvatsnery-110862876.html",
-  "tg:twentyfournews/337088",
-  "News.am:https://news.am/hy/news/1083934",
-  "168.am:https://168.am/?p=2543102",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/krkin-mijadep-e-eghel-erusaghemum-hrean-tqel-e-surb-hakvob-vanqi-ughghutjamb-110862543.html",
-  "News.am:https://news.am/hy/news/1084009",
-  "168.am:https://168.am/?p=2543100",
   "168.am:https://168.am/?p=2543061",
   "168.am:https://168.am/?p=2543097",
   "168.am:https://168.am/?p=2543078",
@@ -2999,12 +2987,21 @@
   "Hetq:https://hetq.am/hy/article/186544",
   "News.am:https://news.am/hy/news/1084613",
   "Armsport.am:https://armsport.am/?p=617645",
-  "News.am:https://news.am/hy/news/1084601"
+  "News.am:https://news.am/hy/news/1084601",
+  "tg:twentyfournews/337593",
+  "News.am:https://news.am/hy/news/1084619",
+  "Aravot.am:https://www.aravot.am/?p=1603520",
+  "168.am:https://168.am/?p=2540566",
+  "1in.am:https://www.1in.am/?p=3796198",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261231/mvoskvan-ev-kievy-anckacrel-en-gerineri-amenakhvoshvor-pvokhanakman-ezrapakich-puly-110975767.html",
+  "News.am:https://news.am/hy/news/1084616",
+  "tg:twentyfournews/337591",
+  "1in.am:https://www.1in.am/?p=3796189",
+  "tg:twentyfournews/337592",
+  "1in.am:https://www.1in.am/?p=3796192",
+  "Factor.am:https://factor.am/?p=1095448"
  ],
  "titles": [
-  "Իլոն Մասկը՝ Օլդ Թրաֆորդի փրկի՞չ․ միլիարդատերը կարող է ֆինանսավորել ՄՅՈւ-ին",
-  "❗️Դատավորների միության ժողովը տապալվում է։ Շուրջ 230 դատավոր եւ ոչ դատավոր անդամի ծանուցում",
-  "Թրամփը նախապես Պուտինին չի տեղեկացրել Կուբային հարվածելու ծրագրերի մասին",
   "Պապոյան. Այս տարվա 11 ամսում 15.4 %-ով ավելի գինի է արտահանվել, քան ողջ 2020թ.-ին",
   "‼️‼️‼️Նիկոլ Փաշինյանի որոշմամբ ՍԱՏՄ ղեկավար Տիգրան Պետրոսյանը և իր տեղակալ Արա Եղոյանը ազատվել են աշխատանքից։",
   "Հերթական ողբերգական դեպքը՝ Կոտայքի մարզում. «Բաղրամյանշին» ԲԲԸ-ի էլեկտրիկը վերամբարձ կռունկից վայր է ընկել և տեղում մահացել․ ժամանել են Կոտայքի ոստիկանապետն ու Աբովյանի քննչական բաժնի պետը",
@@ -3301,7 +3298,10 @@
   "Անահիտ Հարությունյանը՝ Իսպանիայի Թագավորությունում ՀՀ արտակարգ և լիազոր դեսպան",
   "Արմավիրի մարզում բախվել են Changan Deepal-ը և Opel Astra-ն. վերջինիս վարորդի վիճակը ծանր է",
   "Ռոնալդուն նշել է գլխավոր որակը, որն անհրաժեշտ է որդուն ֆուտբոլում հաջողության հասնելու համար",
-  "WSJ․ ԱՄՆ-ն սկսել է ուսումնասիրել ռուսական ԱԹՍ-ները՝ իր միջուկային օբյեկտները պաշտպանելու համար"
+  "WSJ․ ԱՄՆ-ն սկսել է ուսումնասիրել ռուսական ԱԹՍ-ները՝ իր միջուկային օբյեկտները պաշտպանելու համար",
+  "Կազանում հրդեհ է բռնկվել պոլիէթիլենի արտադրության և պահեստավորման պահեստում, հայտնում է Թաթարստանի դատախազությունը։",
+  "Հրանտ Դինքի սպանության առեղծվածային 2,6 վայրկյանը",
+  "Կենտրոնական բանկը փոփոխել է ռեպո գործառնությունների համար պարտատոմսերի ընդունելիության չափանիշները"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798712962.6113262,
+ "last_post": 1798713630.966667,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
