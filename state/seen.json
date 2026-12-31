@@ -1,10 +1,5 @@
 {
  "seen": [
-  "tg:shamshyan_com/59289",
-  "tg:twentyfournews/337046",
-  "tg:RadarARM/84085",
-  "tg:mil_armenia/20019",
-  "tg:fastsportstv/27296",
   "News.am:https://news.am/hy/news/1083962",
   "Aravot.am:https://www.aravot.am/?p=1602974",
   "168.am:https://168.am/?p=2542879",
@@ -2999,12 +2994,14 @@
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261231/rusastani-ev-ukrainaji-mijev-48-zhamja-amanvorja-zinadadarn-uzhi-mej-e-mtel-kesgisherin-110964614.html",
   "tg:twentyfournews/337538",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261231/hajastani-arandzin-shrjannerum-dzjun-buq-ev-marakhugh-e-spasvum-eghanaki-tesutjun-110941726.html",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261231/rvobert-qvocharjani-arvoghjutjan-pahpanman-iravunqi-harcy-gtnvum-e-mip-i-ushadrutjan-nerqvo-110964454.html"
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261231/rvobert-qvocharjani-arvoghjutjan-pahpanman-iravunqi-harcy-gtnvum-e-mip-i-ushadrutjan-nerqvo-110964454.html",
+  "tg:RadarARM/84202",
+  "News.am:https://news.am/hy/news/1084558",
+  "tg:twentyfournews/337540",
+  "News.am:https://news.am/hy/news/1084557",
+  "News.am:https://news.am/hy/news/1084556"
  ],
  "titles": [
-  "Անդրեասյանն այցելել է Հայոց ցեղասպանության զոհերի հուշահամալիր․ ամփոփվել են կատարված աշխատանքները",
-  "Անհնար է խոսել երկրի զարգացման մասին, երբ մայրաքաղաքը խեղդվում է. Գոհար Ղումաշյան",
-  "Լավրովը շուտով կայցելի Ադրբեջան",
   "Եթե Մարգարայի անցակետն ամբողջությամբ պատրաստ է, ապա ինչո՞ւ է անհրաժեշտ քննարկել դրա տեղափոխման հնարավորությունը. «Ժողովուրդ»",
   "Հորմուզի նեղուցում 3 նավթային լցանավ է պայթել",
   "Նավթի գներն աճել են",
@@ -3301,7 +3298,10 @@
   "Թուրքիայում զբոսաշրջիկներ տեղափոխող ավտոբուսի վթարի հետևանքով զոհվել է 23 մարդ, ևս 25-ը վիրավորվել են, հայտնում են տեղական լրատվամիջոցները։",
   "Ռոնալդոն և Կառլոսը դարձել են բրազիլական ակումբի համասեփականատերեր",
   "Կիբեռանվտանգության սպառնալիքների պատճառով Նիդեռլանդներում բանկերը սահմանափակել է ծառայությունները",
-  "Առաջարկ, որը կարող է փոխել ֆուտբոլի պատմությունը. Սիմեոնեն՝ ռեկորդային սցենարի կենտրոնում"
+  "Առաջարկ, որը կարող է փոխել ֆուտբոլի պատմությունը. Սիմեոնեն՝ ռեկորդային սցենարի կենտրոնում",
+  "Արգենտինայում ծայրահեղ շոգի հետևանքով առնվազն 50 մարդ է մահացել",
+  "Անտոնիու Գուտերեշը լքել է ՄԱԿ-ի կենտրոնակայանը գլխավոր քարտուղարի պաշտոնում տասը տարի աշխատելուց հետո",
+  "ՄԱԿ-ի գնահատմամբ՝ ծովում զոհվել է 4 400 միգրանտ"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,8 +3319,17 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {},
- "last_post": 1798693132.9508169,
+ "pending": {
+  "News.am:https://news.am/hy/video/1084560": {
+   "score": 5,
+   "since": 1798694948.0463676
+  },
+  "News.am:https://news.am/hy/news/1084554": {
+   "score": 6,
+   "since": 1798694948.0463676
+  }
+ },
+ "last_post": 1798695314.8608503,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
