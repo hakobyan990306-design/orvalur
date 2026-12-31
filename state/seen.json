@@ -1,19 +1,5 @@
 {
  "seen": [
-  "tg:RadarARM/84094",
-  "Aravot.am:https://www.aravot.am/?p=1603015",
-  "168.am:https://168.am/?p=2543034",
-  "1in.am:https://www.1in.am/?p=3795082",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/akumbneri-vra-tshnshum-e-gvortsadrvel-gevvorg-ghazarjany-hff-nakhagah-chyntrvelu-masin-110862193.html",
-  "tg:twentyfournews/337085",
-  "News.am:https://news.am/hy/news/1083936",
-  "News.am:https://news.am/hy/news/1084002",
-  "News.am:https://news.am/hy/news/1084005",
-  "News.am:https://news.am/hy/video/1084003",
-  "Hetq:https://hetq.am/hy/article/186544",
-  "Factor.am:https://factor.am/?p=1094528",
-  "tg:shamshyan_com/59302",
-  "tg:twentyfournews/337087",
   "168.am:https://168.am/?p=2543065",
   "1in.am:https://www.1in.am/?p=3795095",
   "News.am:https://news.am/hy/news/1084008",
@@ -2999,12 +2985,23 @@
   "tg:twentyfournews/337581",
   "168.am:https://168.am/?p=2544661",
   "Factor.am:https://factor.am/?p=1095433",
-  "tg:twentyfournews/337580"
+  "tg:twentyfournews/337580",
+  "tg:twentyfournews/337587",
+  "News.am:https://news.am/hy/news/1084600",
+  "Factor.am:https://factor.am/?p=1095439",
+  "168.am:https://168.am/?p=2544665",
+  "1in.am:https://www.1in.am/?p=3796163",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261231/trampn-argelel-e-minchev-2042-tvakany-rd-ic-ev-chinastanic-avtvomeqenaner-nermutsumel-110974396.html",
+  "tg:twentyfournews/337586",
+  "News.am:https://news.am/hy/news/1084610",
+  "Factor.am:https://factor.am/?p=1095435",
+  "168.am:https://168.am/?p=2544681",
+  "tg:twentyfournews/337585",
+  "Hetq:https://hetq.am/hy/article/186543",
+  "tg:twentyfournews/337584",
+  "News.am:https://news.am/hy/news/1084599"
  ],
  "titles": [
-  "Ճապոնիայում մահապատժի են ենթարկել 19 մարդու սպանած տղամարդուն․ BILD",
-  "Հայ-ադրբեջանական կարգավորման հիմնական սկզբունքները սահմանվել են մեր մասնակցությամբ․ ՌԴ ԱԳՆ",
-  "«Այս պահին տուգանքի չափը 5000 դրամ է, հունվարի 1-ից ուժի մեջ կմտի 40.000 դրամ տուգանքը և 1 տուգանային միավոր». ՆԳՆ խոսնակ",
   "Ռուսաստանն ու Ուկրաինան գերիների նոր փոխանակում կանցկացնեն «700-ը՝ 700-ի դիմաց» բանաձևով",
   "ՍԱՏՄ ղեկավար Տիգրան Պետրոսյանն ազատման դիմում է ներկայացրել",
   "Կուբայի անօդաչու թռչող սարքերը կարող էին հասնել Ֆլորիդա. NY Post",
@@ -3301,7 +3298,10 @@
   "Թրամփն արգելել է դրամական փոխանցումները Սոմալի",
   "Եվրոպան չի մասնակցի ԱՄԷ-ում կայանալիք Ուկրաինայի հարցով բանակցությունների հաջորդ փուլին",
   "Ձյուն է սպասվում. առաջիկա օրերի եղանակի կանխատեսումը",
-  "2026 թ․ հարկային եկամուտները կհասնեն 3 տրլն 92 մլրդ դրամի․ ՊԵԿ նախագահ"
+  "2026 թ․ հարկային եկամուտները կհասնեն 3 տրլն 92 մլրդ դրամի․ ՊԵԿ նախագահ",
+  "Տիգրան Մկրտչյանը՝ Արգենտինայում ՀՀ արտակարգ և լիազոր դեսպան",
+  "Ռուսաստանը և Ուկրաինան ռազմագերիների փոխանակում են իրականացրել 350-ը 350-ի դիմաց սկզբունքով, հայտնել են ՌԴ Պաշտպանության նախարարությունից:",
+  "ԱՄՆ-ն պետք է անհապաղ դադարեցնի Կուբայի դեմ ռազմական գործողությունները. Չինաստանի ՊՆ"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798711021.4009862,
+ "last_post": 1798711774.11986,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
