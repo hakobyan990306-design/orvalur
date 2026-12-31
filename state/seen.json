@@ -1,14 +1,5 @@
 {
  "seen": [
-  "News.am:https://news.am/hy/news/1083965",
-  "News.am:https://news.am/hy/news/1083971",
-  "tg:twentyfournews/337055",
-  "1in.am:https://www.1in.am/?p=3795061",
-  "tg:twentyfournews/337063",
-  "News.am:https://news.am/hy/news/1083973",
-  "Aravot.am:https://www.aravot.am/?p=1603000",
-  "1in.am:https://www.1in.am/?p=3795067",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/tehrany-datapartum-e-kubajin-amn-i-harvatsy-irani-agn-110857937.html",
   "tg:twentyfournews/337062",
   "Factor.am:https://factor.am/?p=1094479",
   "168.am:https://168.am/?p=2542940",
@@ -2999,10 +2990,18 @@
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261231/trampy-ditarkum-e-iranin-nvor-masshtabajin-harvatsner-hascnelu-hnaravvorutjuny-nyt-110967936.html",
   "tg:shamshyan_com/59439",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261231/lgvovi-vra-ukrainaji-zu-i-hardzakman-hetevanqvov-zvohvatsneri-tivy-hasel-e-19-i-110968167.html",
-  "Armsport.am:https://armsport.am/?p=617626"
+  "Armsport.am:https://armsport.am/?p=617626",
+  "tg:twentyfournews/337549",
+  "Factor.am:https://factor.am/?p=1095395",
+  "Aravot.am:https://www.aravot.am/?p=1603484",
+  "168.am:https://168.am/?p=2544626",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261231/inchvov-e-hajastany-gravum-rusastanci-zbvosashrjiknerin-pvordzageti-ditarkumnery-110865352.html",
+  "tg:twentyfournews/337548",
+  "News.am:https://news.am/hy/news/1084571",
+  "tg:shamshyan_com/59442",
+  "News.am:https://news.am/hy/news/1084572"
  ],
  "titles": [
-  "Աշխատանքից ազատվելու դեպքում քաղաքացին պարտավոր կլինի ինքնուրույն վճարել առողջության համընդհանուր ապահովագրության վճարը",
   "🇦🇲🇮🇷Դեկտեմբերի 29-ին ընդունել եմ ՀՀ-ում ԻԻՀ արտակարգ և լիազոր դեսպան Խալիլ Շիրղոլամիին և պաշտպանության հարցերով կցորդ, գնդապետ Մոհամմադ Նաջաֆիին։",
   "🟨 Կուբայի նախկին նախագահ, 95-ամյա Ռաուլ Կաստրոն հանձնարարել է իր ընտանիքի անդամներին սպանել իրեն, եթե ամերիկյան զորքերը ներխուժեն Կուբա, որպեսզի չգերեվարվի։",
   "136 կգ սիգ ձուկ որսալու համար մեկ անձի են ձերբակալել",
@@ -3301,7 +3300,8 @@
   "WP. Թրամփը Թայվանը համարում է ԱՄՆ-ի և Չինաստանի հարաբերություններում լարվածություն առաջացնող գործոն",
   "Թրամփը դիտարկում է Իրանին նոր մասշտաբային հարվածներ հասցնելու հնարավորությունը. NYT",
   "Խոշոր ավտովթար՝ Արագածոտնի մարզում․ Հարթավան և Շենավան գյուղերի խաչմերուկում ճակատ-ճակատի բախվել են «Mercedes Sprinter»-ը և «Kia Stinger»-ը․ կան վիրավորներ․ ՖՈՏՈՌԵՊՈՐՏԱԺ, ՏԵՍԱՆՅՈւԹ",
-  "Պաշտոնական․ Իտալիայի հավաքականի հարձակվողը փոխեց ակումբը"
+  "Պաշտոնական․ Իտալիայի հավաքականի հարձակվողը փոխեց ակումբը",
+  "Չզբաղվել բացօթյա առևտրով, բացառել ժամկետանց սննդամթերքի իրացումը. քաղաքապետարանը տոնական օրերին ևս վերահսկելու է"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798699939.4668653,
+ "last_post": 1798700437.9980667,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
