@@ -1,13 +1,5 @@
 {
  "seen": [
-  "1in.am:https://www.1in.am/?p=3795322",
-  "Armsport.am:https://armsport.am/?p=617453",
-  "1in.am:https://www.1in.am/?p=3795325",
-  "tg:twentyfournews/337190",
-  "News.am:https://news.am/hy/news/1084114",
-  "1in.am:https://www.1in.am/?p=3795349",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261229/qarsitneri-khist-pahanjy-hhum-khndirner-e-berel-inch-e-arajarkum-pvordzagety-110789996.html",
-  "tg:twentyfournews/337189",
   "1in.am:https://www.1in.am/?p=3795346",
   "News.am:https://news.am/hy/news/1084111",
   "News.am:https://news.am/hy/news/1084112",
@@ -2999,10 +2991,17 @@
   "News.am:https://news.am/hy/news/1084780",
   "Hetq:https://hetq.am/hy/article/186555",
   "tg:twentyfournews/337711",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20270101/dzjan-teghumnery-khndirner-en-arajacrel-zvartnvocum-chverteri-grafiky-khakhtvel-e-110996703.html"
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20270101/dzjan-teghumnery-khndirner-en-arajacrel-zvartnvocum-chverteri-grafiky-khakhtvel-e-110996703.html",
+  "tg:twentyfournews/337715",
+  "Factor.am:https://factor.am/?p=1095548",
+  "Aravot.am:https://www.aravot.am/?p=1603657",
+  "1in.am:https://www.1in.am/?p=3796422",
+  "tg:twentyfournews/337714",
+  "News.am:https://news.am/hy/news/1084739",
+  "News.am:https://news.am/hy/news/1081763",
+  "tg:factoram/76554"
  ],
  "titles": [
-  "🟨 Հնդկաստանի հյուսիսում առատ ձյան պատճառով մահացել է 27 մարդ։ Նրանցից 23-ը ձնահոսքի տակ են մնացել։",
   "Ի՞նչ գրաֆիկով է աշխատելու Երևանի հասարակական տրանսպորտը տոնական օրերին",
   "Լավրով․ Ռուսաստանը, Ադրբեջանը և կասպյան մյուս երկրները դեմ են ԱՄՆ-ի գործողություններին",
   "Վիճաբանության ընթացքում որդին վնասել է ամուսիններին․ նա ձերբակալվել է",
@@ -3301,7 +3300,8 @@
   "Արտակ Բեգլարյանը ՔՊ-ական Արմեն Խաչատրյանից պահանջում է 5 մլն դրամ՝ վիրավորանքի և զրպարտության համար",
   "Հոսանքազրկումներ՝ դեկտեմբերի 29-ին",
   "Բելգիայում Նոր տարվա գիշերը անկարգություններ են տեղի ունեցել։",
-  "Ձյան տեղումները խնդիրներ են առաջացրել «Զվարթնոցում». չվերթերի գրաֆիկը խախտվել է"
+  "Ձյան տեղումները խնդիրներ են առաջացրել «Զվարթնոցում». չվերթերի գրաֆիկը խախտվել է",
+  "🌨 Տարվա առաջին օրերին օդի ջերմաստիճանը կնվազի ևս 2-4 աստիճանով։"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798800848.0768635,
+ "last_post": 1798801754.5237422,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
