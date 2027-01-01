@@ -1,14 +1,5 @@
 {
  "seen": [
-  "Factor.am:https://factor.am/?p=1094763",
-  "Aravot.am:https://www.aravot.am/?p=1603170",
-  "168.am:https://168.am/?p=2543545",
-  "1in.am:https://www.1in.am/?p=3795398",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261229/suren-papikjany-handipel-e-irani-despani-ev-razmakan-kcvordi-het-inch-en-qnnarkel-110894232.html",
-  "tg:twentyfournews/337220",
-  "News.am:https://news.am/hy/news/1084147",
-  "Factor.am:https://factor.am/?p=1094776",
-  "Aravot.am:https://www.aravot.am/?p=1603168",
   "168.am:https://168.am/?p=2543534",
   "1in.am:https://www.1in.am/?p=3795407",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261229/artik-qkhum-kalanavvori-hamar-bervats-khmvoregheni-mijic-bjjajin-herakhvos-en-hajtnaberel-110893733.html",
@@ -2999,10 +2990,18 @@
   "News.am:https://news.am/hy/news/1084801",
   "tg:twentyfournews/337743",
   "News.am:https://news.am/hy/news/1084800",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20270101/jammu-ev-qashmirum-dznahjuseri-hetevanqvov-zvohvatsneri-tivy-hasel-e-72-i-111002465.html"
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20270101/jammu-ev-qashmirum-dznahjuseri-hetevanqvov-zvohvatsneri-tivy-hasel-e-72-i-111002465.html",
+  "tg:twentyfournews/337745",
+  "tg:fastsportstv/27322",
+  "News.am:https://news.am/hy/news/1084764",
+  "Aravot.am:https://www.aravot.am/?p=1603687",
+  "168.am:https://168.am/?p=2544872",
+  "1in.am:https://www.1in.am/?p=3796334",
+  "1in.am:https://www.1in.am/?p=3796443",
+  "News.am:https://news.am/hy/news/1084456",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20270101/ynddem-jurajinneri-hajastani-ishkhvogh-kusakcutjan-amenaaghmkvot-skandalnery-2026-tvakanin-110913932.html"
  ],
  "titles": [
-  "ՄԱԿ-ի Անվտանգության խորհրդի նիստը ցույց է տվել ԱՄՆ-ի ագրեսիայի դատապարտումը․ Կուբայի ԱԳՆ",
   "Խոշոր ավտովթար՝ Գեղարքունիքի մարզում. բախվել են «Jeep»-ը և «Lexus»-ը. վերջինը կողաշրջվել է. վիրավորներին առաջինն օգնության են հասել քաղաքացիները և հանրապետական շտապօգնության Մարտունու կայանի բժիշկները",
   "Հութիները հայտարարել են Սաուդյան Արաբիայի էներգետիկ օբյեկտներին և Աբհայի օդանավակայանին հարվածներ հասցնելու մասին",
   "🟨 Ադրբեջանի հետ քննարկել ենք այդ հարցը, որ օրենքով սահմանված տեսակցության հնարավորություններ կան, և քննարկման արդյունքում առաջին այցելությունը եղել է։",
@@ -3301,7 +3300,8 @@
   "«Հեզբոլլահի» կողմնակիցների հետ բախումների ժամանակ Լիբանանի բանակի 24 զինծառայող վիրավորվել է",
   "🎥 Ալ-Ահլին ձեռքից բաց թողեց հաղթանակը․ Սպերցյանն ամբողջական հանդիպում անցկացրեց",
   "ԱՄՆ-ն դուրս է եկել ՅՈՒՆԵՍԿՕ-ից՝ չմարելով 757,1 մլն դոլարի պարտքը",
-  "Ջամմու և Քաշմիրում ձնահյուսերի հետևանքով զոհվածների թիվը հասել է 72-ի"
+  "Ջամմու և Քաշմիրում ձնահյուսերի հետևանքով զոհվածների թիվը հասել է 72-ի",
+  "Ընդդեմ յուրայինների․ Հայաստանի իշխող կուսակցության ամենաաղմկոտ սկանդալները 2026 թվականին"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798822704.7012043,
+ "last_post": 1798823611.293423,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
