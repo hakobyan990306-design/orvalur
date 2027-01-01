@@ -1,15 +1,5 @@
 {
  "seen": [
-  "tg:RadarARM/84122",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/ararat-mirzvojany-voch-kvorekt-e-hamarum-sergej-lavrvovi-ajn-dzevakerpumy-hhi-masin-110883784.html",
-  "1in.am:https://www.1in.am/?p=3795328",
-  "Armsport.am:https://armsport.am/?p=617456",
-  "tg:twentyfournews/337188",
-  "tg:RadarARM/84124",
-  "1in.am:https://www.1in.am/?p=3795334",
-  "tg:twentyfournews/337187",
-  "tg:RadarARM/84123",
-  "1in.am:https://www.1in.am/?p=3795337",
   "1in.am:https://www.1in.am/?p=3795322",
   "Armsport.am:https://armsport.am/?p=617453",
   "1in.am:https://www.1in.am/?p=3795325",
@@ -2999,10 +2989,19 @@
   "tg:shamshyan_com/59492",
   "Hetq:https://hetq.am/hy/article/186605",
   "Aravot.am:https://www.aravot.am/?p=1603655",
-  "tg:twentyfournews/337709"
+  "tg:twentyfournews/337709",
+  "tg:twentyfournews/337713",
+  "tg:RadarARM/84239",
+  "News.am:https://news.am/hy/news/1084781",
+  "Hetq:https://hetq.am/hy/article/186552",
+  "168.am:https://168.am/?p=2541949",
+  "tg:twentyfournews/337712",
+  "News.am:https://news.am/hy/news/1084780",
+  "Hetq:https://hetq.am/hy/article/186555",
+  "tg:twentyfournews/337711",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20270101/dzjan-teghumnery-khndirner-en-arajacrel-zvartnvocum-chverteri-grafiky-khakhtvel-e-110996703.html"
  ],
  "titles": [
-  "Լորուտ բնակավայրում տուն է այրվել",
   "🟨 Հնդկաստանի հյուսիսում առատ ձյան պատճառով մահացել է 27 մարդ։ Նրանցից 23-ը ձնահոսքի տակ են մնացել։",
   "Ի՞նչ գրաֆիկով է աշխատելու Երևանի հասարակական տրանսպորտը տոնական օրերին",
   "Լավրով․ Ռուսաստանը, Ադրբեջանը և կասպյան մյուս երկրները դեմ են ԱՄՆ-ի գործողություններին",
@@ -3301,7 +3300,8 @@
   "Ինտերը կողմնորոշվել է գլխավոր թիրախի հարցում․ միլանյան ակումբը դիտարկում է երեք դարպասապահի",
   "Արտակ Բեգլարյանը ՔՊ-ական Արմեն Խաչատրյանից պահանջում է 5 մլն դրամ՝ վիրավորանքի և զրպարտության համար",
   "Հոսանքազրկումներ՝ դեկտեմբերի 29-ին",
-  "Բելգիայում Նոր տարվա գիշերը անկարգություններ են տեղի ունեցել։"
+  "Բելգիայում Նոր տարվա գիշերը անկարգություններ են տեղի ունեցել։",
+  "Ձյան տեղումները խնդիրներ են առաջացրել «Զվարթնոցում». չվերթերի գրաֆիկը խախտվել է"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798800154.963007,
+ "last_post": 1798800848.0768635,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
