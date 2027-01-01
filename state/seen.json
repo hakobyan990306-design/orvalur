@@ -1,14 +1,5 @@
 {
  "seen": [
-  "tg:twentyfournews/337176",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/kubajin-amn-i-hascrats-harvatsnery-zakharvovan-andznakan-voghbergutjun-e-anvanel-110883481.html",
-  "tg:twentyfournews/337186",
-  "tg:mil_armenia/20024",
-  "tg:fastsportstv/27300",
-  "Hetq:https://hetq.am/hy/article/186552",
-  "1in.am:https://www.1in.am/?p=3795331",
-  "tg:twentyfournews/337185",
-  "Hetq:https://hetq.am/hy/article/186555",
   "tg:RadarARM/84122",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/ararat-mirzvojany-voch-kvorekt-e-hamarum-sergej-lavrvovi-ajn-dzevakerpumy-hhi-masin-110883784.html",
   "1in.am:https://www.1in.am/?p=3795328",
@@ -2999,11 +2990,18 @@
   "tg:twentyfournews/337707",
   "Hetq:https://hetq.am/hy/article/186647",
   "Armsport.am:https://armsport.am/?p=617688",
-  "Hetq:https://hetq.am/hy/article/186648"
+  "Hetq:https://hetq.am/hy/article/186648",
+  "tg:twentyfournews/337710",
+  "News.am:https://news.am/hy/video/1084779",
+  "1in.am:https://www.1in.am/?p=3796493",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20270101/lars-tanvogh-tshanaparhy-bacvel-e-bvolvor-tesaki-transpvortajin-mijvocneri-hamar-110995683.html",
+  "News.am:https://news.am/hy/news/1084772",
+  "tg:shamshyan_com/59492",
+  "Hetq:https://hetq.am/hy/article/186605",
+  "Aravot.am:https://www.aravot.am/?p=1603655",
+  "tg:twentyfournews/337709"
  ],
  "titles": [
-  "Խոշոր ավտովթար՝ Երևանում․ Առնո Բաբաջանյան փողոցում բախվել են «Hongqi»-ն, «Nissan Note»-ը և «Toyota»-ն․ վերջինը բախվել է բազալտե եզրաքարին և հայտնվել կանաչ խոտածածկույթի վրա․ կան վիրավորներ․ ՖՈՏՈՌԵՊՈՐՏ",
-  "🟨 Հյուսիսային Կորեան 2026թ. թվային ակտիվների ոլորտում աշխատող արտասահմանյան ընկերություններից կրիպտոարժույթների գողության միջոցով հափշտակել է ռեկորդային 7 մլրդ դոլար։",
   "Լորուտ բնակավայրում տուն է այրվել",
   "🟨 Հնդկաստանի հյուսիսում առատ ձյան պատճառով մահացել է 27 մարդ։ Նրանցից 23-ը ձնահոսքի տակ են մնացել։",
   "Ի՞նչ գրաֆիկով է աշխատելու Երևանի հասարակական տրանսպորտը տոնական օրերին",
@@ -3301,7 +3299,9 @@
   "🟨 Կուբայի նախկին նախագահ, 95-ամյա Ռաուլ Կաստրոն հանձնարարել է իր ընտանիքի անդամներին սպանել իրեն, եթե ամերիկյան զորքերը ներխուժեն Կուբա, որպեսզի չգերեվարվի։ The Telegraph ՄԱՆՐԱՄԱՍՆԵՐ",
   "Ինչպիսի՞ն կլինեն տնտեսական աճը, գնաճն ու դոլարի փոխարժեքը դրամի նկատմամբ․ կանխատեսում",
   "Ինտերը կողմնորոշվել է գլխավոր թիրախի հարցում․ միլանյան ակումբը դիտարկում է երեք դարպասապահի",
-  "Արտակ Բեգլարյանը ՔՊ-ական Արմեն Խաչատրյանից պահանջում է 5 մլն դրամ՝ վիրավորանքի և զրպարտության համար"
+  "Արտակ Բեգլարյանը ՔՊ-ական Արմեն Խաչատրյանից պահանջում է 5 մլն դրամ՝ վիրավորանքի և զրպարտության համար",
+  "Հոսանքազրկումներ՝ դեկտեմբերի 29-ին",
+  "Բելգիայում Նոր տարվա գիշերը անկարգություններ են տեղի ունեցել։"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798799205.4343677,
+ "last_post": 1798800154.963007,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
