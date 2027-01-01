@@ -1,21 +1,5 @@
 {
  "seen": [
-  "tg:mil_armenia/20032",
-  "Armsport.am:https://armsport.am/?p=617405",
-  "Factor.am:https://factor.am/?p=1094700",
-  "1in.am:https://www.1in.am/?p=3795248",
-  "Armsport.am:https://armsport.am/?p=617430",
-  "News.am:https://news.am/hy/news/1084058",
-  "1in.am:https://www.1in.am/?p=3795196",
-  "News.am:https://news.am/hy/video/1084084",
-  "168.am:https://168.am/?p=2543434",
-  "tg:twentyfournews/337158",
-  "tg:RadarARM/84115",
-  "Factor.am:https://factor.am/?p=1094659",
-  "Aravot.am:https://www.aravot.am/?p=1603104",
-  "168.am:https://168.am/?p=2543428",
-  "1in.am:https://www.1in.am/?p=3795034",
-  "tg:twentyfournews/337157",
   "168.am:https://168.am/?p=2543421",
   "Armsport.am:https://armsport.am/?p=617435",
   "Hetq:https://hetq.am/hy/article/186553",
@@ -2999,11 +2983,25 @@
   "Factor.am:https://factor.am/?p=1095526",
   "1in.am:https://www.1in.am/?p=3796289",
   "News.am:https://news.am/hy/news/1084712",
-  "News.am:https://news.am/hy/news/1084711"
+  "News.am:https://news.am/hy/news/1084711",
+  "News.am:https://news.am/hy/news/1084714",
+  "News.am:https://news.am/hy/news/1084718",
+  "tg:twentyfournews/337689",
+  "Factor.am:https://factor.am/?p=1095531",
+  "168.am:https://168.am/?p=2544795",
+  "1in.am:https://www.1in.am/?p=3796002",
+  "News.am:https://news.am/hy/news/1084729",
+  "1in.am:https://www.1in.am/?p=3796413",
+  "News.am:https://news.am/hy/news/1084732",
+  "News.am:https://news.am/hy/news/1084730",
+  "News.am:https://news.am/hy/news/1084725",
+  "News.am:https://news.am/hy/news/1084722",
+  "News.am:https://news.am/hy/news/1084721",
+  "News.am:https://news.am/hy/news/1084727",
+  "News.am:https://news.am/hy/news/1084463",
+  "News.am:https://news.am/hy/news/1084720"
  ],
  "titles": [
-  "«Աչքերին չէր հավատում». Ի՞նչ է կատարվել Ումբակի բանտում, ամուսնուն հանդիպած կինը մանրամասներ է պատմում. «Ազատություն»",
-  "Մարգարայի սահմանային անցակետը տեղափոխելու մասին որոշում չկա․ ՊԵԿ-ի պարզաբանումը",
   "Իրաքի առափնյա շրջանում լցանավի մոտ արկ է պայթել",
   "Ռուսաստանի հետ գազի հարց չկա, Ադրբեջանի հետ էլ նման քննարկում չունենք",
   "ԱՄՆ-ում ձմեռային փոթորիկն առնվազն երեք մարդու կյանք է խլել. շուրջ 60 միլիոնը ջրհեղեղի մասին զգուշացում է ստացել",
@@ -3301,7 +3299,9 @@
   "Հրաժեշտի արարողություն կանցկացվի աշխարհահռչակ Փանչի համար",
   "Գեղարքունիքի մարզի ավտոճանապարհներին, Տիգրանաշենի ոլորաններում տեղ-տեղ առկա է մերկասառույց",
   "Զելենսկին պաշտոնից ազատել է Հետաքննությունների պետական բյուրոյի տնօրեն Սուխաչևին",
-  "Axios․ Թրամփը դեռ չի որոշել՝ արդյոք ԱՄՆ-ն նոր հարվածներ կհասցնի Իրանին"
+  "Axios․ Թրամփը դեռ չի որոշել՝ արդյոք ԱՄՆ-ն նոր հարվածներ կհասցնի Իրանին",
+  "Այսօրվանից կենսաթոշակի բարձրանում է 500–1000 դրամով. թե որքան կավելանա, կախված է ստաժից",
+  "Kan. Իսրայելի մի քանի քաղաքներում ռմբապաստարաններ են բացել"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,14 +3319,19 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {},
- "last_post": 1798782854.185528,
+ "pending": {
+  "News.am:https://news.am/hy/news/1084716": {
+   "score": 5,
+   "since": 1798783520.9203076
+  }
+ },
+ "last_post": 1798783739.493403,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
  },
  "top_used": {
-  "2027-01-01": 3
+  "2027-01-01": 4
  },
  "last_sport": 1798733592.0752645
 }
