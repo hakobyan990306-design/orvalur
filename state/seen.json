@@ -1,13 +1,5 @@
 {
  "seen": [
-  "tg:RadarARM/84129",
-  "News.am:https://news.am/hy/news/1084121",
-  "Hetq:https://hetq.am/hy/article/186607",
-  "Factor.am:https://factor.am/?p=1094739",
-  "Aravot.am:https://www.aravot.am/?p=1603146",
-  "168.am:https://168.am/?p=2543511",
-  "1in.am:https://www.1in.am/?p=3795384",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261229/baqvum-2-haj-gerineri-tesakcutjuny-kazmakerpvel-e-qaghaqakan-amenabardzr-makardakum-akh-110890553.html",
   "tg:shamshyan_com/59336",
   "tg:twentyfournews/337205",
   "News.am:https://news.am/hy/news/1084120",
@@ -2999,10 +2991,17 @@
   "News.am:https://news.am/hy/news/1084783",
   "tg:twentyfournews/337726",
   "News.am:https://news.am/hy/news/1084786",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20270101/amn-n-pakum-e-shukan-chinakan-meqenaneri-hamar-inchvov-kpataskhani-pekiny-110998627.html"
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20270101/amn-n-pakum-e-shukan-chinakan-meqenaneri-hamar-inchvov-kpataskhani-pekiny-110998627.html",
+  "tg:twentyfournews/337727",
+  "tg:factoram/76555",
+  "Aravot.am:https://www.aravot.am/?p=1603667",
+  "168.am:https://168.am/?p=2544821",
+  "1in.am:https://www.1in.am/?p=3796310",
+  "168.am:https://168.am/?p=2544852",
+  "News.am:https://news.am/hy/news/1084791",
+  "News.am:https://news.am/hy/news/1084789"
  ],
  "titles": [
-  "TRIPP-ի նախագծի իրականացումը պատվիրակվում է ֆրանսիական ընկերությանը",
   "Ավտովթար՝ Արագածոտնի մարզում․ Երևան-Գյումրի ավտոճանապարհին բախվել են «Lada»-ն ու «BMW»-ն․ կա վիրավոր․ ՖՈՏՈՌԵՊՈՐՏԱԺ",
   "TRIPP նախագծի տեղանքը բարդ է, գիտելիք է պետք, որ ժամանակակից չափանիշներով լուծում տանք. Փաշինյան",
   "Փաշինյան. «ՀՀ-ին վերադարձվել է 900 մլն դոլարի գույք, 1,6 մլրդ դոլարի ակտիվների շուրջ աշխատում ենք»",
@@ -3301,7 +3300,8 @@
   "Ադրբեջանը 2026թ․ հայտնաբերել և վնասազերծել է ավելի քան 6300 ական",
   "Մայակովսկի գյուղում բшխվել են 3 «Nissan»-ներ. կան վիրավnրներ",
   "Թրամփը սրում է Կանադայի հետ առևտրային հակամարտությունը․ ավտոմեքենաների մաքսատուրքերը բարձրանում են մինչև 35%",
-  "ԱՄՆ-ն փակում է շուկան չինական մեքենաների համար. ինչո՞վ կպատասխանի Պեկինը"
+  "ԱՄՆ-ն փակում է շուկան չինական մեքենաների համար. ինչո՞վ կպատասխանի Պեկինը",
+  "Մասիսի Նորաբաց բնակավայրում 150-ից ավելի տներ օրեր շարունակ զրկված են հոսանքից"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798807603.9641588,
+ "last_post": 1798808126.467742,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
