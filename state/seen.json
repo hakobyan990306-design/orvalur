@@ -1,16 +1,5 @@
 {
  "seen": [
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/araratjan-dashtum-hajtnaberel-en-2-700-tarva-hnutjan-tvonirner-ev-snndamterqi-pahestner-110882498.html",
-  "tg:twentyfournews/337164",
-  "tg:RadarARM/84118",
-  "168.am:https://168.am/?p=2543444",
-  "Armsport.am:https://armsport.am/?p=617381",
-  "Aravot.am:https://www.aravot.am/?p=1603114",
-  "tg:twentyfournews/337171",
-  "tg:twentyfournews/337170",
-  "tg:twentyfournews/337169",
-  "tg:twentyfournews/337168",
-  "tg:twentyfournews/337167",
   "tg:twentyfournews/337166",
   "News.am:https://news.am/hy/news/1084088",
   "News.am:https://news.am/hy/news/1084096",
@@ -2999,10 +2988,20 @@
   "1in.am:https://www.1in.am/?p=3796298",
   "1in.am:https://www.1in.am/?p=3796437",
   "tg:shamshyan_com/59486",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20270101/hunvari-1ic-nvor-karg-e-gvortselu-inch-petq-e-anen-smartfvon-chunecvogh-tvoshakarunery-110900139.html"
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20270101/hunvari-1ic-nvor-karg-e-gvortselu-inch-petq-e-anen-smartfvon-chunecvogh-tvoshakarunery-110900139.html",
+  "tg:twentyfournews/337694",
+  "News.am:https://news.am/hy/news/1084763",
+  "Hetq:https://hetq.am/hy/article/186554",
+  "Aravot.am:https://www.aravot.am/?p=1603641",
+  "1in.am:https://www.1in.am/?p=3796301",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20270101/katvoghikvosn-amanvori-gishery-majr-atvorum--katarel-e-nrnorhneqi-ararvoghutjun-110992022.html",
+  "tg:shamshyan_com/59487",
+  "tg:twentyfournews/337693",
+  "1in.am:https://www.1in.am/?p=3796456",
+  "tg:shamshyan_com/59488",
+  "News.am:https://news.am/hy/news/1084759"
  ],
  "titles": [
-  "Ֆրանսիայի Պետական խորհուրդը չեղարկել է Վրաստանը «անվտանգ երկրների» ցուցակում թողնելու որոշումը",
   "Գերմանիայում տեղի ունեցած պայթյունի և շենքի փլուզման հետևանքով զոհերի թիվը հասել է երեքի",
   "🎥 ԱՊԼ. Տոտենհեմն ու Բրայթոնը չպարզեցին հաղթողին",
   "ՀՀ-ն և Ադրբեջանն արդեն կապակցված են էլեկտրահաղորդման գծերով․ կարիքի դեպքում՝ ներհոսք կապահովենք․ Դավիթ Խուդաթյան",
@@ -3301,7 +3300,8 @@
   "Վճռաբեկ դատարանի նախկին նախագահին ու ընտանիքի անդամներին հրավիրել են ապօրինի ծագում ունեցող գույքի բռնագանձման գործերով վարչություն",
   "Այսօրվանից տաքսու որոշ վարորդներ կընդգրկվեն առողջության ապահովագրության համակարգում և պետք է 10 800 դրամ ապահովագրավճար վճարեն",
   "Ողբերգական ավտովթար՝ Վայոց ձորի մարզում․ Մալիշկայում «Lada Priora»-ն բախվել է երկաթե արգելապատնեշներին, կոտրել դրանք և հայտնվել երթևեկելի գոտում․ մահացածի մարմինը հայտնաբերվել է ավտոմեքենայից դուրս․ կ",
-  "Հունվարի 1–ից նոր կարգ է գործելու. ի՞նչ պետք է անեն սմարթֆոն չունեցող թոշակառուները"
+  "Հունվարի 1–ից նոր կարգ է գործելու. ի՞նչ պետք է անեն սմարթֆոն չունեցող թոշակառուները",
+  "Իրանում հերքել են Բենդեր Աբասին հարվածներ հասցնելու մասին հաղորդումները"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798786413.1686,
+ "last_post": 1798787168.111966,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
