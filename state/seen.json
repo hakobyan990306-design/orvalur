@@ -1,17 +1,5 @@
 {
  "seen": [
-  "tg:RadarARM/84120",
-  "News.am:https://news.am/hy/news/1084098",
-  "Factor.am:https://factor.am/?p=1094711",
-  "Aravot.am:https://www.aravot.am/?p=1603121",
-  "168.am:https://168.am/?p=2543488",
-  "1in.am:https://www.1in.am/?p=3795193",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/baqvum-pahvvogh-2-haj-gerinerin-ajcelel-en-harazatnery-110884273.html",
-  "tg:shamshyan_com/59325",
-  "tg:twentyfournews/337178",
-  "News.am:https://news.am/hy/news/1084095",
-  "Aravot.am:https://www.aravot.am/?p=1603119",
-  "168.am:https://168.am/?p=2543497",
   "1in.am:https://www.1in.am/?p=3795256",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261228/evrvopakan-krunky-turqakan-erknqum-hajastani-erkyntranqy-em-kam-eatm-110866859.html",
   "tg:twentyfournews/337177",
@@ -2999,12 +2987,21 @@
   "Aravot.am:https://www.aravot.am/?p=1603648",
   "1in.am:https://www.1in.am/?p=3796322",
   "News.am:https://news.am/hy/news/1084774",
-  "News.am:https://news.am/hy/news/1084499"
+  "News.am:https://news.am/hy/news/1084499",
+  "tg:twentyfournews/337703",
+  "tg:RadarARM/84233",
+  "tg:fastsportstv/27330",
+  "Factor.am:https://factor.am/?p=1095546",
+  "168.am:https://168.am/?p=2544824",
+  "1in.am:https://www.1in.am/?p=3796416",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20270101/qani-otarerkraci-ka-hajastani-banterum-tarva-patkery-tvervov-110949381.html",
+  "tg:fastsport_am/2371",
+  "tg:fastsport_am/2370",
+  "News.am:https://news.am/hy/news/1083859",
+  "tg:fastsport_am/2373",
+  "News.am:https://news.am/hy/news/1084767"
  ],
  "titles": [
-  "ԱՄՆ Կոնգրեսը հունվարի 5-ին կարող է քվեարկել Կուբայի դեմ Թրամփի ռազմական գործողությունները սահմանափակելու օգտին",
-  "Նա կարող է թիմն առաջնորդել դեպի նոր դարաշրջան. Ռունին նոր աստղ է գտել ՄՅՈւ-ի համար",
-  "Սպիտակ տանը հայտարարել են Կուբայում ռուսական և չինական տասնյակ հետախուզական հաստատությունների առկայության մասին",
   "Փակ են Արագածոտնի մարզում Ամբերդ ամրոց և Քարի լիճ տանող ավտոճանապարհները",
   "Ես չէի ուզում հեռանալ Ինտերից, բայց… Դումֆրիսն անկեղծացել է",
   "Սպասվում է ձյուն, առանձին մարզերում՝ բուք",
@@ -3301,7 +3298,10 @@
   "Այսօրվանից անապահովության նպաստ ստանալու իրավունք տվող սահմանային շեմը բարձրանում է",
   "Հայտարարվել է Ռուսաստանի և Ուկրաինայի միջև գերիների նոր փոխանակման մասին",
   "Ամանորի գիշերը Ֆրանսիայում խոշոր պայթյnւն է եղել. տnւժել է 20-ից ավելի մարդ",
-  "Եվս մեկ տարի քաղաքացիները ԱՐՔԱ քարտերով անկանխիկ վճարումների դիմաց 2% հետվճար կստանան"
+  "Եվս մեկ տարի քաղաքացիները ԱՐՔԱ քարտերով անկանխիկ վճարումների դիմաց 2% հետվճար կստանան",
+  "Այսօրվանից առանց carseat–ի երեխա փոխադրելու տուգանքը 5 000–ից կդառնա 40 000 դրամի. կխստացվեն նաև այլ տուգանքներ",
+  "«Լացիոն» մերժել է Իսակսենի համար 40 մլն եվրոյի առաջարկը՝ ԱՊԼ-ի հետաքրքրության ֆոնին",
+  "Զելենսկի․ Այժմ հենց Ուկրաինան է որոշում՝ մայիսի 9-ին Կարմիր հրապարակում զորահանդես կլինի՞, թե՞ ոչ"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,14 +3319,19 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {},
- "last_post": 1798793568.2150822,
+ "pending": {
+  "tg:fastsport_am/2372": {
+   "score": 5,
+   "since": 1798794469.7917705
+  }
+ },
+ "last_post": 1798794800.0450602,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
  },
  "top_used": {
-  "2027-01-01": 9
+  "2027-01-01": 11
  },
- "last_sport": 1798791776.1686032
+ "last_sport": 1798794618.4772243
 }
