@@ -1,12 +1,5 @@
 {
  "seen": [
-  "Factor.am:https://factor.am/?p=1094752",
-  "Aravot.am:https://www.aravot.am/?p=1603160",
-  "168.am:https://168.am/?p=2543570",
-  "tg:twentyfournews/337215",
-  "1in.am:https://www.1in.am/?p=3795370",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261229/netanjahun-hrazharvel-e-durs-gal-varchapeti-nstavajric-minchev-ir-tan-nvorvogman-avarty-zlm-110893190.html",
-  "tg:twentyfournews/337214",
   "Armsport.am:https://armsport.am/?p=617466",
   "1in.am:https://www.1in.am/?p=3795393",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261229/hvormuzi-neghucum-3-navtajin-lcanav-e-pajtel-110893292.html",
@@ -2999,10 +2992,16 @@
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20270101/ajrvvogh-meqenaner-hardzakumner-vostikanneri-vra-ev-zvoher-inchpes-e-evrvopan-dimavvorel-2027-y-111000558.html",
   "1in.am:https://www.1in.am/?p=3796431",
   "tg:fastsport_am/2376",
-  "Armsport.am:https://armsport.am/?p=617704"
+  "Armsport.am:https://armsport.am/?p=617704",
+  "tg:twentyfournews/337739",
+  "News.am:https://news.am/hy/news/1084737",
+  "Factor.am:https://factor.am/?p=1095568",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20270101/putiny-rvossvotrudnichestvvoji-ghekavari-nvor-teghakal-e-nshanakel-111001265.html",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20270101/datark-hraparak-ev-keghts-khvostumner-hazaravvor-zbvosashrjikner-hiastapvats-en-erevanic-hvosejni-111000955.html",
+  "News.am:https://news.am/hy/news/1084794",
+  "News.am:https://news.am/hy/news/1084792"
  ],
  "titles": [
-  "ՌԴ զինուժը զանգվածային հարված է հասցրել Ուկրաինայի ռազմարդյունաբերական օբյեկտներին․ ՊՆ",
   "Բաքվում Ռուբեն Վարդանյանի հետ հանդիպելու պատրաստակամություն են հայտնել կինը՝ Վերոնիկա Զոնաբենդը և քույրը՝ Մարինե Ալեսը. Սահակյան",
   "Փաշինյանն ամփոփեց նիստը․ «Ծայրահեղ աղքատությունը հասել է 0,5%-ի, աղքատությունը 4,4%-ով նվազել է»",
   "‼️‼️‼️Մետաղապլաստե խողովակով 11-ամյա երեխային հարվածելուց հետո արյունազեղում է եղել. կարատեի մարզիչը կալանավորվել է ",
@@ -3301,7 +3300,8 @@
   "Ավտովթար՝ Կոտայքի մարզում. «Չայնիի» ոլորաններում 47-ամյա վարորդը «Nissan X-Trail»-ով բախվել է երկաթե արգելապատնեշներին և գլխիվայր հայտնվել բաժանարար գոտում. ՖՈՏՈՌԵՊՈՐՏԱԺ",
   "Հունվարի 1-ին՝ ժամը 17։54-ին, ՆԳՆ 112 օպերատիվ կառավարման կենտրոն ահազանգ է ստացվել, որ հրդեհ է բռնկվել Երևան քաղաքի Արին Բերդի փողոցում գտնվող պահեստային տարածքում։",
   "ԵԱՏՄ 5 երկրների շուկան Հայաստանի համար բացելու է վեցերորդը",
-  "Խախտումներն առնչվել են ավելի քան 150 մարդու․ Ռեալի դեմ քրեական բողոք է ներկայացվել"
+  "Խախտումներն առնչվել են ավելի քան 150 մարդու․ Ռեալի դեմ քրեական բողոք է ներկայացվել",
+  "«Հեզբոլլահի» կողմնակիցների հետ բախումների ժամանակ Լիբանանի բանակի 24 զինծառայող վիրավորվել է"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798817400.1778078,
+ "last_post": 1798818137.7704356,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
