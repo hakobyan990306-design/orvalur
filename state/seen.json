@@ -1,18 +1,5 @@
 {
  "seen": [
-  "168.am:https://168.am/?p=2543421",
-  "Armsport.am:https://armsport.am/?p=617435",
-  "Hetq:https://hetq.am/hy/article/186553",
-  "tg:twentyfournews/337161",
-  "Armsport.am:https://armsport.am/?p=617437",
-  "News.am:https://news.am/hy/news/1084085",
-  "Factor.am:https://factor.am/?p=1094714",
-  "Aravot.am:https://www.aravot.am/?p=1603108",
-  "168.am:https://168.am/?p=2543116",
-  "1in.am:https://www.1in.am/?p=3794998",
-  "tg:twentyfournews/337160",
-  "Aravot.am:https://www.aravot.am/?p=1603106",
-  "168.am:https://168.am/?p=2543429",
   "tg:twentyfournews/337159",
   "News.am:https://news.am/hy/news/1084077",
   "tg:twentyfournews/337163",
@@ -2999,11 +2986,22 @@
   "News.am:https://news.am/hy/news/1084721",
   "News.am:https://news.am/hy/news/1084727",
   "News.am:https://news.am/hy/news/1084463",
-  "News.am:https://news.am/hy/news/1084720"
+  "News.am:https://news.am/hy/news/1084720",
+  "tg:twentyfournews/337690",
+  "Factor.am:https://factor.am/?p=1095535",
+  "Aravot.am:https://www.aravot.am/?p=1603629",
+  "1in.am:https://www.1in.am/?p=3796037",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20270101/tarva-arajin-ory-teghumner-chen-spasvum-eghanaki-tesutjun-110988393.html",
+  "News.am:https://news.am/hy/news/1084754",
+  "Aravot.am:https://www.aravot.am/?p=1603628",
+  "1in.am:https://www.1in.am/?p=3796292",
+  "News.am:https://news.am/hy/news/1084753",
+  "News.am:https://news.am/hy/news/1084717",
+  "News.am:https://news.am/hy/news/1084716",
+  "Armsport.am:https://armsport.am/?p=617678",
+  "News.am:https://news.am/hy/news/1084756"
  ],
  "titles": [
-  "Իրաքի առափնյա շրջանում լցանավի մոտ արկ է պայթել",
-  "Ռուսաստանի հետ գազի հարց չկա, Ադրբեջանի հետ էլ նման քննարկում չունենք",
   "ԱՄՆ-ում ձմեռային փոթորիկն առնվազն երեք մարդու կյանք է խլել. շուրջ 60 միլիոնը ջրհեղեղի մասին զգուշացում է ստացել",
   "ՄԱԿ-ում ԱՄՆ մշտական ներկայացուցիչը Կուբային հարվածելու Թրամփի հրամանը բացատրել է ամերիկացիների «պաշտպանությամբ»",
   "Չինաստանը ՄԱԿ-ի Անվտանգության խորհրդի նիստում ԱՄՆ-ին կոչ է արել դադարեցնելու Կուբայի դեմ ռազմական գործողությունը",
@@ -3301,7 +3299,9 @@
   "Զելենսկին պաշտոնից ազատել է Հետաքննությունների պետական բյուրոյի տնօրեն Սուխաչևին",
   "Axios․ Թրամփը դեռ չի որոշել՝ արդյոք ԱՄՆ-ն նոր հարվածներ կհասցնի Իրանին",
   "Այսօրվանից կենսաթոշակի բարձրանում է 500–1000 դրամով. թե որքան կավելանա, կախված է ստաժից",
-  "Kan. Իսրայելի մի քանի քաղաքներում ռմբապաստարաններ են բացել"
+  "Kan. Իսրայելի մի քանի քաղաքներում ռմբապաստարաններ են բացել",
+  "Պաշտոնական․ Ռեալը ձևակերպել է ձմեռային առաջին տրանսֆերը",
+  "Լարսի ճանապարհը փակ է բեռնատարների համար"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,19 +3319,14 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {
-  "News.am:https://news.am/hy/news/1084716": {
-   "score": 5,
-   "since": 1798783520.9203076
-  }
- },
- "last_post": 1798783739.493403,
+ "pending": {},
+ "last_post": 1798784647.750876,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
  },
  "top_used": {
-  "2027-01-01": 4
+  "2027-01-01": 5
  },
- "last_sport": 1798733592.0752645
+ "last_sport": 1798784440.144804
 }
