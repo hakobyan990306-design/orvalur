@@ -1,21 +1,5 @@
 {
  "seen": [
-  "tg:RadarARM/84151",
-  "tg:mil_armenia/20039",
-  "News.am:https://news.am/hy/news/1084214",
-  "Factor.am:https://factor.am/?p=1094928",
-  "Aravot.am:https://www.aravot.am/?p=1603238",
-  "168.am:https://168.am/?p=2543837",
-  "1in.am:https://www.1in.am/?p=3795499",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261229/amanvorin-hajastani-voghj-taratsqum-dzjun-kga-inch-eghanak-e-spasvum-hunvarin-110912147.html",
-  "tg:shamshyan_com/59367",
-  "tg:twentyfournews/337280",
-  "tg:RadarARM/84150",
-  "News.am:https://news.am/hy/news/1084219",
-  "Aravot.am:https://www.aravot.am/?p=1603234",
-  "168.am:https://168.am/?p=2543830",
-  "1in.am:https://www.1in.am/?p=3795482",
-  "tg:twentyfournews/337279",
   "News.am:https://news.am/hy/news/1084218",
   "Aravot.am:https://www.aravot.am/?p=1603236",
   "168.am:https://168.am/?p=2543826",
@@ -2999,11 +2983,25 @@
   "tg:RadarARM/84273",
   "tg:twentyfournews/337820",
   "Hetq:https://hetq.am/hy/article/186655",
-  "News.am:https://news.am/hy/news/1084898"
+  "News.am:https://news.am/hy/news/1084898",
+  "tg:twentyfournews/337825",
+  "tg:RadarARM/84274",
+  "News.am:https://news.am/hy/news/1084903",
+  "Hetq:https://hetq.am/hy/article/186613",
+  "Factor.am:https://factor.am/?p=1095623",
+  "Aravot.am:https://www.aravot.am/?p=1603725",
+  "168.am:https://168.am/?p=2545042",
+  "1in.am:https://www.1in.am/?p=3796627",
+  "tg:twentyfournews/337824",
+  "Hetq:https://hetq.am/hy/article/186573",
+  "168.am:https://168.am/?p=2545040",
+  "1in.am:https://www.1in.am/?p=3796595",
+  "tg:twentyfournews/337823",
+  "News.am:https://news.am/hy/news/1084902",
+  "News.am:https://news.am/hy/news/1084901",
+  "1in.am:https://www.1in.am/?p=3796632"
  ],
  "titles": [
-  "Հայտնաբերվել է Սանթոսի 25-ամյա դարպասապահ Դիոգենես Վինիսիուսի դին",
-  "Իսրայելը հերքել է անվտանգության երաշխիքների դիմաց Սիրիայից զորքերը դուրս բերելու պատրաստակամության մասին լուրերը",
   "Շենքից ահավոր հոտ էր գալիս. Աբովյանում կատուները հոշոտել են մшհացած 61-ամյա կնոջ մարմինը",
   "Հնդկաստանում ձնահյուսերի և ձյան առատ տեղումների հետևանքով առնվազն 28 մարդ է զոհվել. հարյուրավոր զբոսաշրջիկներ տարհանվել են",
   "🟨 Ես հենց նոր խոսեցի Վլադիմիր Պուտինի հետ Ռուսաստանի և Ուկրաինայի հետ պատերազմի մասին։",
@@ -3301,7 +3299,9 @@
   "Իրանը պատրաստ է պատերազմը տեղափոխել այլ երկրների տարածք․ Սյունիքում ԱՄՆ ներկայությունը ևս կարող է թիրախ դառնալ",
   "🟨 Բաղդադում ԱՄՆ դեսպանատունը ենթարկվել է ԱԹՍ հարձակման։",
   "Սպիտակ տունը գաղտնի ուղերձ է փոխանցել Թեհրանին՝ զգուշացնելով պատասխան հարվածների հետևանքների մասին",
-  "Իսրայելն իր քաղաքացիներին կոչ է անում չմեկնել Հայաստան, Ադրբեջան, ԱՄԷ և Թուրքմենստան"
+  "Իսրայելն իր քաղաքացիներին կոչ է անում չմեկնել Հայաստան, Ադրբեջան, ԱՄԷ և Թուրքմենստան",
+  "Սարչապետում պայթյունի հետևանքով պապն ու 6-ամյա զույգ երեխաներից մեկը մահացել են, մյուսի վիճակը ծայրահեղ ծանր է",
+  "Հայաստանը Եվրոպայի ամենահաջողակ երկիրն է եղել մարմնամարզության աշխարհի առաջնությունում"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,13 +3320,13 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798878565.2182024,
+ "last_post": 1798879308.4199033,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
  },
  "top_used": {
-  "2027-01-02": 14
+  "2027-01-02": 15
  },
  "last_sport": 1798874580.524547
 }
