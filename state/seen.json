@@ -1,17 +1,5 @@
 {
  "seen": [
-  "News.am:https://news.am/hy/news/1084331",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261230/menq-ksharunakenq-trampy-khvosel-e-kubaji-het-banakcutjunneri-ev-irani-deri-masin-110929369.html",
-  "tg:twentyfournews/337356",
-  "1in.am:https://www.1in.am/?p=3795676",
-  "News.am:https://news.am/hy/news/1084328",
-  "tg:factoram/76524",
-  "Armsport.am:https://armsport.am/?p=617523",
-  "News.am:https://news.am/hy/news/1084329",
-  "tg:RadarARM/84166",
-  "1in.am:https://www.1in.am/?p=3795634",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261230/vracakani-anvan-tak-iranakany-vorteghic-e-hajastan-galis-amanvorja-mandariny-110910746.html",
-  "tg:twentyfournews/337366",
   "tg:RadarARM/84164",
   "tg:twentyfournews/337367",
   "tg:twentyfournews/337369",
@@ -2999,12 +2987,21 @@
   "News.am:https://news.am/hy/news/1084990",
   "tg:fastsport_am/2387",
   "Hetq:https://hetq.am/hy/article/186667",
-  "tg:twentyfournews/337954"
+  "tg:twentyfournews/337954",
+  "News.am:https://news.am/hy/news/1084992",
+  "168.am:https://168.am/?p=2545217",
+  "1in.am:https://www.1in.am/?p=3796650",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20270102/ihpkn-harvatsneri-sharq-e-irakanacrel-manramasner-111027440.html",
+  "tg:twentyfournews/337961",
+  "tg:RadarARM/84302",
+  "Hetq:https://hetq.am/hy/article/186579",
+  "tg:twentyfournews/337960",
+  "tg:RadarARM/84303",
+  "tg:twentyfournews/337962",
+  "tg:RadarARM/84301",
+  "Hetq:https://hetq.am/hy/article/186619"
  ],
  "titles": [
-  "Հորմուզի նեղուցում գիշերը յոթ տանկեր է պայթել",
-  "Հայաստանում գրանցված աշխատատեղերի նոր ռեկորդ է արձանագրվել",
-  "Պենտագոնը Թուրքիայից մանրամասներ է ակնկալում Ս-400 համակարգերի դուրսբերման վերաբերյալ",
   "Հայաստանից ցորենի արտահանման արգելքը կերկարաձգվի",
   "Անհայտ կորած քաղաքացիական անձանց ընտանիքները միանվագ կստանան 3 միլիոն 600 հազար դրամ, որից հետո աջակցությունը կդադարեցվի",
   "Արտակարգ դեպք՝ Ապարանում. Սուրբ Խաչ եկեղեցու հարևանությամբ Ապարանի քաղաքապետի կողմից ստեղծված՝ դեպի մանուկ Հիսուսի ծննդավայր տանող արահետում տեղադրված կառուցատարրերն ու զարդարանքները փլուզվել են․ պատճ",
@@ -3301,7 +3298,10 @@
   "Իրանական խոշոր պետական Tasnim լրատվական գործակալությունը հաստատում է՝ Իրանի հրթիռները հարվածել են Ադրբեջանի տարածքում գտնվող ամերիկյան ռազմաբազաներին։",
   "⚽ Cagliari Calcio 2–1 Genoa CFC",
   "Հայաստանը հորդորում է Իրանի շուրջ ճգնաժամը լուծել երկխոսությամբ",
-  "Իսրայելական կողմի գնահատմամբ՝ Իրանի դեմ ռազմական գործողությունը կտևի առնվազն մեկ շաբաթ, հայտնում է Reuters-ը՝ վկայակոչելով իսրայելցի պաշտոնյաներին։"
+  "Իսրայելական կողմի գնահատմամբ՝ Իրանի դեմ ռազմական գործողությունը կտևի առնվազն մեկ շաբաթ, հայտնում է Reuters-ը՝ վկայակոչելով իսրայելցի պաշտոնյաներին։",
+  "🟨 Իրանի «Խաթամ ​​ալ-Անբիա» կենտրոնական շտաբը հայտնել է, որ Մոջթաբա Խամենեին հրամայել է զինված ուժերին՝ շարունակել ԱՄՆ-ի և Իսրայելի դեմ հարձակումներն առանց ընդհատման։",
+  "🟨 ԻՀՊԿ ռազմածովային ուժերը հայտարարել են, որ ծանր հրթիռային հարված են հասցրել ԱՄՆ ռազմածովային ուժերի «USS Paul Hamilton» կործանիչին։",
+  "«Ա1+»-ը տարածքն ազատում է հարկադրված. հեռուստաընկերության պատասխանը քաղաքապետարանին"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,13 +3319,8 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20270102/ihpkn-harvatsneri-sharq-e-irakanacrel-manramasner-111027440.html": {
-   "score": 5,
-   "since": 1798910049.1672587
-  }
- },
- "last_post": 1798910538.739734,
+ "pending": {},
+ "last_post": 1798911379.3036227,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
