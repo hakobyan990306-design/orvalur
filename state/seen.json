@@ -1,18 +1,5 @@
 {
  "seen": [
-  "Aravot.am:https://www.aravot.am/?p=1603267",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261229/amn-i-hardzakumy-kubaji-vra-vochnchvov-ardaracvats-cher-mak-um-rd-mshtakan-nerkajacucich-110922778.html",
-  "tg:shamshyan_com/59379",
-  "tg:twentyfournews/337329",
-  "168.am:https://168.am/?p=2544088",
-  "tg:twentyfournews/337328",
-  "News.am:https://news.am/hy/news/1084285",
-  "168.am:https://168.am/?p=2544081",
-  "News.am:https://news.am/hy/news/1084284",
-  "168.am:https://168.am/?p=2543899",
-  "168.am:https://168.am/?p=2544053",
-  "News.am:https://news.am/hy/news/1084286",
-  "168.am:https://168.am/?p=2544085",
   "tg:twentyfournews/337330",
   "tg:fastsportstv/27307",
   "tg:twentyfournews/337331",
@@ -2999,12 +2986,22 @@
   "tg:twentyfournews/337895",
   "tg:twentyfournews/337892",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20270102/baqun-pndum-e-vor-adrbejani-odajin-taratsqy-chi-ogtagvortsvel-iranin-harvatselu-hamar-111022627.html",
-  "tg:twentyfournews/337891"
+  "tg:twentyfournews/337891",
+  "Aravot.am:https://www.aravot.am/?p=1603774",
+  "168.am:https://168.am/?p=2543214",
+  "tg:shamshyan_com/59527",
+  "News.am:https://news.am/hy/news/1084956",
+  "News.am:https://news.am/hy/news/1084954",
+  "tg:shamshyan_com/59528",
+  "Factor.am:https://factor.am/?p=1095671",
+  "tg:twentyfournews/337896",
+  "tg:RadarARM/84287",
+  "News.am:https://news.am/hy/news/1084957",
+  "168.am:https://168.am/?p=2545155",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20270102/irani-ev-taratsashrjani-vor-ardjunaberakan-dzernarkutjunnerin-en-harvatsner-hascvel-111023266.html",
+  "News.am:https://news.am/hy/news/1084955"
  ],
  "titles": [
-  "Թաիլանդում հնագետները թունավոր օձի դեմ Կրիշնայի առասպելական պայքարը պատկերող 900-ամյա քանդակ են հայտնաբերել",
-  "Նեթանյահուն խոստացել է աջակցել Իսրայելի նոր կառավարությանը, եթե այն հարված հասցնի Իրանին",
-  "Ուժի մեջ է մտել Ռուսաստանի և Ուկրաինայի միջև 48-ժամյա ամանորյա զինադադարը: Այն կգործի 2027 թվականի դեկտեմբերի 31-ի ժամը 00:01-ից մինչև հունվարի 2-ի ժամը 00:01-ը:",
   "Hype Armenia. Արման Ծառուկյանի չկայացած մենամարտը, Գեղարդ Մուսասիի պարտությունն ու Դավիթ Խաչատրյանի հաղթանակը․ ՏԵՍԱՆՅՈՒԹ",
   "Աղբյուր․ Հայ ֆուտբոլիստի տրանսֆերի հարցում կարևոր համաձայնություն է ձեռք բերվել",
   "Ուկրաինայում էլեկտրաէներգիայի զանգվածային անջատումներ են․ Կիևի 10 վարչական շրջաններից 7-ը հոսանքազրկվել են",
@@ -3301,7 +3298,10 @@
   "Իսրայելի առողջապահական համակարգն անցել է արտակարգ ռեժիմի․ դպրոցները փակվել են",
   "Կասեի այլ կերպ․ Մոուրինյուն հետ է վերցրել աղմկահարույց արտահայտությունը, բայց չի հրաժարվել մեղադրանքներից",
   "ԻՀՊԿ-ի հետ կապված ռազմական օբյեկտը հարձակման է ենթարկվել Նազ-Ֆարդիս շրջանում։",
-  "Բաքուն պնդում է, որ Ադրբեջանի օդային տարածքը չի օգտագործվել Իրանին հարվածելու համար"
+  "Բաքուն պնդում է, որ Ադրբեջանի օդային տարածքը չի օգտագործվել Իրանին հարվածելու համար",
+  "ՄԱԳԱՏԷ-ն հայտնել է Զապորոժիեի ԱԷԿ-ի արտաքին էլեկտրամատակարարման կորստի մասին",
+  "Հակամարտության սրման ֆոնին Երևանի և Թեհրանի միջև բոլոր 12 չվերթները չեղարկվել են",
+  "Իրանին հասցված հարվածներից հետո Իսրայելը դադարեցրել է գազի մատակարարումը Եգիպտոս․ WSJ"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798896708.952953,
+ "last_post": 1798897705.4256601,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
