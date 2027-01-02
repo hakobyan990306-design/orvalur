@@ -1,21 +1,5 @@
 {
  "seen": [
-  "1in.am:https://www.1in.am/?p=3795550",
-  "tg:shamshyan_com/59374",
-  "tg:twentyfournews/337321",
-  "News.am:https://news.am/hy/news/1084274",
-  "Factor.am:https://factor.am/?p=1095013",
-  "168.am:https://168.am/?p=2543957",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261229/a1-y-herqum-e-avinjani-khvosnaki-hajtararutjuny-ajl-arajark-zlm-in-chi-arvel-110920732.html",
-  "tg:twentyfournews/337320",
-  "168.am:https://168.am/?p=2544031",
-  "News.am:https://news.am/hy/news/1084272",
-  "168.am:https://168.am/?p=2544024",
-  "News.am:https://news.am/hy/video/1084277",
-  "News.am:https://news.am/hy/news/1084273",
-  "tg:fastsport_am/2342",
-  "tg:twentyfournews/337322",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261229/satm-nakhkin-ghekavari-masnakcutjamb-mijadepi-veraberjal-ngn-n-haghvordum-e-nerkajacrel-110921415.html",
   "tg:twentyfournews/337326",
   "tg:fastsportstv/27324",
   "Armsport.am:https://armsport.am/?p=617503",
@@ -2999,10 +2983,25 @@
   "Armsport.am:https://armsport.am/?p=617758",
   "tg:shamshyan_com/59523",
   "Hetq:https://hetq.am/hy/article/186575",
-  "News.am:https://news.am/hy/news/1084943"
+  "News.am:https://news.am/hy/news/1084943",
+  "tg:shamshyan_com/59524",
+  "tg:twentyfournews/337884",
+  "News.am:https://news.am/hy/news/1084946",
+  "Hetq:https://hetq.am/hy/article/186663",
+  "Factor.am:https://factor.am/?p=1095689",
+  "168.am:https://168.am/?p=2545143",
+  "1in.am:https://www.1in.am/?p=3796663",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20270102/mvoskvan-datapartum-e-irani-dem-agresian-rd-agn-111020314.html",
+  "News.am:https://news.am/hy/news/1084945",
+  "168.am:https://168.am/?p=2541983",
+  "tg:twentyfournews/337881",
+  "News.am:https://news.am/hy/news/1084944",
+  "Factor.am:https://factor.am/?p=1095668",
+  "tg:twentyfournews/337883",
+  "Factor.am:https://factor.am/?p=1095686",
+  "News.am:https://news.am/hy/news/1084942"
  ],
  "titles": [
-  "«Այս պահին ՀՀ երկրորդ նախագահ Ռոբերտ Քոչարյանի զարկերակային ճնշումը 215/126 է»",
   "Արտակարգ դեպք՝ Երևանում հայտնի դեսպանատներից մեկում. քաղաքացուն հրելով ու հարվածներ հասցնելով դեսպանատնից դուրս են հանել",
   "Որտեղի՞ց գումարը բավականացնի․ իրենցը միլիոններ են բարձրացնում, մերը՝ 10.000 դրամ. քաղաքացիները դժգոհ են թանկացումներից",
   "Լգովում Ուկրաինայի զինուժի հարվածից մահացածների թիվը հասել է 15-ի",
@@ -3301,7 +3300,8 @@
   "12 հայտնի ֆուտբոլիստ, որոնք հայտնվել են Բարսելոնայի ուշադրության կենտրոնում",
   "Խարդախության դեպք՝ Լոռու մարզում․ «Էվոկա» բանկի ոսկու գնահատման մասնագետը ծանոթների անուններով ձևակերպել է 9 կեղծ գործարք՝ մոտ 60 մլն դրամի չափով․ նա ձերբակալվել է",
   "Թմրամիջոցների դեմ պայքարող ոստիկանին մեղադրում են թմրամիջոց վաճառելու մեջ",
-  "Lufthansa-ն մինչև հունվարի 5-ը չեղարկել է Մերձավոր Արևելքի վեց քաղաքների չվերթները"
+  "Lufthansa-ն մինչև հունվարի 5-ը չեղարկել է Մերձավոր Արևելքի վեց քաղաքների չվերթները",
+  "Իրանի Իսլամական հեղափոխության պահապանների կորպուսի (ԻՀՊԿ) ղեկավար Ահմադ Վահիդին անձամբ հերքել է իր մահվան մասին լուրերը։ Այդ մասին հայտնում է IRIB հեռուստաալիքը՝ հրապարակելով գեներալի ձայնային հարցազր"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3319,21 +3319,8 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {
-  "Factor.am:https://factor.am/?p=1095668": {
-   "score": 5,
-   "since": 1798892760.8029687
-  },
-  "tg:twentyfournews/337881": {
-   "score": 5,
-   "since": 1798892760.8029687
-  },
-  "News.am:https://news.am/hy/news/1084942": {
-   "score": 5,
-   "since": 1798892760.8029687
-  }
- },
- "last_post": 1798893340.0317056,
+ "pending": {},
+ "last_post": 1798893684.0778084,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
