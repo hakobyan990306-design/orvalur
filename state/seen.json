@@ -1,20 +1,5 @@
 {
  "seen": [
-  "tg:twentyfournews/337303",
-  "tg:RadarARM/84154",
-  "News.am:https://news.am/hy/news/1084154",
-  "Factor.am:https://factor.am/?p=1094934",
-  "168.am:https://168.am/?p=2543930",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261229/kvotajqi-marzum-45-amja-elektriky-verambardz-krunkic-ynkel-e-ev-mahacel-110915878.html",
-  "News.am:https://news.am/hy/news/1084252",
-  "168.am:https://168.am/?p=2543926",
-  "News.am:https://news.am/hy/news/1084254",
-  "News.am:https://news.am/hy/news/1084239",
-  "News.am:https://news.am/hy/news/1084253",
-  "News.am:https://news.am/hy/news/1084250",
-  "News.am:https://news.am/hy/news/1084248",
-  "News.am:https://news.am/hy/news/1084230",
-  "News.am:https://news.am/hy/news/1084251",
   "tg:twentyfournews/337307",
   "News.am:https://news.am/hy/news/1084246",
   "Factor.am:https://factor.am/?p=1094952",
@@ -2999,11 +2984,24 @@
   "News.am:https://news.am/hy/news/1084921",
   "tg:twentyfournews/337857",
   "News.am:https://news.am/hy/news/1084920",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20270102/irani-qaghaqacinery-kkarvoghanan-hajastanic-hajreniq-veradarnal-avtvobusnervov-111017572.html"
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20270102/irani-qaghaqacinery-kkarvoghanan-hajastanic-hajreniq-veradarnal-avtvobusnervov-111017572.html",
+  "tg:shamshyan_com/59517",
+  "News.am:https://news.am/hy/news/1084926",
+  "Aravot.am:https://www.aravot.am/?p=1603755",
+  "168.am:https://168.am/?p=2545058",
+  "tg:RadarARM/84279",
+  "News.am:https://news.am/hy/news/1084925",
+  "Aravot.am:https://www.aravot.am/?p=1603753",
+  "News.am:https://news.am/hy/news/1084924",
+  "tg:RadarARM/84280",
+  "Hetq:https://hetq.am/hy/article/186658",
+  "1in.am:https://www.1in.am/?p=3796714",
+  "Hetq:https://hetq.am/hy/article/186617",
+  "tg:twentyfournews/337860",
+  "Factor.am:https://factor.am/?p=1095650",
+  "tg:twentyfournews/337859"
  ],
  "titles": [
-  "🟨 Ռոբերտ Քոչարյանի և նրա որդու՝ Սեդրակ Քոչարյանի կալանքը դատարանը երկարաձգել է 1 ամսով։",
-  "Ռոբերտ Քոչարյանն այսօր պատշաճ կարգով դուրս է գրվել քաղաքացիական հիվանդանոցից․ ՀՀ ԱՆ ՔԿԾ",
   "«Նոթինգեմ Ֆորեսթը» ցանկանում է ձեռք բերել Մաքսիմիլիանո Արաուխոյին և Էդերսոնին",
   "Պուտինը Թրամփին է փոխանցել ԱՄՆ-ի հետ հակամարտության կարգավորման վերաբերյալ Կուբայի նախագահի առաջարկները․ Կրեմլ",
   "Գալուզինի անհետացած 754 միլիոն դոլարը",
@@ -3301,7 +3299,9 @@
   "Արգելվում է նավթային տանկերների խարսխումը Պարսից ծոցի և Օմանի ծովի նավթային նավամատույցների մոտ: Արգելքը խախտողը կդառնա մեր թիրախը. Իսլամական հեղափոխության պահապանների կորպուս",
   "Կմնա՞, թե՞ կավարտի կարիերան․ 41-ամյա Լուկա Մոդրիչը խոսել է իր ապագայի մասին",
   "Իրանի ԻՀՊԿ-ն հերքել է քիմիական զենք ստեղծելու և քաղաքական գործիչների սպանություն ծրագրելու մասին ԱՄՆ-ի մեղադրանքները",
-  "Իրանի քաղաքացիները կկարողանան Հայաստանից հայրենիք վերադառնալ ավտոբուսներով"
+  "Իրանի քաղաքացիները կկարողանան Հայաստանից հայրենիք վերադառնալ ավտոբուսներով",
+  "Մերձավոր Արևելքում ՀՀ դեսպանությունները շարունակում են բնականոն գործունեությունը․ ԱԳՄԱՆ",
+  "Երևանի քաղաքապետարանը «Ա1+»-ից պահանջել է 7 օրում ազատել զբաղեցրած տարածքը"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798885715.8346953,
+ "last_post": 1798886631.0301306,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
