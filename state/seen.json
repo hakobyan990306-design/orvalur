@@ -1,16 +1,5 @@
 {
  "seen": [
-  "News.am:https://news.am/hy/news/1084259",
-  "Factor.am:https://factor.am/?p=1094991",
-  "tg:RadarARM/84156",
-  "168.am:https://168.am/?p=2543943",
-  "News.am:https://news.am/hy/news/1084231",
-  "tg:shamshyan_com/59373",
-  "tg:RadarARM/84157",
-  "Factor.am:https://factor.am/?p=1094531",
-  "Aravot.am:https://www.aravot.am/?p=1603247",
-  "168.am:https://168.am/?p=2544000",
-  "1in.am:https://www.1in.am/?p=3795583",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261229/putinn-u-kubaji-nakhagahy-zrucel-en-herakhvosvov-110918858.html",
   "News.am:https://news.am/hy/news/1084249",
   "Factor.am:https://factor.am/?p=1095003",
@@ -2999,10 +2988,20 @@
   "tg:shamshyan_com/59520",
   "Factor.am:https://factor.am/?p=1095659",
   "News.am:https://news.am/hy/news/1084935",
-  "Hetq:https://hetq.am/hy/article/186660"
+  "Hetq:https://hetq.am/hy/article/186660",
+  "tg:twentyfournews/337875",
+  "News.am:https://news.am/hy/news/1084937",
+  "Factor.am:https://factor.am/?p=1095664",
+  "Aravot.am:https://www.aravot.am/?p=1603764",
+  "168.am:https://168.am/?p=2545076",
+  "tg:twentyfournews/337874",
+  "Aravot.am:https://www.aravot.am/?p=1603762",
+  "tg:twentyfournews/337873",
+  "tg:twentyfournews/337872",
+  "News.am:https://news.am/hy/news/1084936",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20270102/hipvoteqi-411-mlrd-dramanvoc-tsragiry-hajastanum-inch-e-pvokhvel-marzerum-110709077.html"
  ],
  "titles": [
-  "🟨 Դատարանը 2 ամսով երկարաձգել է Գագիկ Խաչատրյանի կալանքը։",
   "Հվ. Կորեան 70 տարվա մեջ առաջին անգամ դադարեցնում է միջազգային որդեգրման պրակտիկան՝ երեխաների առևանգման սկանդալից հետո",
   "Սարչապետ բնակավայրի տներից մեկում գազաբալոն է պայթել. տուժածները հոսպիտալացվել են",
   "Հունվարի 1-ից ճանապարհային երթևեկության մի շարք խախտումների համար տուգանքները կավելանան",
@@ -3301,7 +3300,8 @@
   "ԱՄՆ–ն ու Իսրայելը հարվածներ են հասցրել Իրաքին. զոհեր և վիրավորներ կան",
   "Խոշոր հրդեհ՝ Երևանում. Արցախի պողոտայի հանրակացարանային շենքում կրակն ամբողջությամբ ոչնչացրել է 5 հոգանոց ընտանիքի ողջ ունեցվածքը. 3 անչափահաս երեխաների հետ ընտանիքը հայտնվել է բաց երկնքի տակ և օգնութ",
   "Իրանի իշխանությունները նախապես հաստատել են երկրի կառավարման արտակարգ իրավիճակների ծրագիրը",
-  "Իրանը ՄԱԿ-ի Անվտանգության խորհրդի արտահերթ նիստ է պահանջում"
+  "Իրանը ՄԱԿ-ի Անվտանգության խորհրդի արտահերթ նիստ է պահանջում",
+  "Իրանի առողջապահության նախարարությունը հայտնել է ԱՄՆ-ի և Իսրայելի հարվածների հետևանքով 97 զոհի և 389 վիրավորի մասին"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798890365.0507858,
+ "last_post": 1798890954.5357332,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
