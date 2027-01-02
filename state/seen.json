@@ -1,12 +1,5 @@
 {
  "seen": [
-  "Aravot.am:https://www.aravot.am/?p=1603296",
-  "Aravot.am:https://www.aravot.am/?p=1603297",
-  "168.am:https://168.am/?p=2544208",
-  "1in.am:https://www.1in.am/?p=3795738",
-  "tg:twentyfournews/337380",
-  "tg:twentyfournews/337379",
-  "tg:twentyfournews/337382",
   "tg:twentyfournews/337381",
   "1in.am:https://www.1in.am/?p=3795732",
   "168.am:https://168.am/?p=2544250",
@@ -2999,7 +2992,14 @@
   "tg:RadarARM/84313",
   "Aravot.am:https://www.aravot.am/?p=1603827",
   "tg:twentyfournews/337985",
-  "tg:factoram/76564"
+  "tg:factoram/76564",
+  "tg:twentyfournews/337992",
+  "Factor.am:https://factor.am/?p=1095733",
+  "Aravot.am:https://www.aravot.am/?p=1603829",
+  "tg:RadarARM/84315",
+  "tg:factoram/76566",
+  "tg:twentyfournews/337990",
+  "tg:twentyfournews/337987"
  ],
  "titles": [
   "Կազանում հրդեհ է բռնկվել պոլիէթիլենի արտադրության և պահեստավորման պահեստում, հայտնում է Թաթարստանի դատախազությունը։",
@@ -3319,7 +3319,48 @@
   "1in.am",
   "Sputnik Արմենիա"
  ],
- "pending": {},
+ "pending": {
+  "tg:RadarARM/84316": {
+   "score": 6,
+   "since": 1798916405.7075684
+  },
+  "tg:factoram/76567": {
+   "score": 7,
+   "since": 1798916405.7075684
+  },
+  "News.am:https://news.am/hy/news/1085010": {
+   "score": 8,
+   "since": 1798916405.7075684
+  },
+  "Hetq:https://hetq.am/hy/article/186669": {
+   "score": 5,
+   "since": 1798916405.7075684
+  },
+  "tg:twentyfournews/337991": {
+   "score": 6,
+   "since": 1798916405.7075684
+  },
+  "News.am:https://news.am/hy/news/1085009": {
+   "score": 5,
+   "since": 1798916405.7075684
+  },
+  "Hetq:https://hetq.am/hy/article/186620": {
+   "score": 5,
+   "since": 1798916405.7075684
+  },
+  "Factor.am:https://factor.am/?p=1095730": {
+   "score": 6,
+   "since": 1798916405.7075684
+  },
+  "Hetq:https://hetq.am/hy/article/186581": {
+   "score": 6,
+   "since": 1798916405.7075684
+  },
+  "tg:twentyfournews/337988": {
+   "score": 5,
+   "since": 1798916405.7075684
+  }
+ },
  "last_post": 1798916049.6953857,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
