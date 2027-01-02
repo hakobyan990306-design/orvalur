@@ -1,20 +1,5 @@
 {
  "seen": [
-  "tg:twentyfournews/337376",
-  "tg:RadarARM/84170",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261230/inch-grafikvov-e-ashkhatelu-erevani-hasarakakan-transpvorty-tvonakan-orerin-110930601.html",
-  "tg:twentyfournews/337377",
-  "Factor.am:https://factor.am/?p=1095066",
-  "168.am:https://168.am/?p=2544228",
-  "1in.am:https://www.1in.am/?p=3795683",
-  "News.am:https://news.am/hy/news/1084360",
-  "168.am:https://168.am/?p=2544225",
-  "1in.am:https://www.1in.am/?p=3795723",
-  "News.am:https://news.am/hy/news/1084345",
-  "News.am:https://news.am/hy/news/1084344",
-  "News.am:https://news.am/hy/news/1084362",
-  "News.am:https://news.am/hy/news/1084361",
-  "News.am:https://news.am/hy/news/1084333",
   "News.am:https://news.am/hy/news/1084332",
   "News.am:https://news.am/hy/news/1084358",
   "News.am:https://news.am/hy/news/1084334",
@@ -2999,12 +2984,24 @@
   "tg:twentyfournews/337975",
   "tg:twentyfournews/337973",
   "tg:twentyfournews/337977",
-  "tg:RadarARM/84310"
+  "tg:RadarARM/84310",
+  "tg:factoram/76563",
+  "Aravot.am:https://www.aravot.am/?p=1603824",
+  "168.am:https://168.am/?p=2545236",
+  "tg:twentyfournews/337978",
+  "tg:factoram/76562",
+  "News.am:https://news.am/hy/news/1085006",
+  "Aravot.am:https://www.aravot.am/?p=1603822",
+  "168.am:https://168.am/?p=2545248",
+  "tg:factoram/76561",
+  "News.am:https://news.am/hy/news/1085005",
+  "168.am:https://168.am/?p=2545246",
+  "Armsport.am:https://armsport.am/?p=617778",
+  "tg:twentyfournews/337979",
+  "News.am:https://news.am/hy/news/1085007",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20270102/iranahajeri-shrjanum-tuzhatsner-chkan-aram-an-kap-e-hastatel-hamajnqi-nerkajacucchi-het-111028913.html"
  ],
  "titles": [
-  "Տիգրան Մկրտչյանը՝ Արգենտինայում ՀՀ արտակարգ և լիազոր դեսպան",
-  "Ռուսաստանը և Ուկրաինան ռազմագերիների փոխանակում են իրականացրել 350-ը 350-ի դիմաց սկզբունքով, հայտնել են ՌԴ Պաշտպանության նախարարությունից:",
-  "ԱՄՆ-ն պետք է անհապաղ դադարեցնի Կուբայի դեմ ռազմական գործողությունները. Չինաստանի ՊՆ",
   "Անահիտ Հարությունյանը՝ Իսպանիայի Թագավորությունում ՀՀ արտակարգ և լիազոր դեսպան",
   "Արմավիրի մարզում բախվել են Changan Deepal-ը և Opel Astra-ն. վերջինիս վարորդի վիճակը ծանր է",
   "Ռոնալդուն նշել է գլխավոր որակը, որն անհրաժեշտ է որդուն ֆուտբոլում հաջողության հասնելու համար",
@@ -3301,7 +3298,10 @@
   "🟨 Ըստ ադրբեջանական ԶԼՄ-ների՝ Ադրբեջանը չեզոքացրել է Իրանի տարածքից իր օդային տարածք մտած հինգ ԱԹՍ։",
   "Իրանը հրապարակել է իսրայելական «Հերմես» անօդաչու թռչող սարքի խոցման կադրերը։ Թեհրանի պնդմամբ՝ անօդաչուն Ադրբեջանի տարածքից ներթափանցել է Իրանի օդային տարածք։",
   "Ըստ Թրամփի, իրանական բարձրաստիճան պաշտոնյաներն ԱՄՆ-ին «խնդրել են հրադադար հաստատել»: ԱՄՆ նախագահը, սակայն, հայտարարել է, որ այս գիշեր «Իրանի համար դաժան է լինելու»:",
-  "Flightradar-ի տվյալներով՝ Իրանի կառավարական Airbus A340 ինքնաթիռը վայրէջք է կատարել Երևանի օդանավակայանում։"
+  "Flightradar-ի տվյալներով՝ Իրանի կառավարական Airbus A340 ինքնաթիռը վայրէջք է կատարել Երևանի օդանավակայանում։",
+  "Մոուրինյուն հաստատեց տհաճ լուրը․ Ռեալի պաշտպանը շարքից դուրս է մնացել",
+  "Իսրայելը Իրանի հետ ռազմական գործողությունների վերսկսման ֆոնին մոբիլիզացրել է 55,5 հազար պահեստազորայինի, հայտնում է The Times of Israel-ը՝ հղում անելով Իսրայելի պաշտպանության բանակին։",
+  "Իրանահայերի շրջանում տուժածներ չկան․ Արամ Ա–ն կապ է հաստատել համայնքի ներկայացուցչի հետ"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798913919.7545652,
+ "last_post": 1798914986.162391,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
@@ -3328,5 +3328,5 @@
  "top_used": {
   "2027-01-02": 15
  },
- "last_sport": 1798910194.3101401
+ "last_sport": 1798914603.9813194
 }
