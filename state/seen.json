@@ -1,23 +1,5 @@
 {
  "seen": [
-  "tg:twentyfournews/337351",
-  "News.am:https://news.am/hy/news/1084320",
-  "168.am:https://168.am/?p=2544155",
-  "Armsport.am:https://armsport.am/?p=617499",
-  "tg:factoram/76529",
-  "Hetq:https://hetq.am/hy/article/186619",
-  "168.am:https://168.am/?p=2544168",
-  "News.am:https://news.am/hy/news/1084330",
-  "Hetq:https://hetq.am/hy/article/186579",
-  "tg:twentyfournews/337362",
-  "1in.am:https://www.1in.am/?p=3795673",
-  "tg:twentyfournews/337361",
-  "tg:twentyfournews/337357",
-  "tg:twentyfournews/337363",
-  "1in.am:https://www.1in.am/?p=3795558",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261229/uzu-n-zapvorvozhiei-marzum-avtvobusi-ev-tneri-vra-e-hardzakvel-ka-2-zvoh-12-viravvor-110926791.html",
-  "News.am:https://news.am/hy/news/1084161",
-  "tg:twentyfournews/337364",
   "News.am:https://news.am/hy/news/1084331",
   "Sputnik Արմենիա:https://arm.sputniknews.ru/20261230/menq-ksharunakenq-trampy-khvosel-e-kubaji-het-banakcutjunneri-ev-irani-deri-masin-110929369.html",
   "tg:twentyfournews/337356",
@@ -2999,13 +2981,27 @@
   "168.am:https://168.am/?p=2545176",
   "tg:twentyfournews/337951",
   "tg:twentyfournews/337950",
-  "tg:shamshyan_com/59538"
+  "tg:shamshyan_com/59538",
+  "tg:fastsport_am/2389",
+  "tg:RadarARM/84300",
+  "Armsport.am:https://armsport.am/?p=617728",
+  "Aravot.am:https://www.aravot.am/?p=1603800",
+  "168.am:https://168.am/?p=2544057",
+  "1in.am:https://www.1in.am/?p=3796550",
+  "tg:fastsport_am/2388",
+  "tg:twentyfournews/337957",
+  "News.am:https://news.am/hy/news/1084987",
+  "Aravot.am:https://www.aravot.am/?p=1603797",
+  "1in.am:https://www.1in.am/?p=3796698",
+  "tg:twentyfournews/337955",
+  "tg:twentyfournews/337956",
+  "tg:twentyfournews/337959",
+  "News.am:https://news.am/hy/news/1084990",
+  "tg:fastsport_am/2387",
+  "Hetq:https://hetq.am/hy/article/186667",
+  "tg:twentyfournews/337954"
  ],
  "titles": [
-  "Թրամփն արգելել է չինական ավտոմեքենաների ներմուծումը",
-  "Հանրապետական շտապօգնության ծառայության որակը նոր մակարդակի է բերվելու. 1-03-ի բոլոր կանչերին պատասխանելու են միայն բժիշկներ",
-  "Ինդոնեզիայում 6,0 մագնիտուդով երկրաշարժ է տեղի ունեցել",
-  "ՊԵԿ-ը ադամանդների 721 մլն դրամի ստվերային շրջանառություն է բացահայտել",
   "Հորմուզի նեղուցում գիշերը յոթ տանկեր է պայթել",
   "Հայաստանում գրանցված աշխատատեղերի նոր ռեկորդ է արձանագրվել",
   "Պենտագոնը Թուրքիայից մանրամասներ է ակնկալում Ս-400 համակարգերի դուրսբերման վերաբերյալ",
@@ -3301,7 +3297,11 @@
   "🟨 Ըստ տեղի ԶԼՄ-ների՝ Կիպրոսի Լիմասոլ քաղաքի մոտակայքում պայթյունի ձայներ են լսվել, գործի են դրվել հակաօդային պաշտպանության համակարգերը։",
   "Ռաֆա Բենիտեսն անգլիական ակումբ է գլխավորել",
   "Թեհրանից ժամանած մի քանի ինքնաթիռներ պտտվում են Հայաստանի երկնքում",
-  "Իրանի ԻՀՊԿ-ն սպառնացել է նոր հարվածների դեպքում բազմապատկել տարածաշրջանի նավթային օբյեկտների դեմ գրոհների ուժգնությունը"
+  "Իրանի ԻՀՊԿ-ն սպառնացել է նոր հարվածների դեպքում բազմապատկել տարածաշրջանի նավթային օբյեկտների դեմ գրոհների ուժգնությունը",
+  "Իրանական խոշոր պետական Tasnim լրատվական գործակալությունը հաստատում է՝ Իրանի հրթիռները հարվածել են Ադրբեջանի տարածքում գտնվող ամերիկյան ռազմաբազաներին։",
+  "⚽ Cagliari Calcio 2–1 Genoa CFC",
+  "Հայաստանը հորդորում է Իրանի շուրջ ճգնաժամը լուծել երկխոսությամբ",
+  "Իսրայելական կողմի գնահատմամբ՝ Իրանի դեմ ռազմական գործողությունը կտևի առնվազն մեկ շաբաթ, հայտնում է Reuters-ը՝ վկայակոչելով իսրայելցի պաշտոնյաներին։"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,12 +3320,12 @@
   "Sputnik Արմենիա"
  ],
  "pending": {
-  "News.am:https://news.am/hy/news/1084987": {
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20270102/ihpkn-harvatsneri-sharq-e-irakanacrel-manramasner-111027440.html": {
    "score": 5,
-   "since": 1798909134.6760497
+   "since": 1798910049.1672587
   }
  },
- "last_post": 1798909339.8864424,
+ "last_post": 1798910538.739734,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
@@ -3333,5 +3333,5 @@
  "top_used": {
   "2027-01-02": 15
  },
- "last_sport": 1798908635.8565342
+ "last_sport": 1798910194.3101401
 }
