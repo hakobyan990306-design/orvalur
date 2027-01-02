@@ -1,22 +1,5 @@
 {
  "seen": [
-  "Aravot.am:https://www.aravot.am/?p=1603275",
-  "168.am:https://168.am/?p=2544110",
-  "1in.am:https://www.1in.am/?p=3795619",
-  "News.am:https://news.am/hy/news/1084298",
-  "News.am:https://news.am/hy/news/1084296",
-  "1in.am:https://www.1in.am/?p=3795598",
-  "News.am:https://news.am/hy/news/1084299",
-  "tg:twentyfournews/337340",
-  "Factor.am:https://factor.am/?p=1094956",
-  "1in.am:https://www.1in.am/?p=3795603",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261229/hajrenakani-veteran-suren-ghumashjany-101-tarekan-e-shnvorhavvorel-en-rus-divanagetnery-110925164.html",
-  "tg:twentyfournews/337339",
-  "News.am:https://news.am/hy/news/1084300",
-  "168.am:https://168.am/?p=2543890",
-  "1in.am:https://www.1in.am/?p=3795625",
-  "tg:twentyfournews/337338",
-  "News.am:https://news.am/hy/news/1084295",
   "Armsport.am:https://armsport.am/?p=617512",
   "Aravot.am:https://www.aravot.am/?p=1603278",
   "168.am:https://168.am/?p=2544113",
@@ -2999,10 +2982,26 @@
   "tg:twentyfournews/337907",
   "Hetq:https://hetq.am/hy/article/186649",
   "tg:twentyfournews/337906",
-  "tg:twentyfournews/337913"
+  "tg:twentyfournews/337913",
+  "tg:twentyfournews/337922",
+  "tg:RadarARM/84292",
+  "News.am:https://news.am/hy/news/1084967",
+  "Aravot.am:https://www.aravot.am/?p=1603786",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20270102/iranum-zvoheri-tivy-gerazancel-e-160-y-trampy-chi-patrastvum-dadarecnel-paterazmy-111024669.html",
+  "tg:RadarARM/84291",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20270102/hakamartutjuny-durs-e-ekel-taratsashrjani-sahmanneric-kiprvosum-hrtirner-en-khvocvel-111024324.html",
+  "tg:twentyfournews/337920",
+  "tg:twentyfournews/337918",
+  "tg:twentyfournews/337917",
+  "tg:twentyfournews/337916",
+  "tg:twentyfournews/337915",
+  "tg:shamshyan_com/59530",
+  "tg:twentyfournews/337921",
+  "Factor.am:https://factor.am/?p=1095705",
+  "168.am:https://168.am/?p=2545127",
+  "tg:twentyfournews/337914"
  ],
  "titles": [
-  "Անտոնիու Գուտերեշը լքել է ՄԱԿ-ի կենտրոնակայանը գլխավոր քարտուղարի պաշտոնում տասը տարի աշխատելուց հետո",
   "ՄԱԿ-ի գնահատմամբ՝ ծովում զոհվել է 4 400 միգրանտ",
   "Իրանի ռազմածովային ուժերը հայտնել են Հորմուզի նեղուցում մեկ օրվա ընթացքում վեցերորդ լցանավի՝ ականի վրա պայթելու մասին",
   "Եկեք նաև դարպասներն ավելի լայն դարձնենք․ Կապելոն արձագանքել է Դել Պիերոյի առաջարկին",
@@ -3301,7 +3300,8 @@
   "Լոնդոնը չի մասնակցել Իրանի դեմ ԱՄՆ-ի և Իսրայելի հարվածներին․ Մեծ Բրիտանիայի վարչապետ",
   "Թուրքիան հայտարարել է Իրանի հետ բանակցությունների վերսկսմանը նպաստելու պատրաստակամության մասին․ Reuters",
   "🎥 ԱՊԼ․ Բրայթոնը 4 գնդակ ուղարկեց Մանչեսթեր Յունայթեդի դարպասը",
-  "Հայկական օդանավի աղետը Բաթումի մոտ 52 տարի առաջ եւ զոհերի աննախադեպ թիվը"
+  "Հայկական օդանավի աղետը Բաթումի մոտ 52 տարի առաջ եւ զոհերի աննախադեպ թիվը",
+  "Թրամփը հայտարարել է, որ ԱՄՆ-ը կշարունակի ռազմական գործողությունները մինչև Իրանի ռազմական ներուժի ոչնչացումը."
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798901079.6805673,
+ "last_post": 1798901862.4445634,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
