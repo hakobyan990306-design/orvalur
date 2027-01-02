@@ -1,21 +1,5 @@
 {
  "seen": [
-  "168.am:https://168.am/?p=2544043",
-  "tg:twentyfournews/337324",
-  "Factor.am:https://factor.am/?p=1094874",
-  "tg:shamshyan_com/59376",
-  "Sputnik Արմենիա:https://arm.sputniknews.ru/20261229/mahacel-e-kudvoji-ashkharhi-ev-rusastani-chempivon-qristina-stepanjany-110921583.html",
-  "tg:shamshyan_com/59378",
-  "News.am:https://news.am/hy/news/1084283",
-  "Aravot.am:https://www.aravot.am/?p=1603266",
-  "168.am:https://168.am/?p=2544055",
-  "1in.am:https://www.1in.am/?p=3795567",
-  "tg:twentyfournews/337323",
-  "News.am:https://news.am/hy/news/1084278",
-  "168.am:https://168.am/?p=2544074",
-  "1in.am:https://www.1in.am/?p=3795561",
-  "News.am:https://news.am/hy/video/1084282",
-  "168.am:https://168.am/?p=2544072",
   "1in.am:https://www.1in.am/?p=3795590",
   "News.am:https://news.am/hy/news/1084268",
   "168.am:https://168.am/?p=2544066",
@@ -2999,12 +2983,25 @@
   "168.am:https://168.am/?p=2545062",
   "News.am:https://news.am/hy/news/1084949",
   "Aravot.am:https://www.aravot.am/?p=1603769",
-  "Factor.am:https://factor.am/?p=1095691"
+  "Factor.am:https://factor.am/?p=1095691",
+  "tg:RadarARM/84286",
+  "tg:fastsportstv/27324",
+  "News.am:https://news.am/hy/news/1084952",
+  "Hetq:https://hetq.am/hy/article/186574",
+  "Aravot.am:https://www.aravot.am/?p=1603773",
+  "168.am:https://168.am/?p=2545092",
+  "1in.am:https://www.1in.am/?p=3796684",
+  "Sputnik Արմենիա:https://arm.sputniknews.ru/20270102/shurj-100-zvoh-ev-390-viravvor-inch-e-katarvum-iranum-ev-taratsashrjanum-111022223.html",
+  "tg:twentyfournews/337888",
+  "tg:RadarARM/84285",
+  "News.am:https://news.am/hy/news/1084951",
+  "168.am:https://168.am/?p=2545148",
+  "1in.am:https://www.1in.am/?p=3796666",
+  "tg:twentyfournews/337890",
+  "Factor.am:https://factor.am/?p=1095677",
+  "News.am:https://news.am/hy/news/1084950"
  ],
  "titles": [
-  "27 տարեկանում հանկարծամահ է եղել աշխարհի չեմպիոն Քրիստինա Ստեփանյանը",
-  "Ֆրանսիան Նորմանդիայում հատուկ ստորաբաժանում կստեղծի՝ ներգաղթյալներ տեղափոխող նավակները կանգնեցնելու համար",
-  "Ռուսաստանի հարվածների հետևանքով Ուկրաինայում 223 հանքափոր մնացել է ստորգետնյա հանքում",
   "Մարիա Խրոպալովան, որը ՌԴ պահանջով ՀՀ-ում մոտ 3 ամիս գտնվում էր հանձնման նպատակով կալանքի տակ` ազատ է արձակվել. ՀՔԱՎ",
   "🎥 Չելսին ջախջախեց մրցակցին, Լիվերպուլը խոշոր հաշվով հաղթեց Բիրմինգհեմում",
   "Իսպանիայում ձերբակալվել է երթևեկության վարչության դեմ ԱԲ-ի միջոցով կիբերհարձակում իրականացնելու մեջ կասկածվող անձը",
@@ -3301,7 +3298,10 @@
   "ԱՄՆ-ը Tomahawk hրթիռներ է կիրառել Իրանին hարվածելու համար",
   "Բահրեյնում ԱՄՆ դեսպանատունը նույնպես հարվածի է ենթարկվել",
   "Հայաստանում Իրանի դեսպանատունը հրապարակել է հարձակումից զոհված երկու երեխաների նկարները",
-  "Իրանում և Մերձավոր Արևելքի մյուս երկրներում գտնվող ՀՀ քաղաքացիների համար գործարկվել են թեժ գծեր"
+  "Իրանում և Մերձավոր Արևելքի մյուս երկրներում գտնվող ՀՀ քաղաքացիների համար գործարկվել են թեժ գծեր",
+  "Կիպրոսում՝ բրիտանական ռազմաբազայի մերձակայքում, պայթյուններ են որոտացել",
+  "ԱՄՆ-ն իր քաղաքացիներին կոչ է արել չմեկնել ԱՄԷ՝ նախազգուշացման մակարդակը բարձրացնելով առավելագույն աստիճանի",
+  "Իսրայելի առողջապահական համակարգն անցել է արտակարգ ռեժիմի․ դպրոցները փակվել են"
  ],
  "bootstrapped": [
   "Shamshyan.com",
@@ -3320,7 +3320,7 @@
   "Sputnik Արմենիա"
  ],
  "pending": {},
- "last_post": 1798895094.450274,
+ "last_post": 1798895836.1371958,
  "digest_last": {
   "ՀԷՑ": 1798537678.3704512,
   "Վեոլիա Ջուր": 1795366029.3648093
